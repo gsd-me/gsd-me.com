@@ -2968,15 +2968,6 @@ export default function App() {
                   <span>{t.nav.switchToLabel}</span>
                 </button>
                 <span aria-hidden="true">·</span>
-                <a
-                  href="/sitemap.xml"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-colors hover:text-white hover:underline"
-                >
-                  sitemap.xml
-                </a>
-                <span aria-hidden="true">·</span>
                 <span>gsd-me.com</span>
               </div>
             </div>
