@@ -50,16 +50,30 @@ const STORY_ICONS = {
 
 const EASE_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
+function getOptimizedWebpSrc(src: string, thumbnail = false): string | null {
+  if (!src.startsWith('/src/assets/images/') || !src.endsWith('.jpg')) {
+    return null;
+  }
+  if (thumbnail && src.includes('/case_')) {
+    return src.replace(/\.jpg$/, '_thumb.webp');
+  }
+  return src.replace(/\.jpg$/, '.webp');
+}
+
 function ResilientImage({
   src,
   alt,
   className,
   fallbackTitle,
+  priority = false,
+  thumbnail = false,
 }: {
   src: string;
   alt: string;
   className: string;
   fallbackTitle: string;
+  priority?: boolean;
+  thumbnail?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   if (failed) {
@@ -72,14 +86,27 @@ function ResilientImage({
       </div>
     );
   }
-  return (
+  const webpSrc = getOptimizedWebpSrc(src, thumbnail);
+  const imgEl = (
     <img
       src={src}
       alt={alt}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      fetchPriority={priority ? 'high' : 'auto'}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}
     />
+  );
+  if (!webpSrc) {
+    return imgEl;
+  }
+  return (
+    <picture className="contents">
+      <source type="image/webp" srcSet={webpSrc} />
+      {imgEl}
+    </picture>
   );
 }
 
@@ -102,6 +129,8 @@ function VendorLogo({
     <img
       src={src}
       alt={alt}
+      loading="lazy"
+      decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}
@@ -621,6 +650,7 @@ export default function App() {
                   <ResilientImage
                     src={content.sectionImages.heroControlCenter.src}
                     alt=""
+                    priority
                     fallbackTitle={
                       isRtl ? 'مركز عمليات GSD للتحكم' : 'GSD Operations Command Center'
                     }
@@ -712,6 +742,7 @@ export default function App() {
                         <ResilientImage
                           src={content.sectionImages.heroControlCenter.src}
                           alt={content.sectionImages.heroControlCenter.alt}
+                          priority
                           fallbackTitle={
                             isRtl ? 'مركز عمليات GSD للتحكم' : 'GSD Operations Command Center'
                           }
@@ -2081,6 +2112,13 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => setSelectedStoryId(story.id)}
+                              onMouseEnter={() => {
+                                const webp = getOptimizedWebpSrc(story.image.src);
+                                if (webp) {
+                                  const preload = new Image();
+                                  preload.src = webp;
+                                }
+                              }}
                               className="w-full text-start"
                             >
                               <div className="flex items-start gap-3.5">
@@ -2089,6 +2127,7 @@ export default function App() {
                                     key={story.image.src}
                                     src={story.image.src}
                                     alt={story.image.alt}
+                                    thumbnail
                                     fallbackTitle={story.sector}
                                     className="h-full w-full object-cover object-center"
                                   />
@@ -2138,6 +2177,7 @@ export default function App() {
                           key={activeStory.image.src}
                           src={activeStory.image.src}
                           alt={activeStory.image.alt}
+                          priority
                           fallbackTitle={activeStory.sector}
                           className="h-full w-full object-cover object-center"
                         />

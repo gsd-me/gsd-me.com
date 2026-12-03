@@ -28,11 +28,20 @@ export function SolutionSubpageView({
       {/* Dedicated Sub-Page Hero: Single Clean H1 per Page */}
       <section className="relative overflow-hidden bg-[#040B29] text-white">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-          <img
-            src={data.heroImage.src}
-            alt=""
-            className="h-full w-full object-cover object-center opacity-25"
-          />
+          <picture className="contents">
+            {data.heroImage.src.endsWith('.jpg') && (
+              <source type="image/webp" srcSet={data.heroImage.src.replace(/\.jpg$/, '.webp')} />
+            )}
+            <img
+              src={data.heroImage.src}
+              alt=""
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              className="h-full w-full object-cover object-center opacity-25"
+            />
+          </picture>
           <div className="absolute inset-0 bg-gradient-to-br from-[#0B34D6]/85 via-[#071A66]/88 to-[#040B29]/95" />
         </div>
 
@@ -108,11 +117,23 @@ export function SolutionSubpageView({
 
             <div className="min-w-0 lg:col-span-5">
               <div className="overflow-hidden rounded-xl border border-white/15 bg-[#08164D]">
-                <img
-                  src={data.heroImage.src}
-                  alt={data.heroImage.alt}
-                  className="aspect-[16/10] w-full object-cover object-center"
-                />
+                <picture className="contents">
+                  {data.heroImage.src.endsWith('.jpg') && (
+                    <source
+                      type="image/webp"
+                      srcSet={data.heroImage.src.replace(/\.jpg$/, '.webp')}
+                    />
+                  )}
+                  <img
+                    src={data.heroImage.src}
+                    alt={data.heroImage.alt}
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
+                    referrerPolicy="no-referrer"
+                    className="aspect-[16/10] w-full object-cover object-center"
+                  />
+                </picture>
                 <div className="divide-y divide-white/10 border-t border-white/10 px-5 py-3">
                   {data.platforms.map((platform) => (
                     <div
@@ -129,6 +150,9 @@ export function SolutionSubpageView({
                         <img
                           src={platform.logoSrc}
                           alt={`${platform.name} logo`}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
                           className="h-6 w-auto max-w-[96px] shrink-0 rounded bg-white/95 px-2 py-0.5 object-contain"
                         />
                       )}
