@@ -263,7 +263,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       eyebrow: 'Digital Transformation Experts · 25+ Years MEA Experience',
       heroH1: 'AI HSE Compliance, PPE Detection & Video Analytics in Egypt & MEA',
       heroLead:
-        'Turn existing CCTV into a PPE detection camera system with industrial fire and smoke video analytics, overhead crane safety monitoring, LPR gate control, retail footfall counting, DMS dashcam fleet safety, and Makkook decision intelligence across Egypt and Saudi Arabia.',
+        'Enterprise AI Video Analytics and CCTV AI Integration turning existing cameras into HSE AI Solutions for Occupational Health & Safety, PPE Detection, Industrial Safety AI, QHSE Automation, Oil & Gas Safety, Retail Video Analytics, VAAS, and Intelligent Document Processing across Egypt and Saudi Arabia.',
       heroExploreEcosystem: 'Explore GSD Services Ecosystem',
       heroCardEyebrow: 'Cairo Engineering & Integration Hub',
       heroCardTitle: 'End-to-end AI engines engineered for measurable ROI across Egypt and MEA',
@@ -285,7 +285,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '02',
           title: 'AI Solutions Ecosystem',
           subtitle:
-            'Carrot Vision QHSE, Eocortex VMS, Makkook DIOS, Aipix Cloud VSaaS, Vehicle DMS/ADAS, GSD-DocAi, Smart Attendance, and Retail Command.',
+            'Carrot Vision QHSE Automation, Eocortex Computer Vision, Aipix VAAS / AI Security, DMS Mobile Phone Detection, GSD-DocAi Intelligent Document Processing, and Retail Video Analytics.',
           cta: 'Open Ecosystem Page',
         },
         {
@@ -293,7 +293,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '03',
           title: 'Industry & Role Solutions',
           subtitle:
-            'Tailored deployments for Factories, Healthcare, Malls, Smart Compounds & Retail—plus 4 dedicated persona architecture pages.',
+            'Industrial HSE, Oil & Gas Safety, Predictive Safety Analytics, People Counting & Heatmaps, and Smart Compounds—plus 4 dedicated persona architecture pages.',
           cta: 'Open Solutions Page',
         },
         {

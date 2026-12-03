@@ -42,11 +42,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'top',
     slug: '/',
-    title: 'AI HSE Compliance Egypt, PPE Detection & Video Analytics | GSD',
+    title: 'AI Video Analytics, HSE AI Solutions & CCTV AI Safety | GSD',
     description:
-      'AI HSE compliance Egypt, PPE detection camera system, industrial fire and smoke video analytics & overhead crane safety monitoring across Egypt and Saudi Arabia.',
+      'Enterprise AI Video Analytics, HSE AI Solutions, CCTV AI Integration, PPE Detection, Industrial Safety AI, QHSE Automation, VAAS & Retail Video Analytics.',
     keywords:
-      'AI HSE compliance Egypt, PPE detection camera system, industrial fire and smoke video analytics, overhead crane safety monitoring Egypt, Carrot Vision AI Egypt, Eocortex partner Egypt, GSD Technologies Egypt',
+      'AI, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, VSaaS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Artificial Intelligence, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, AI HSE compliance Egypt, GSD Technologies Egypt',
     ogImage: '/src/assets/images/hero_control_center_1794852239757.jpg',
     ogImageAlt: 'GSD Technologies AI video analytics and computer vision command room',
     changefreq: 'weekly',
@@ -55,11 +55,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'ecosystem',
     slug: '/gsd-services-ecosystem',
-    title: 'Carrot Vision AI, Eocortex Partner Egypt & Cloud VSaaS | GSD',
+    title: 'AI Video Analytics, VAAS, QHSE Automation & IDP Suite | GSD',
     description:
-      'Deploy Carrot Vision AI Egypt, Eocortex partner Egypt hardware-agnostic VMS, Cloud VSaaS Middle East (Aipix), DMS dashcam fleet safety & Makkook decision intelligence.',
+      'CCTV AI Integration across Carrot Vision Industrial Safety AI, Eocortex Computer Vision, Aipix VAAS / Cloud VSaaS, DMS Mobile Phone Detection & GSD-DocAi IDP.',
     keywords:
-      'Cloud VSaaS Middle East, Eocortex partner Egypt, Carrot Vision AI Egypt, hardware-agnostic VMS, Makkook decision intelligence Egypt, AI production scheduling, DMS dashcam fleet safety, Smart Employee Attendance, Retail Command Virtual Manager, GSD-DocAi',
+      'AI, AI Video Analytics, Video Analytics, Computer Vision, VAAS, Cloud VSaaS Middle East, AI Security, Artificial Intel, Artificial Intelligence, CCTV AI Integration, QHSE Automation, Predictive Safety Analytics, Intelligent Document Processing, Retail Video Analytics, People Counting & Heatmaps, Mobile Phone Detection, Eocortex partner Egypt, Carrot Vision AI Egypt, hardware-agnostic VMS, Makkook decision intelligence Egypt, GSD-DocAi',
     ogImage: '/src/assets/images/ecosystem_industrial_ai_1794852240167.jpg',
     ogImageAlt: 'Industrial computer vision and AI cameras monitoring overhead cranes and PPE',
     changefreq: 'weekly',
@@ -68,11 +68,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'solutions',
     slug: '/our-solutions',
-    title: 'LPR Gate Control, Retail Footfall & ONVIF AI Video Egypt | GSD',
+    title: 'Industrial HSE, Retail Video Analytics & AI Security | GSD',
     description:
-      'ONVIF AI video analytics Egypt for LPR gate control Egypt, ANPR camera system Cairo, perimeter intrusion AI analytics, retail footfall counting Egypt & mall heatmaps.',
+      'Turnkey CCTV AI Integration for Industrial HSE, Occupational Health & Safety, PPE Detection, People Counting & Heatmaps, AI Security & LPR gate control.',
     keywords:
-      'LPR gate control Egypt, ANPR camera system Cairo, perimeter intrusion AI analytics, ONVIF AI video analytics Egypt, retail footfall counting Egypt, mall heatmap video analytics, POS camera integration Egypt, customer demographic camera AI, PPE detection camera system',
+      'HSE AI Solutions, Industrial HSE, Occupational Health & Safety, Industrial Safety AI, PPE Detection, Oil & Gas Safety, CCTV, CCTV AI Integration, AI Security, Video Analytics, Computer Vision, People Counting & Heatmaps, Retail Video Analytics, LPR gate control Egypt, ANPR camera system Cairo, ONVIF AI video analytics Egypt',
     ogImage: '/src/assets/images/solutions_smart_facility_1794852240500.jpg',
     ogImageAlt: 'AI cameras running face recognition, AI counting, and facility safety monitoring',
     changefreq: 'weekly',
@@ -81,11 +81,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'customers',
     slug: '/customers',
-    title: 'Enterprise AI Video & Safety Customers in Egypt | GSD',
+    title: 'Enterprise AI Safety & Video Analytics Clients Egypt | GSD',
     description:
-      'Trusted for AI video analytics and fleet safety by Heidelberg Materials Kattameya, Suez & Helwan, Orascom CPD, Arabian Cement, Master Gas & Mlameh.',
+      'Trusted for AI Video Analytics, Industrial Safety AI, Oil & Gas Safety, and Retail Video Analytics by Heidelberg Materials, Orascom CPD, Master Gas & Mlameh.',
     keywords:
-      'Heidelberg Materials Egypt AI, Orascom CPD HSE AI, Arabian Cement video analytics, Master Gas AI driver camera, Mlameh AI store, industrial AI customers Egypt',
+      'AI Safety, Industrial Safety AI, Oil & Gas Safety, AI Video Analytics, Retail Video Analytics, Heidelberg Materials Egypt AI, Orascom CPD HSE AI, Arabian Cement video analytics, Master Gas AI driver camera, Mlameh AI store',
     ogImage: '/src/assets/images/stories_cement_fleet_1794852242743.jpg',
     ogImageAlt: 'Cement plants and commercial fleets using GSD computer vision safety systems',
     changefreq: 'weekly',
@@ -94,11 +94,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'about',
     slug: '/about',
-    title: 'About GSD Technologies | Computer Vision & AI Integrator',
+    title: 'About GSD Technologies | Computer Vision & AI Safety MEA',
     description:
-      '25+ years of MEA ICT expertise delivering AI video analytics, HSE AI safety, document management, and retail AI transformation without replacing CCTV.',
+      '25+ years of MEA ICT leadership delivering AI Video Analytics, HSE AI Solutions, CCTV AI Integration, QHSE Automation & Intelligent Document Processing.',
     keywords:
-      'GSD Technologies Egypt, computer vision integrator Cairo, AI safety company MEA, digital transformation experts, Maadi Cairo AI',
+      'AI, Artificial Intel, Artificial Intelligence, Computer Vision, AI Safety, AI Security, HSE AI Solutions, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, GSD Technologies Egypt, computer vision integrator Cairo',
     ogImage: '/src/assets/images/about_cairo_engineering_1794852240968.jpg',
     ogImageAlt: 'GSD Technologies computer vision and systems engineering team in Cairo',
     changefreq: 'monthly',
@@ -107,11 +107,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'success-stories',
     slug: '/success-stories',
-    title: 'Computer Vision, Overhead Crane & Retail AI Cases | GSD',
+    title: 'Industrial Safety AI, QHSE Automation & Retail Cases | GSD',
     description:
-      'Verified deployments: cement kiln & paper packaging fire & smoke AI, overhead crane & restricted zone safety, AI driver cameras (DMS/ADAS), and AI store people counting.',
+      '6 verified deployments: cement & paper fire/PPE Detection, Mobile Phone Detection, Predictive Safety Analytics, Oil & Gas fleet DMS & People Counting & Heatmaps.',
     keywords:
-      'paper packaging fire prevention AI Egypt, overhead crane AI safety, fire and smoke detection case study, AI driver camera fleet safety, AI counting retail footfall, face recognition attendance Egypt',
+      'Industrial Safety AI, QHSE Automation, PPE Detection, Mobile Phone Detection, Predictive Safety Analytics, Occupational Health & Safety, Oil & Gas Safety, Retail Video Analytics, People Counting & Heatmaps, CCTV AI Integration, paper packaging fire prevention AI Egypt',
     ogImage: '/src/assets/images/stories_cement_fleet_1794852242743.jpg',
     ogImageAlt: 'Heavy industry and commercial truck fleet protected by AI video and driver cameras',
     changefreq: 'weekly',
@@ -120,11 +120,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'partners',
     slug: '/our-partners',
-    title: 'AI Camera, Video & Document Management Partners | GSD',
+    title: 'AI Security, VAAS & Computer Vision Partners MEA | GSD',
     description:
-      'Official MEA partner for Carrot Vision, Eocortex, Makkook, Aipix, AIS, Howen AI driver cameras, Claromentis document management, Augnito & TSPlus.',
+      'Authorized Egypt & MEA partner for Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, Howen DMS, AIS, Claromentis IDP & Augnito.',
     keywords:
-      'Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, Howen AI driver camera, AIS edge AI, Claromentis document management, Augnito',
+      'AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, Howen AI driver camera, AIS edge AI, Claromentis, Augnito',
     ogImage: '/assets/aistudio/logo-GSD_a8de37a5.jpg',
     ogImageAlt: 'GSD Technologies Egypt — Digital Transformation Experts',
     changefreq: 'monthly',
@@ -133,11 +133,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'contact',
     slug: '/contact-us',
-    title: 'Request an AI Video, HSE or Retail AI Demo | GSD Cairo',
+    title: 'Book an AI Video Analytics & HSE AI Solutions Demo | GSD',
     description:
-      'Book a live video analytics, PPE detection, document management, or Virtual Retail Manager demo. Contact sales@gsd-me.com or +20 102 631 2200.',
+      'Schedule a CCTV AI Integration, PPE Detection, QHSE Automation, Retail Video Analytics, or Intelligent Document Processing demo at sales@gsd-me.com.',
     keywords:
-      'request AI video analytics demo, PPE detection Egypt contact, document management demo Cairo, virtual retail manager demo, sales@gsd-me.com',
+      'AI Video Analytics demo, HSE AI Solutions Egypt, CCTV AI Integration Cairo, PPE Detection POC, QHSE Automation demo, Retail Video Analytics demo, Intelligent Document Processing Cairo, sales@gsd-me.com',
     ogImage: '/assets/aistudio/logo-GSD_a8de37a5.jpg',
     ogImageAlt: 'GSD Technologies Egypt Maadi Cairo office contact card',
     changefreq: 'monthly',
@@ -146,11 +146,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'sol-industrial-hse',
     slug: '/solutions/industrial-hse-video-analytics',
-    title: 'AI HSE Compliance Egypt & PPE Detection Camera System | GSD',
+    title: 'Industrial Safety AI, HSE AI Solutions & PPE Detection | GSD',
     description:
-      'AI HSE compliance Egypt & Saudi Arabia via Carrot Vision AI: PPE detection camera system, industrial fire and smoke video analytics & overhead crane safety monitoring Egypt.',
+      'Industrial HSE & Occupational Health & Safety via CCTV AI Integration: PPE Detection, Oil & Gas Safety, Mobile Phone Detection, QHSE Automation & fire AI.',
     keywords:
-      'AI HSE compliance Egypt, PPE detection camera system, industrial fire and smoke video analytics, overhead crane safety monitoring Egypt, Carrot Vision AI Egypt, thermal RDF hotspot monitoring, PLC safety interlocks',
+      'HSE AI Solutions, AI Safety, Industrial HSE, Occupational Health & Safety, Industrial Safety AI, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Mobile Phone Detection, AI Video Analytics, Computer Vision, CCTV, Carrot Vision AI Egypt',
     ogImage: '/src/assets/images/solution_carrot_vision_1794865969929.jpg',
     ogImageAlt: 'Carrot Vision industrial HSE AI monitoring PPE compliance and overhead cranes',
     changefreq: 'weekly',
@@ -159,11 +159,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'sol-retail-malls-compounds',
     slug: '/solutions/retail-malls-smart-compounds',
-    title: 'LPR Gate Control, Retail Footfall & Mall Heatmaps Egypt | GSD',
+    title: 'Retail Video Analytics, People Counting & Heatmaps | GSD',
     description:
-      'Retail footfall counting Egypt, POS camera integration Egypt, mall heatmap video analytics, customer demographic camera AI, LPR gate control Egypt & ANPR camera system Cairo.',
+      'Retail Video Analytics, People Counting & Heatmaps, POS CCTV AI Integration, AI Security, VAAS & LPR gate control for malls, retail chains, and compounds.',
     keywords:
-      'LPR gate control Egypt, ANPR camera system Cairo, perimeter intrusion AI analytics, ONVIF AI video analytics Egypt, retail footfall counting Egypt, mall heatmap video analytics, POS camera integration Egypt, customer demographic camera AI',
+      'Retail Video Analytics, People Counting & Heatmaps, AI Video Analytics, Video Analytics, Computer Vision, AI Security, VAAS, CCTV, CCTV AI Integration, LPR gate control Egypt, ANPR camera system Cairo, POS camera integration Egypt',
     ogImage: '/src/assets/images/solutions_smart_facility_1794852240500.jpg',
     ogImageAlt: 'Commercial mall and smart compound monitored by AI counting and LPR cameras',
     changefreq: 'weekly',
@@ -172,11 +172,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'sol-fleet-dms',
     slug: '/solutions/fleet-driver-monitoring-dms',
-    title: 'AI Fleet Driver Monitoring Egypt & DMS Dashcam Safety | GSD',
+    title: 'Oil & Gas Safety, Fleet DMS & Mobile Phone Detection | GSD',
     description:
-      'AI fleet driver monitoring Egypt & Saudi Arabia: rugged DMS dashcam fleet safety for fatigue, microsleep, mobile phone distraction & forward ADAS collision alerts.',
+      'AI Safety & Oil & Gas Safety for commercial fleets: in-cabin DMS fatigue and Mobile Phone Detection, Predictive Safety Analytics & ADAS collision alerts.',
     keywords:
-      'AI fleet driver monitoring Egypt, DMS dashcam fleet safety, Howen AI dashcam Egypt, truck fatigue detection DMS, ADAS collision warning fleet Egypt',
+      'Oil & Gas Safety, AI Safety, Mobile Phone Detection, Predictive Safety Analytics, AI Video Analytics, Computer Vision, Industrial Safety AI, AI fleet driver monitoring Egypt, DMS dashcam fleet safety, Howen AI dashcam Egypt',
     ogImage: '/src/assets/images/stories_cement_fleet_1794852242743.jpg',
     ogImageAlt: 'Commercial heavy truck logistics fleet protected by in-cabin DMS and ADAS cameras',
     changefreq: 'weekly',
@@ -185,11 +185,11 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'sol-decision-intelligence',
     slug: '/solutions/decision-intelligence-makkook',
-    title: 'Makkook Decision Intelligence Egypt & AI Production Scheduling',
+    title: 'Makkook Decision Intelligence AI & Supply Chain OS | GSD',
     description:
-      'Makkook decision intelligence Egypt & MEA: 60+ engines for AI production scheduling, multi-echelon safety stock, 98%+ on-time fleet dispatch & retail margins.',
+      'Artificial Intelligence decision OS with 60+ engines for production scheduling, Predictive Safety Analytics alignment, fleet routing & Intelligent Document Processing.',
     keywords:
-      'Makkook decision intelligence Egypt, AI production scheduling, supply chain optimization MEA, multi-drop route optimization Egypt',
+      'AI, Artificial Intel, Artificial Intelligence, Makkook decision intelligence Egypt, AI production scheduling, Predictive Safety Analytics, Intelligent Document Processing, supply chain optimization MEA',
     ogImage: '/src/assets/images/solution_makkook_dios_1794865969666.jpg',
     ogImageAlt: 'Makkook DIOS algorithmic optimization across production lines and logistics dispatch',
     changefreq: 'weekly',

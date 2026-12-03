@@ -288,7 +288,7 @@ export const SOLUTION_SUBPAGES: SolutionSubpageData[] = [
           'Implemented smart perimeter surveillance, access intelligence, and facility safety monitoring across resort gates and public zones.',
       },
     ],
-    demoPreselect: 'Retail Command & Virtual Manager — Retail AI & Virtual Manager',
+    demoPreselect: 'Retail Command & Virtual Manager — Retail Video Analytics & Virtual Manager',
   },
   {
     id: 'sol-fleet-dms',

@@ -522,11 +522,11 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
     category: 'Industrial HSE & Video AI',
     name: 'Carrot Vision AI',
     partner: 'The Automated QHSE Engineer · 100% On-Site',
-    headline: 'The leading QHSE management system based on CCTV cameras—monitoring 24/7 with 18+ safety checks',
+    headline: 'Industrial Safety AI & QHSE Automation on existing CCTV—monitoring 24/7 with 18+ safety checks',
     summary:
-      'Trusted by Heidelberg Materials, Orascom CPD, Arabian Cement, and Powerhouse. Connects to existing CCTV and runs 100% locally on-site—pairing PPE, fall, forklift, fire/smoke, thermal, and crane-zone detections with worker Face ID and visual RCA/CAPA reporting.',
+      'Trusted by Heidelberg Materials, Orascom CPD, Arabian Cement, and Powerhouse for Industrial HSE, Oil & Gas Safety, and Occupational Health & Safety. Delivers CCTV AI Integration and Predictive Safety Analytics locally on-site—pairing PPE Detection, Mobile Phone Detection, fall, forklift, fire/smoke, thermal, and crane-zone detections with Face ID and visual RCA/CAPA reporting.',
     highlights: [
-      'Worker Safety & Habits — PPE (hard hats, vests, gloves, goggles, boots), approved coveralls, fall detection ("Man Down"), phone distraction, seat belt, smoking & CO',
+      'Worker Safety & Habits — PPE Detection (hard hats, vests, gloves, goggles, boots), approved coveralls, fall detection ("Man Down"), Mobile Phone Detection, seat belt, smoking & CO',
       'Critical Hazards & Thermal — early flame and smoke plume alerts, gas/vapor warnings, and thermal hotspot tracking (e.g., 153.8°C RDF pile detection before ignition)',
       'Zones, Cranes & Forklifts — restricted zone headcount/time rules, workers under hanging crane loads, forklift speed/aisle safety, perimeter trespassing & camera sabotage',
       '100% On-Site Control & Standards — local plant servers (footage never leaves site), Face ID violator matching, Email/WhatsApp/PLC triggers, supporting PTW, LOTO, COSHH & ALARP KPIs',
@@ -590,14 +590,14 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
   {
     id: 'aipix',
     index: '04',
-    category: 'VSaaS & Cloud Surveillance',
+    category: 'VAAS / VSaaS & AI Security',
     name: 'Aipix Suite',
-    partner: 'Aipix Security · Telecoms & ISPs VAS',
-    headline: 'High-margin white-label cloud AI video & surveillance with native billing integration',
+    partner: 'Aipix Security · Telecoms & ISPs VAAS',
+    headline: 'High-margin white-label cloud AI Video Analytics (VAAS / VSaaS) & AI Security with native billing',
     summary:
-      'Eliminate local physical recording infrastructure and stream encrypted feeds from IP and AI cameras directly to telco hubs—with 24/7 continuous storage, WebRTC zero-latency video, and smart intercom.',
+      'Eliminate local physical recording infrastructure and stream encrypted feeds from CCTV and AI cameras directly to telco hubs—delivering 24/7 cloud storage, WebRTC zero-latency AI Security, and smart intercom.',
     highlights: [
-      'Cloud VSaaS — 24/7 continuous encrypted storage to telco hubs, eliminating on-premises DVR/NVR hardware with 99% ONVIF IP camera support',
+      'Cloud VAAS / VSaaS — 24/7 continuous encrypted storage to telco hubs, eliminating on-premises DVR/NVR hardware with 99% ONVIF CCTV camera support',
       'Edge AI Video Analytics — LPR vehicle tracking, fire & smoke detection, and GDPR-compliant face recognition',
       'Smart Intercom — plug & play onboarding with cloud-authenticated biometric/keyless doors and temporary guest QR keys',
       'Subscriber App — 100% white-label operator mobile app with WebRTC zero-latency feeds, mobile video calls, and instant push alert widgets',
@@ -635,12 +635,12 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
   {
     id: 'gsd-docai',
     index: '06',
-    category: 'Document Management & Workplace',
+    category: 'Intelligent Document Processing & DMS',
     name: 'GSD-DocAi & Workplace',
     partner: 'GSD-DocAi · Claromentis · Augnito · TSPlus',
-    headline: 'Compliant, auditable AI document management system (DMS) & digital workplace',
+    headline: 'Compliant, auditable Intelligent Document Processing (IDP), DMS & digital workplace',
     summary:
-      'Enterprise document management, intranet, process automation, and clinical voice AI—led by GSD-DocAi to replace scattered files and slow approvals with full production deployment in four weeks.',
+      'Enterprise Intelligent Document Processing, intranet, process automation, and clinical voice AI—led by GSD-DocAi to replace scattered files and slow approvals with full production deployment in four weeks.',
     highlights: [
       'Document Management Challenge — eliminates scattered documents, manual retention bottlenecks, and slow approvals creating compliance risk',
       'Four-Tier Document Management — scanner ingestion, neural OCR, SLA approval workflows, and governed cloud archive with Claromentis & TSPlus',
@@ -685,12 +685,12 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
   {
     id: 'retail-command',
     index: '08',
-    category: 'Retail AI & Virtual Manager',
+    category: 'Retail Video Analytics & Virtual Manager',
     name: 'Retail Command & Virtual Manager',
-    partner: 'Dual-Camera HR + POS Sync · 10–50+ Branches',
-    headline: 'Real-time store visibility, staff-subtracted true conversion, and AI oversight across every branch',
+    partner: 'People Counting & Heatmaps + POS Sync · 10–50+ Branches',
+    headline: 'Retail Video Analytics, People Counting & Heatmaps, and staff-subtracted true conversion',
     summary:
-      'Pairs dedicated entrance/exit computer vision cameras with live POS synchronization—filtering active staff out of footfall to deliver True Conversion Rate, AOV, UPT, and automated Virtual Manager recommendations.',
+      'Pairs entrance/exit Computer Vision CCTV with live POS synchronization—filtering active staff out of People Counting & Heatmaps to deliver True Conversion Rate, AOV, UPT, and automated Virtual Manager recommendations.',
     highlights: [
       'Dual-Camera HR & Attendance — automated entrance/exit staff detection and continuous headcount of on-duty employees in-store',
       'True Customer Footfall — algorithmic subtraction removes on-duty staff entries for clean unique visitors, gender split, and repeat traffic',

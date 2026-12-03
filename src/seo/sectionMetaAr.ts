@@ -10,29 +10,29 @@ export interface SectionSeoArConfig {
 
 export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
   top: {
-    title: 'حلول السلامة المهنية بالذكاء الاصطناعي وكشف مهمات الوقاية وتحليل الفيديو | GSD مصر',
+    title: 'تحليلات الفيديو بالذكاء الاصطناعي وحلول السلامة المهنية (HSE AI) | GSD مصر',
     description:
-      'تحويل كاميرات المراقبة إلى منظومة للتحقق من مهمات الوقاية (PPE)، والإنذار المبكر للحريق والدخان، ومراقبة الأوناش، وبوابات LPR، ومراقبة السائقين DMS في مصر والسعودية.',
+      'تحليلات الفيديو بالذكاء الاصطناعي، وحلول السلامة الصناعية (HSE AI)، ودمج الذكاء الاصطناعي بكاميرات CCTV، وكشف مهمات الوقاية، وأتمتة QHSE ومعالجة الوثائق الذكية.',
     keywords:
-      'السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية, التحكم بالبوابات LPR القاهرة, GSD Technologies مصر',
+      'AI, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية, GSD Technologies مصر',
     ogImageAlt: 'غرفة عمليات الذكاء الاصطناعي وتحليل الفيديو التابعة لشركة GSD Technologies',
     breadcrumbName: 'GSD Technologies مصر',
   },
   ecosystem: {
-    title: 'منظومة Carrot Vision وEocortex وCloud VSaaS وذكاء القرار في مصر | GSD',
+    title: 'منظومة AI Video Analytics وVAAS وأتمتة QHSE ومعالجة الوثائق | GSD',
     description:
-      'نشر منظومات Carrot Vision للسلامة، وشراكة Eocortex المعتمدة، والمراقبة السحابية Aipix، ومكوك لذكاء القرار وجدولة الإنتاج، وكاميرات السائقين DMS، ومنظومة GSD-DocAi.',
+      'نشر منظومات Carrot Vision للسلامة الصناعية، وEocortex، والمراقبة السحابية Aipix VAAS، ومكوك لذكاء القرار، وكاميرات السائقين DMS لرصد الهاتف، وGSD-DocAi لمعالجة الوثائق الذكية.',
     keywords:
-      'Carrot Vision مصر, شريك Eocortex مصر, Cloud VSaaS الشرق الأوسط, مكوك لذكاء القرار, جدولة الإنتاج بالذكاء الاصطناعي, كاميرات السائقين DMS, GSD-DocAi',
+      'AI Video Analytics, VAAS, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, Retail Video Analytics, People Counting & Heatmaps, Mobile Phone Detection, AI Security, Carrot Vision مصر, شريك Eocortex مصر, Cloud VSaaS الشرق الأوسط, مكوك لذكاء القرار, GSD-DocAi',
     ogImageAlt: 'الرؤية الحاسوبية الصناعية ومراقبة مهمات الوقاية والأوناش العلوية',
     breadcrumbName: 'منظومة الخدمات',
   },
   solutions: {
-    title: 'تحليلات الفيديو ONVIF وبوابات LPR وحساب زوار التجزئة في مصر | GSD',
+    title: 'حلول السلامة الصناعية HSE وتحليل فيديو التجزئة والأمن الذكي | GSD مصر',
     description:
-      'حلول تحليل الفيديو المتوافقة مع ONVIF لبوابات اللوحات LPR في القاهرة، وحماية المحيط من التسلل، وحساب زوار المتاجر والمولات والخرائط الحرارية.',
+      'حلول دمج الذكاء الاصطناعي بكاميرات CCTV للسلامة والصحة المهنية، وسلامة النفط والغاز، وبوابات اللوحات LPR في القاهرة، وعدّ الزوار والخرائط الحرارية للتجزئة والمولات.',
     keywords:
-      'بوابات LPR مصر, كاميرات قراءة اللوحات القاهرة, حماية المحيط بالذكاء الاصطناعي, حساب زوار التجزئة مصر, الخرائط الحرارية للمولات, ربط الكاميرات بنقاط البيع POS',
+      'Industrial HSE, Occupational Health & Safety, Industrial Safety AI, Oil & Gas Safety, PPE Detection, Predictive Safety Analytics, People Counting & Heatmaps, Retail Video Analytics, AI Security, بوابات LPR مصر, كاميرات قراءة اللوحات القاهرة, حساب زوار التجزئة مصر, الخرائط الحرارية للمولات',
     ogImageAlt: 'كاميرات ذكاء اصطناعي للتعرف على الوجوه وحساب الزوار وسلامة المنشآت',
     breadcrumbName: 'الحلول',
   },
