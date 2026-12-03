@@ -26,11 +26,12 @@ export interface SuccessStory {
   sector: string;
   location: string;
   roiMetric: string;
-  iconKey: 'cement' | 'manufacturing' | 'workshop' | 'fleet' | 'retail';
+  iconKey: 'cement' | 'paper' | 'manufacturing' | 'workshop' | 'fleet' | 'retail';
   title: string;
   challenge: string;
   solutionPoints: string[];
   outcome: string;
+  image: { src: string; alt: string };
 }
 
 export interface PartnerItem {
@@ -892,6 +893,31 @@ export const SUCCESS_STORIES: SuccessStory[] = [
       'Restricted zone boundary alerts, early fire/smoke plume detection, and material segment counting on local on-site servers',
     ],
     outcome: 'Unified 100% on-site QHSE AI backbone delivering group-level HSE KPIs and visual RCA visibility across all three plants.',
+    image: {
+      src: '/src/assets/images/case_cement_plants_1796287612694.jpg',
+      alt: 'Egyptian cement manufacturing plant packing line and rotary kiln monitored by thermal and industrial CCTV cameras with engineers in PPE',
+    },
+  },
+  {
+    id: 'paper-packaging',
+    sector: 'Paper & Packaging Manufacturing',
+    location: 'Slitting Lines, Bale Warehouses & Boilers · Egypt',
+    roiMetric: '70% CAPEX Saved · 85%+ Fewer Hazards · 0 Camera Replacement',
+    iconKey: 'paper',
+    title: 'How a Leading Egyptian Paper & Packaging Manufacturer Automated Plant Safety & Fire Prevention',
+    challenge:
+      'Rolled out across a high-speed paper and corrugated board facility in Egypt—requiring 24/7 oversight of high-speed slitting and rewinding lines, waste paper bale warehouses, boiler rooms, and loading bays without replacing existing CCTV.',
+    solutionPoints: [
+      'Early Fire, Smoke & Smoking Detection: Visual smoke/flame alerts and instant smoking violation triggers across high-risk paper dust zones and waste bale storage before ignition.',
+      'PPE & Mobile Distraction Compliance: Automated helmet/vest verification and mobile phone usage alerts near high-speed slitting/rewinding machines with zero camera replacement.',
+      'Restricted Zone & Trespassing Protection: Virtual perimeter boundaries protecting high-voltage transformer rooms, boilers, and forklift lanes on local on-site servers.',
+    ],
+    outcome:
+      'Unified 100% on-site QHSE AI backbone saving 70% in CAPEX, cutting safety hazards by 85%+, and delivering instant visual alerts to prevent catastrophic fire downtime.',
+    image: {
+      src: '/src/assets/images/case_paper_packaging_1796287617216.jpg',
+      alt: 'High-speed paper slitting and rewinding line and stacked waste paper bale warehouse protected by overhead AI safety CCTV cameras',
+    },
   },
   {
     id: 'heavy-manufacturing',
@@ -908,6 +934,10 @@ export const SUCCESS_STORIES: SuccessStory[] = [
       'Automated PPE violation alerts paired with worker Face ID matching and Events Module CAPA assignment',
     ],
     outcome: 'Shifted plant safety from reactive manual spot checks to automated, evidence-backed LTIFR and TRIR reduction.',
+    image: {
+      src: '/src/assets/images/case_heavy_manufacturing_1796287616248.jpg',
+      alt: 'Heavy steel manufacturing hall with yellow overhead gantry crane, marked restricted crane zone, boiler piping, and PPE-equipped operators',
+    },
   },
   {
     id: 'mechanical-workshops',
@@ -924,6 +954,10 @@ export const SUCCESS_STORIES: SuccessStory[] = [
       'Direct Email, WhatsApp, and control-room alerts routing tagged evidence snapshots straight to shift HSE supervisors',
     ],
     outcome: 'Eliminated blind spots across high-risk maintenance shifts while keeping sensitive plant video 100% inside local servers.',
+    image: {
+      src: '/src/assets/images/case_mechanical_workshop_1796287617648.jpg',
+      alt: 'Industrial mechanical maintenance workshop and high-pressure pump hall monitored by wall-mounted AI security cameras',
+    },
   },
   {
     id: 'gas-fleet',
@@ -940,6 +974,10 @@ export const SUCCESS_STORIES: SuccessStory[] = [
       'Rugged 3-channel MDVR telemetry syncing cab, front-road, and exterior feeds to central fleet HSE dispatch',
     ],
     outcome: 'Delivered instant audible in-cab intervention integrated directly into the operator’s existing fleet tracking platform.',
+    image: {
+      src: '/src/assets/images/case_gas_fleet_1796287618846.jpg',
+      alt: 'Commercial gas and LNG tanker truck fleet parked at an Egyptian energy logistics highway depot equipped with DMS and ADAS AI dashcams',
+    },
   },
   {
     id: 'fashion-retail',
@@ -956,6 +994,10 @@ export const SUCCESS_STORIES: SuccessStory[] = [
       'One-click CSV, Excel, and PDF reporting paired with automated multi-branch HR attendance verification',
     ],
     outcome: 'Converted existing store CCTV into a zero-disruption retail analytics and attendance platform across all locations.',
+    image: {
+      src: '/src/assets/images/case_fashion_retail_1796287618322.jpg',
+      alt: 'Modern multi-branch fashion retail boutique in Cairo monitored by ceiling-mounted AI footfall counting and analytics dome cameras',
+    },
   },
 ];
 

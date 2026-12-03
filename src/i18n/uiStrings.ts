@@ -157,6 +157,7 @@ export interface UiStrings {
     ctaLabel: string;
     bookPocPrefix: string;
     deployedCapabilities: string;
+    businessImpact: string;
     bookSelectedPoc: string;
     clientsEyebrow: string;
     clientsHeading: string;
@@ -269,7 +270,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       directoryEyebrow: 'Enterprise Architecture · Egypt & Saudi Arabia',
       directoryHeading: 'Explore GSD Technologies by platform, role, or deployment proof',
       directorySubcopy:
-        'Navigate directly to dedicated pages for company background, all 8 AI platforms, vertical blueprints, 5 regional case studies, and authorized partners.',
+        'Navigate directly to dedicated pages for company background, all 8 AI platforms, vertical blueprints, 6 regional case studies, and authorized partners.',
       directoryCards: [
         {
           id: 'about',
@@ -300,7 +301,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '04',
           title: 'Case Studies & POC Proof',
           subtitle:
-            '5 verified Egyptian deployments across cement plants, heavy manufacturing, workshops, gas transport fleets, and fashion retail.',
+            '6 verified Egyptian deployments across cement plants, paper & packaging, heavy manufacturing, workshops, gas transport fleets, and fashion retail.',
           cta: 'Open Case Studies Page',
         },
         {
@@ -322,7 +323,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       ],
       customersEyebrow: 'Trusted by Industry Leaders',
       customersHeading: 'Production AI deployments across Egypt & MEA',
-      customersLink: 'Read 5 Enterprise Case Studies',
+      customersLink: 'Read 6 Enterprise Case Studies',
       bottomCtaEyebrow: 'Maadi, Cairo Engineering Hub',
       bottomCtaTitle: 'Ready to transform your operations?',
       bottomCtaBody:
@@ -442,12 +443,13 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     caseStudies: {
       breadcrumb: 'Case Studies',
       eyebrow: 'Field Deployments & POC Proof · Egypt & MEA',
-      title: 'Verified ROI across 5 Egyptian industry deployments',
+      title: 'Verified ROI across 6 Egyptian industry deployments',
       description:
-        'Real production environments—from cement kilns, heavy manufacturing, and mechanical workshops to gas transport fleets and multi-branch fashion retail.',
+        'Real production environments—from cement kilns, paper & packaging plants, heavy manufacturing, and mechanical workshops to gas transport fleets and multi-branch fashion retail.',
       ctaLabel: 'Book a Site POC',
       bookPocPrefix: 'Book POC for',
       deployedCapabilities: 'Deployed Capabilities',
+      businessImpact: 'Business Impact',
       bookSelectedPoc: 'Book a POC for This Use Case',
       clientsEyebrow: 'Trusted by Industry Leaders',
       clientsHeading: 'Enterprise clients running GSD AI systems in Egypt & MEA',
@@ -565,7 +567,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       directoryEyebrow: 'الهيكل المؤسسي · مصر والمملكة العربية السعودية',
       directoryHeading: 'تصفح حلول GSD Technologies حسب المنصة أو الدور الوظيفي أو نتائج التشغيل',
       directorySubcopy:
-        'انتقل مباشرةً إلى الصفحات المتخصصة للتعريف بالشركة، وجميع المنصات الثماني للذكاء الاصطناعي، والحلول القطاعية، و5 دراسات حالة موثقة، وشركائنا المعتمدين.',
+        'انتقل مباشرةً إلى الصفحات المتخصصة للتعريف بالشركة، وجميع المنصات الثماني للذكاء الاصطناعي، والحلول القطاعية، و6 دراسات حالة موثقة، وشركائنا المعتمدين.',
       directoryCards: [
         {
           id: 'about',
@@ -596,7 +598,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '04',
           title: 'دراسات الحالة وإثبات الجدوى (POC)',
           subtitle:
-            '5 مشاريع مصرية موثقة في مصانع الأسمنت، الصناعات الثقيلة، الورش الميكانيكية، أساطيل نقل الغاز، وسلاسل الأزياء.',
+            '6 مشاريع مصرية موثقة في مصانع الأسمنت، الورق والكرتون، الصناعات الثقيلة، الورش الميكانيكية، أساطيل نقل الغاز، وسلاسل الأزياء.',
           cta: 'افتح دراسات الحالة',
         },
         {
@@ -618,7 +620,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       ],
       customersEyebrow: 'شركاء النجاح في كبرى المؤسسات',
       customersHeading: 'مشاريع ذكاء اصطناعي عاملة في مصر والشرق الأوسط وأفريقيا',
-      customersLink: 'استعرض 5 دراسات حالة مؤسسية',
+      customersLink: 'استعرض 6 دراسات حالة مؤسسية',
       bottomCtaEyebrow: 'المركز الهندسي بالمعادي — القاهرة',
       bottomCtaTitle: 'هل أنت مستعد لتطوير عملياتك التشغيلية؟',
       bottomCtaBody:
@@ -738,12 +740,13 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     caseStudies: {
       breadcrumb: 'دراسات الحالة',
       eyebrow: 'التطبيقات الميدانية وإثبات الجدوى · مصر والمنطقة',
-      title: 'عائد استثماري موثق عبر 5 مشاريع صناعية وتجارية في مصر',
+      title: 'عائد استثماري موثق عبر 6 مشاريع صناعية وتجارية في مصر',
       description:
-        'بيئات تشغيلية فعلية — من أفران الأسمنت والصناعات الثقيلة والورش الميكانيكية إلى أساطيل نقل الغاز وسلاسل الأزياء متعددة الفروع.',
+        'بيئات تشغيلية فعلية — من أفران الأسمنت ومصانع الورق والكرتون والصناعات الثقيلة والورش الميكانيكية إلى أساطيل نقل الغاز وسلاسل الأزياء متعددة الفروع.',
       ctaLabel: 'احجز تجربة ميدانية (POC)',
       bookPocPrefix: 'احجز تجربة ميدانية لقطاع:',
-      deployedCapabilities: 'القدرات المُنفّذة في الموقع',
+      deployedCapabilities: 'القدرات والوحدات المفعّلة',
+      businessImpact: 'العائد التشغيلي',
       bookSelectedPoc: 'احجز تجربة ميدانية لهذا النموذج',
       clientsEyebrow: 'شركاء النجاح في المنطقة',
       clientsHeading: 'مؤسسات تعتمد على منظومات GSD في مصر والشرق الأوسط وأفريقيا',

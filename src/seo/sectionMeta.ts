@@ -109,9 +109,9 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     slug: '/success-stories',
     title: 'Computer Vision, Overhead Crane & Retail AI Cases | GSD',
     description:
-      'Verified deployments: cement kiln fire & smoke AI, overhead crane & restricted zone safety, AI driver cameras (DMS/ADAS), and AI store people counting.',
+      'Verified deployments: cement kiln & paper packaging fire & smoke AI, overhead crane & restricted zone safety, AI driver cameras (DMS/ADAS), and AI store people counting.',
     keywords:
-      'overhead crane AI safety, fire and smoke detection case study, AI driver camera fleet safety, AI counting retail footfall, face recognition attendance Egypt',
+      'paper packaging fire prevention AI Egypt, overhead crane AI safety, fire and smoke detection case study, AI driver camera fleet safety, AI counting retail footfall, face recognition attendance Egypt',
     ogImage: '/src/assets/images/stories_cement_fleet_1794852242743.jpg',
     ogImageAlt: 'Heavy industry and commercial truck fleet protected by AI video and driver cameras',
     changefreq: 'weekly',

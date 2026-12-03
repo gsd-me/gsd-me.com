@@ -7,6 +7,7 @@ import {
   Check,
   Clock,
   Factory,
+  Flame,
   Globe,
   Layers,
   Loader2,
@@ -40,6 +41,7 @@ import {UI_STRINGS} from './i18n/uiStrings';
 
 const STORY_ICONS = {
   cement: Factory,
+  paper: Flame,
   manufacturing: ShieldAlert,
   workshop: Wrench,
   fleet: Truck,
@@ -2061,8 +2063,8 @@ export default function App() {
 
               <section className="bg-[#040B29] py-12 text-white sm:py-16">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                  <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12">
-                    {/* Story Selector List */}
+                  <div className="grid grid-cols-1 items-start gap-6 sm:gap-8 lg:grid-cols-12">
+                    {/* Story Selector List with Dedicated Thumbnails */}
                     <div className="flex min-w-0 flex-col gap-3 lg:col-span-5">
                       {content.successStories.map((story) => {
                         const isCurrent = story.id === activeStory.id;
@@ -2070,9 +2072,9 @@ export default function App() {
                         return (
                           <div
                             key={story.id}
-                            className={`rounded-xl border p-4 transition-colors duration-150 sm:p-5 ${
+                            className={`rounded-xl border p-3.5 transition-colors duration-150 sm:p-4 ${
                               isCurrent
-                                ? 'border-[#BDE5F6]/50 bg-[#08164D]'
+                                ? 'border-[#BDE5F6]/60 bg-[#08164D]'
                                 : 'border-white/10 bg-white/5 hover:border-white/25 hover:bg-white/10'
                             }`}
                           >
@@ -2081,20 +2083,29 @@ export default function App() {
                               onClick={() => setSelectedStoryId(story.id)}
                               className="w-full text-start"
                             >
-                              <div className="flex items-start gap-3">
-                                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-white/15 bg-white/5 text-[#BDE5F6]">
-                                  <StoryIcon className="h-4 w-4" />
+                              <div className="flex items-start gap-3.5">
+                                <div className="relative h-20 w-24 shrink-0 overflow-hidden rounded-lg border border-white/15 bg-[#040B29] sm:h-22 sm:w-28">
+                                  <ResilientImage
+                                    key={story.image.src}
+                                    src={story.image.src}
+                                    alt={story.image.alt}
+                                    fallbackTitle={story.sector}
+                                    className="h-full w-full object-cover object-center"
+                                  />
+                                  <div className="absolute bottom-1.5 start-1.5 flex h-6 w-6 items-center justify-center rounded bg-[#040B29]/85 text-[#BDE5F6]">
+                                    <StoryIcon className="h-3.5 w-3.5" />
+                                  </div>
                                 </div>
                                 <div className="min-w-0 flex-1">
-                                  <div className="flex flex-wrap items-center gap-2 text-xs text-[#BDE5F6]">
+                                  <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-[#BDE5F6]">
                                     <span>{story.sector}</span>
                                     <span aria-hidden="true">·</span>
                                     <span className="text-slate-300">{story.location}</span>
                                   </div>
-                                  <div className="mt-1.5 font-display text-base font-semibold text-white">
+                                  <div className="mt-1 font-display text-sm font-semibold leading-snug text-white sm:text-base">
                                     {story.title}
                                   </div>
-                                  <div className="mt-2 font-mono text-[11px] text-[#BDE5F6] tabular-nums">
+                                  <div className="mt-1.5 font-mono text-[11px] text-[#BDE5F6] tabular-nums">
                                     {story.roiMetric}
                                   </div>
                                 </div>
@@ -2120,59 +2131,63 @@ export default function App() {
                       })}
                     </div>
 
-                    {/* Active Story Breakdown */}
-                    <div className="flex min-w-0 flex-col justify-between overflow-hidden rounded-xl border border-white/15 bg-[#08164D] lg:col-span-7">
-                      <div className="relative h-48 w-full overflow-hidden border-b border-white/10 sm:h-60">
+                    {/* Active Story Breakdown — Sticky & Content-Fitted (Zero Blank Space) */}
+                    <div className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-white/15 bg-[#08164D] lg:sticky lg:top-24 lg:col-span-7">
+                      <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-white/10 bg-[#040B29]">
                         <ResilientImage
-                          src={content.sectionImages.storiesCementFleet.src}
-                          alt={content.sectionImages.storiesCementFleet.alt}
+                          key={activeStory.image.src}
+                          src={activeStory.image.src}
+                          alt={activeStory.image.alt}
                           fallbackTitle={activeStory.sector}
                           className="h-full w-full object-cover object-center"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#08164D] via-[#08164D]/35 to-transparent" />
-                        <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-center justify-between gap-2 px-5 pb-4 text-xs text-[#BDE5F6] sm:px-9">
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#08164D] via-[#08164D]/25 to-transparent" />
+                        <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-center justify-between gap-2 px-5 pb-4 text-xs text-[#BDE5F6] sm:px-8">
                           <div className="flex flex-wrap items-center gap-2">
-                            <span>{activeStory.sector}</span>
+                            <span className="font-semibold text-white">{activeStory.sector}</span>
                             <span aria-hidden="true">·</span>
                             <span>{activeStory.location}</span>
                           </div>
-                          <span className="font-mono text-[#BDE5F6] tabular-nums">
+                          <span className="rounded bg-[#040B29]/80 px-2.5 py-1 font-mono text-[11px] text-[#BDE5F6] tabular-nums backdrop-blur-xs">
                             {activeStory.roiMetric}
                           </span>
                         </div>
                       </div>
 
-                      <div className="flex flex-1 flex-col justify-between p-5 sm:p-9">
-                        <div>
-                          <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
-                            {activeStory.title}
-                          </h2>
-                          <p className="mt-4 text-sm leading-relaxed text-slate-200">
-                            {activeStory.challenge}
-                          </p>
+                      <div className="flex flex-col p-5 sm:p-8">
+                        <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
+                          {activeStory.title}
+                        </h2>
+                        <p className="mt-3 text-sm leading-relaxed text-slate-200">
+                          {activeStory.challenge}
+                        </p>
 
-                          <div className="mt-7 border-t border-white/10 pt-6">
-                            <h3 className="text-xs font-semibold tracking-wide text-[#BDE5F6]">
-                              {t.caseStudies.deployedCapabilities}
-                            </h3>
-                            <ul className="mt-4 space-y-3">
-                              {activeStory.solutionPoints.map((point) => (
-                                <li
-                                  key={point}
-                                  className="flex items-start gap-3 text-sm leading-relaxed text-slate-200"
-                                >
-                                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#BDE5F6]" />
-                                  <span>{point}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
+                        <div className="mt-6 border-t border-white/10 pt-5">
+                          <h3 className="text-xs font-semibold tracking-wide text-[#BDE5F6]">
+                            {t.caseStudies.deployedCapabilities}
+                          </h3>
+                          <ul className="mt-3.5 space-y-3">
+                            {activeStory.solutionPoints.map((point) => (
+                              <li
+                                key={point}
+                                className="flex items-start gap-3 text-sm leading-relaxed text-slate-200"
+                              >
+                                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#BDE5F6]" />
+                                <span>{point}</span>
+                              </li>
+                            ))}
+                          </ul>
                         </div>
 
-                        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-6">
-                          <p className="max-w-lg text-sm font-medium text-white">
-                            {activeStory.outcome}
-                          </p>
+                        <div className="mt-6 flex flex-wrap items-end justify-between gap-4 border-t border-white/15 pt-5">
+                          <div className="max-w-lg">
+                            <div className="text-xs font-semibold tracking-wide text-[#BDE5F6]">
+                              {t.caseStudies.businessImpact}
+                            </div>
+                            <p className="mt-1.5 text-sm font-medium leading-relaxed text-white">
+                              {activeStory.outcome}
+                            </p>
+                          </div>
                           <button
                             type="button"
                             onClick={() =>
