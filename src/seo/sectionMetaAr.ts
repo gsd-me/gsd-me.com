@@ -66,9 +66,9 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
   partners: {
     title: 'شركاء التكنولوجيا المعتمدون في الرؤية الحاسوبية وأتمتة الأعمال | GSD',
     description:
-      'شريك معتمد في مصر والشرق الأوسط لشركات Carrot Vision وEocortex ومكوك وAipix وAIS وHowen وClaromentis وAugnito وTSPlus.',
+      'شريك معتمد في مصر والشرق الأوسط لشركات Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus.',
     keywords:
-      'شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, وكيل Howen مصر, مكوك لذكاء القرار',
+      'شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط',
     ogImageAlt: 'شعار شركة GSD Technologies مصر — خبراء التحول الرقمي',
     breadcrumbName: 'الشركاء',
   },
@@ -104,7 +104,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'حماية السائقين والشاحنات في مصر والسعودية عبر كاميرات DMS داخل المقصورة لرصد الإرهاق واستخدام الهاتف مع تحذيرات التصادم الأمامي ADAS.',
     keywords:
-      'مراقبة سائقي الأساطيل مصر, كاميرات DMS للشاحنات, نظام ADAS لتفادي التصادم, سلامة أساطيل نقل الغاز, Howen مصر',
+      'مراقبة سائقي الأساطيل مصر, كاميرات DMS للشاحنات, نظام ADAS لتفادي التصادم, سلامة أساطيل نقل الغاز, كاميرات مراقبة السائقين مصر',
     ogImageAlt: 'أساطيل النقل الثقيل المحمية بكاميرات مراقبة السائقين DMS وADAS',
     breadcrumbName: 'مراقبة الأساطيل والسائقين (DMS)',
   },

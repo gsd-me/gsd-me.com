@@ -613,7 +613,7 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
     index: '05',
     category: 'Vehicle AI Monitoring',
     name: 'DMS & ADAS AI Driver Camera',
-    partner: 'Powered by Howen & AIS Fleet Hardware',
+    partner: 'In-Cabin DMS & Forward ADAS · Multi-Channel MDVR',
     headline: 'In-cabin AI driver camera (DMS) and forward-facing ADAS collision prevention in real time',
     summary:
       'Eliminates human error through rugged in-cabin AI driver cameras paired with an ADAS co-pilot—detecting driver distraction, fatigue, and collision risks before road accidents happen.',
@@ -621,15 +621,11 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
       'In-Cabin AI Driver Camera (DMS) — eyes-off-road & phone usage distraction alerts plus microsleep & eye-closure fatigue monitoring',
       'Biometric Driver ID & Alerts — real-time corrective audio/visual cab warnings and face recognition driver verification at cabin entry',
       'ADAS Co-Pilot — forward collision warning (FCW), pedestrian alerts, safe headway monitoring, and real-time lane departure drift alerts',
-      'Fleet Policy Analytics — multi-channel video evidence and compliance reports powered by Howen & AIS vehicle AI hardware',
+      'Fleet Policy Analytics — multi-channel video evidence, driver risk scoring, and centralized fleet safety compliance reports',
     ],
     metrics: [
       { value: 'DMS+ADAS', label: 'Dual cab & road protection' },
       { value: 'Real-Time', label: 'Instant cab & fleet alerts' },
-    ],
-    vendorLogos: [
-      { src: '/assets/partners/howen.png', alt: 'Howen logo' },
-      { src: '/assets/partners/ais.png', alt: 'AIS Artificial Intelligence Systems logo' },
     ],
   },
   {
@@ -1046,15 +1042,6 @@ export const PARTNERS: PartnerItem[] = [
     logoSrc: '/assets/partners/ais.png',
     ecosystemServiceId: 'vehicle-ai',
     ecosystemCta: 'Explore Vehicle & Edge AI in Ecosystem',
-  },
-  {
-    name: 'Howen',
-    domain: 'Vehicle AI & Mobile DVR Hardware',
-    summary:
-      'GSD is an authorized Egypt & MEA solution partner for Howen’s rugged commercial fleet hardware and in-cab AI dashcams. We supply, install, and integrate Howen 3-channel MDVRs with DMS fatigue alerts and forward ADAS collision prevention for oil, gas, and logistics fleets.',
-    logoSrc: '/assets/partners/howen.png',
-    ecosystemServiceId: 'vehicle-ai',
-    ecosystemCta: 'Explore DMS & ADAS Fleet AI in Ecosystem',
   },
   {
     name: 'Claromentis',

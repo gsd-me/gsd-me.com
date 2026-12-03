@@ -296,7 +296,7 @@ export const SOLUTION_SUBPAGES: SolutionSubpageData[] = [
     personaBadge: 'Logistics, Transport & Fleet Managers',
     shortTitle: 'Fleet & AI Driver Monitoring (DMS)',
     hubSummary:
-      'In-cabin AI dashcams detecting driver fatigue, microsleep, phone use & seatbelt gaps paired with forward ADAS collision alerts via Howen & AIS.',
+      'In-cabin AI dashcams detecting driver fatigue, microsleep, phone use & seatbelt gaps paired with forward ADAS collision alerts.',
     eyebrow: 'Commercial Fleets, Gas Transport & Heavy Logistics',
     h1: 'AI Fleet Driver Monitoring Egypt & DMS Dashcam Fleet Safety',
     lead: 'Protect drivers, cargo, and highways across Egypt and Saudi Arabia with rugged in-cabin DMS dashcam fleet safety and forward-facing ADAS co-pilots—catching fatigue, microsleep, mobile phone use, and tailgating in real time.',
@@ -310,14 +310,12 @@ export const SOLUTION_SUBPAGES: SolutionSubpageData[] = [
     },
     platforms: [
       {
-        name: 'Howen Fleet Hardware',
-        role: 'Rugged In-Cab MDVR & Multi-Channel AI Cams',
-        logoSrc: '/assets/partners/howen.png',
+        name: 'In-Cabin DMS & Rugged MDVR',
+        role: 'Multi-Channel AI Dashcams & Biometric Driver Verification',
       },
       {
-        name: 'AIS Edge Vision',
-        role: 'DMS + ADAS Real-Time Co-Pilot Algorithms',
-        logoSrc: '/assets/partners/ais.png',
+        name: 'Forward ADAS Edge Vision',
+        role: 'Real-Time Collision, Lane-Drift & Headway Co-Pilot',
       },
     ],
     kpis: [

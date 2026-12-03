@@ -309,7 +309,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '05',
           title: 'Authorized Technology Partners',
           subtitle:
-            'Official Egypt & MEA system integration for Carrot Vision, Eocortex, Makkook, Aipix, AIS, Howen, Claromentis, Augnito & TSPlus.',
+            'Official Egypt & MEA system integration for Carrot Vision, Eocortex, Makkook, Aipix, AIS, Claromentis, Augnito & TSPlus.',
           cta: 'Open Partners Page',
         },
         {
@@ -606,7 +606,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
           index: '05',
           title: 'شركاء التكنولوجيا المعتمدون',
           subtitle:
-            'تكامل معتمد في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وHowen وClaromentis وAugnito وTSPlus.',
+            'تكامل معتمد في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus.',
           cta: 'افتح صفحة الشركاء',
         },
         {

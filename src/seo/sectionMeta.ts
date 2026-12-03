@@ -122,9 +122,9 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     slug: '/our-partners',
     title: 'AI Security, VAAS & Computer Vision Partners MEA | GSD',
     description:
-      'Authorized Egypt & MEA partner for Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, Howen DMS, AIS, Claromentis IDP & Augnito.',
+      'Authorized Egypt & MEA partner for Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, AIS, Claromentis IDP & Augnito.',
     keywords:
-      'AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, Howen AI driver camera, AIS edge AI, Claromentis, Augnito',
+      'AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, AI driver camera, AIS edge AI, Claromentis, Augnito',
     ogImage: '/assets/aistudio/logo-GSD_a8de37a5.jpg',
     ogImageAlt: 'GSD Technologies Egypt — Digital Transformation Experts',
     changefreq: 'monthly',
@@ -176,7 +176,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'AI Safety & Oil & Gas Safety for commercial fleets: in-cabin DMS fatigue and Mobile Phone Detection, Predictive Safety Analytics & ADAS collision alerts.',
     keywords:
-      'Oil & Gas Safety, AI Safety, Mobile Phone Detection, Predictive Safety Analytics, AI Video Analytics, Computer Vision, Industrial Safety AI, AI fleet driver monitoring Egypt, DMS dashcam fleet safety, Howen AI dashcam Egypt',
+      'Oil & Gas Safety, AI Safety, Mobile Phone Detection, Predictive Safety Analytics, AI Video Analytics, Computer Vision, Industrial Safety AI, AI fleet driver monitoring Egypt, DMS dashcam fleet safety, ADAS collision warning Egypt',
     ogImage: '/src/assets/images/stories_cement_fleet_1794852242743.jpg',
     ogImageAlt: 'Commercial heavy truck logistics fleet protected by in-cabin DMS and ADAS cameras',
     changefreq: 'weekly',
