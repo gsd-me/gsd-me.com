@@ -2467,7 +2467,7 @@ export default function App() {
                             src={partner.logoSrc}
                             alt={`${partner.name} official partner logo`}
                             name={partner.name}
-                            className="h-9 w-auto max-w-[160px] object-contain"
+                            className="h-9 w-auto max-w-[160px] rounded object-contain"
                           />
                         </div>
                         <div className="mt-4 text-xs font-medium text-[#0B34D6]">{partner.domain}</div>
@@ -2479,7 +2479,7 @@ export default function App() {
                         </p>
                       </div>
 
-                      <div className="mt-5 border-t border-slate-100 pt-4">
+                      <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4">
                         <a
                           href={`/gsd-services-ecosystem#ecosystem-${partner.ecosystemServiceId}`}
                           onClick={(e) => {
@@ -2491,6 +2491,18 @@ export default function App() {
                           <span>{partner.ecosystemCta}</span>
                           <ArrowRight className={`h-3.5 w-3.5 ${arrowDirClass}`} />
                         </a>
+                        {partner.websiteUrl && (
+                          <a
+                            href={partner.websiteUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            dir="ltr"
+                            className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 transition-colors hover:text-[#0B34D6] hover:underline"
+                          >
+                            <Globe className="h-3.5 w-3.5" />
+                            <span>{partner.websiteUrl.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</span>
+                          </a>
+                        )}
                       </div>
                     </div>
                   ))}

@@ -41,6 +41,7 @@ export interface PartnerItem {
   logoSrc: string;
   ecosystemServiceId: string;
   ecosystemCta: string;
+  websiteUrl?: string;
 }
 
 export interface CustomerItem {
@@ -1069,5 +1070,33 @@ export const PARTNERS: PartnerItem[] = [
     logoSrc: '/assets/partners/tsplus.png',
     ecosystemServiceId: 'gsd-docai',
     ecosystemCta: 'Explore Workplace & Remote Access in Ecosystem',
+  },
+  {
+    name: 'Petrocore',
+    domain: 'Oil & Gas Safety, Fire & Gas (NFPA/UL/FM) · Business Partner',
+    summary:
+      'Petrocore Petroleum Services & HSE Solutions is an authorized Business Partner delivering and deploying Carrot Vision AI Video Analytics alongside integrated fire and gas engineering (NFPA / UL / FM) across Egypt’s oil & gas, energy, industrial, and banking sectors.',
+    logoSrc: '/assets/partners/petrocore.png',
+    ecosystemServiceId: 'carrot-vision',
+    ecosystemCta: 'Explore Carrot Vision HSE AI in Ecosystem',
+  },
+  {
+    name: 'SDS — Smart Way Digital Solutions',
+    domain: 'Digital Transformation & Smart Systems Partner',
+    summary:
+      'GSD Technologies partners with SDS (Smart Way Digital Solutions) to expand enterprise digital transformation, smart infrastructure, and AI video analytics deployments across regional industrial, commercial, and corporate clients.',
+    logoSrc: '/assets/partners/sds-smart-way.png',
+    ecosystemServiceId: 'eocortex',
+    ecosystemCta: 'Explore AI Video & Digital Solutions in Ecosystem',
+  },
+  {
+    name: 'Minaret Group',
+    domain: 'Technical Solutions, ERP & Digital Transformation · Strategic Partner',
+    summary:
+      'With over 20 years of regional ICT experience across Egypt, Dubai, and MEA, Minaret Group (Al-Manarat Holding Group) partners with GSD Technologies to deliver integrated ERP services, cloud administrative and accounting platforms, and enterprise digital transformation alongside AI solutions.',
+    logoSrc: '/assets/partners/minaret-group.png',
+    ecosystemServiceId: 'gsd-docai',
+    ecosystemCta: 'Explore Digital Transformation & DocAi in Ecosystem',
+    websiteUrl: 'https://minaret.group/',
   },
 ];
