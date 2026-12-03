@@ -12,6 +12,7 @@ export type SectionId =
   | 'about'
   | 'success-stories'
   | 'partners'
+  | 'news-blog'
   | 'contact'
   | SolutionSubpageId;
 
@@ -194,6 +195,20 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     ogImageAlt: 'Makkook DIOS algorithmic optimization across production lines and logistics dispatch',
     changefreq: 'weekly',
     priority: '0.95',
+  },
+  {
+    id: 'news-blog',
+    slug: '/news-blog',
+    title: 'News & Blog | GSD Technologies, Carrot Vision & Petrocore AI HSE',
+    description:
+      'Latest GSD Technologies Egypt announcements and AI insights—including the strategic partnership with Petrocore & Carrot Vision for Oil & Gas Safety, Fire & Gas NFPA/UL/FM, and AI Video Analytics.',
+    keywords:
+      'GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI Video Analytics, HSE AI Solutions, Oil & Gas Safety, Fire and Gas NFPA UL FM, AI PPE Detection, CCTV AI Integration, Industrial Safety AI, Smart Safety Egypt, Digital Transformation Egypt',
+    ogImage: '/assets/aistudio/petrocore_1b50ef9c.jpg',
+    ogImageAlt:
+      'Strategic Partnership Announcement between GSD Technologies Egypt, Carrot Vision, and Petrocore',
+    changefreq: 'weekly',
+    priority: '0.85',
   },
 ];
 

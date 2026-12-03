@@ -117,4 +117,14 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     ogImageAlt: 'منصة مكوك لذكاء القرار التشغيلي في المصانع ومراكز التوزيع',
     breadcrumbName: 'ذكاء القرار التشغيلي (مكوك)',
   },
+  'news-blog': {
+    title: 'الأخبار والمدونة | شراكة GSD Technologies وCarrot Vision وبتروكور | GSD',
+    description:
+      'أحدث أخبار GSD Technologies مصر ومقالات الذكاء الاصطناعي والسلامة الصناعية، بما في ذلك الشراكة الاستراتيجية مع بتروكور (Petrocore) وCarrot Vision لحلول تحليل الفيديو والسلامة في البترول والطاقة والبنوك.',
+    keywords:
+      'أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, الذكاء الاصطناعي, السلامة والصحة المهنية, قطاع البترول, تحليل الفيديو بالذكاء الاصطناعي, أنظمة الحريق والغاز NFPA UL FM, كشف مهمات الوقاية AI-PPE',
+    ogImageAlt:
+      'إعلان الشراكة الاستراتيجية بين GSD Technologies Egypt وCarrot Vision وشركة بتروكور (Petrocore)',
+    breadcrumbName: 'الأخبار والمدونة',
+  },
 };

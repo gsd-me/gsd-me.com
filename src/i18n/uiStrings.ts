@@ -10,6 +10,7 @@ export interface UiStrings {
     solutions: string;
     caseStudies: string;
     partners: string;
+    newsBlog: string;
     contact: string;
     customers: string;
     requestDemo: string;
@@ -38,6 +39,10 @@ export interface UiStrings {
     customersEyebrow: string;
     customersHeading: string;
     customersLink: string;
+    latestNewsEyebrow: string;
+    latestNewsHeading: string;
+    latestNewsAllLink: string;
+    latestNewsReadMore: string;
     bottomCtaEyebrow: string;
     bottomCtaTitle: string;
     bottomCtaBody: string;
@@ -251,6 +256,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       solutions: 'Solutions',
       caseStudies: 'Case Studies',
       partners: 'Partners',
+      newsBlog: 'News & Blog',
       contact: 'Contact',
       customers: 'Customers',
       requestDemo: 'Request a Demo',
@@ -324,6 +330,10 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       customersEyebrow: 'Trusted by Industry Leaders',
       customersHeading: 'Production AI deployments across Egypt & MEA',
       customersLink: 'Read 6 Enterprise Case Studies',
+      latestNewsEyebrow: 'Latest Company News & Announcements',
+      latestNewsHeading: 'Strategic partnerships & AI safety updates from Cairo',
+      latestNewsAllLink: 'Visit News & Blog',
+      latestNewsReadMore: 'Read Full Announcement',
       bottomCtaEyebrow: 'Maadi, Cairo Engineering Hub',
       bottomCtaTitle: 'Ready to transform your operations?',
       bottomCtaBody:
@@ -547,6 +557,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       solutions: 'الحلول',
       caseStudies: 'دراسات الحالة',
       partners: 'الشركاء',
+      newsBlog: 'الأخبار والمدونة',
       contact: 'تواصل معنا',
       customers: 'العملاء',
       requestDemo: 'اطلب عرضاً توضيحياً',
@@ -621,6 +632,10 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       customersEyebrow: 'شركاء النجاح في كبرى المؤسسات',
       customersHeading: 'مشاريع ذكاء اصطناعي عاملة في مصر والشرق الأوسط وأفريقيا',
       customersLink: 'استعرض 6 دراسات حالة مؤسسية',
+      latestNewsEyebrow: 'أحدث أخبار وإعلانات الشركة',
+      latestNewsHeading: 'الشراكات الاستراتيجية ومستجدات السلامة بالذكاء الاصطناعي',
+      latestNewsAllLink: 'تصفح الأخبار والمدونة',
+      latestNewsReadMore: 'اقرأ الإعلان كاملاً',
       bottomCtaEyebrow: 'المركز الهندسي بالمعادي — القاهرة',
       bottomCtaTitle: 'هل أنت مستعد لتطوير عملياتك التشغيلية؟',
       bottomCtaBody:
