@@ -126,8 +126,8 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
       'Authorized Egypt & MEA partnerships with Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, AIS, Claromentis, Augnito, TSPlus, Petrocore, SDS & Minaret Group.',
     keywords:
       'AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, AIS edge AI, Claromentis, Augnito, Petrocore, SDS Smart Way Digital Solutions, Minaret Group, Al-Manarat ERP',
-    ogImage: '/assets/aistudio/logo-GSD_a8de37a5.jpg',
-    ogImageAlt: 'GSD Technologies Egypt — Digital Transformation Experts',
+    ogImage: '/assets/gsd-logo-banner.png',
+    ogImageAlt: 'GSD Technologies Egypt — Enterprise AI Solutions Provider',
     changefreq: 'monthly',
     priority: '0.75',
   },
@@ -139,8 +139,8 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
       'Schedule a CCTV AI Integration, PPE Detection, QHSE Automation, Retail Video Analytics, or Intelligent Document Processing demo at sales@gsd-me.com.',
     keywords:
       'AI Video Analytics demo, HSE AI Solutions Egypt, CCTV AI Integration Cairo, PPE Detection POC, QHSE Automation demo, Retail Video Analytics demo, Intelligent Document Processing Cairo, sales@gsd-me.com',
-    ogImage: '/assets/aistudio/logo-GSD_a8de37a5.jpg',
-    ogImageAlt: 'GSD Technologies Egypt Maadi Cairo office contact card',
+    ogImage: '/assets/gsd-logo-banner.png',
+    ogImageAlt: 'GSD Technologies Egypt — Enterprise AI Solutions Provider',
     changefreq: 'monthly',
     priority: '0.8',
   },

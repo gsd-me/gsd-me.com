@@ -69,7 +69,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
       'شراكات معتمدة في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus وبتروكور (Petrocore) وSDS ومجموعة المنارات (Minaret Group).',
     keywords:
       'شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط, بتروكور Petrocore, SDS Smart Way Digital Solutions, مجموعة المنارات, Minaret Group, ERP',
-    ogImageAlt: 'شعار شركة GSD Technologies مصر — خبراء التحول الرقمي',
+    ogImageAlt: 'شعار شركة GSD Technologies مصر — مزود حلول الذكاء الاصطناعي للمؤسسات',
     breadcrumbName: 'الشركاء',
   },
   contact: {

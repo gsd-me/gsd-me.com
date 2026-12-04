@@ -248,7 +248,7 @@ export interface UiStrings {
 export const UI_STRINGS: Record<Language, UiStrings> = {
   en: {
     brandAriaLabel: 'GSD Technologies — Home',
-    logoAlt: 'GSD Technologies — Digital Transformation Experts',
+    logoAlt: 'GSD Technologies — Enterprise AI Solutions Provider',
     nav: {
       home: 'Home',
       about: 'About',
@@ -549,7 +549,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
   },
   ar: {
     brandAriaLabel: 'جي إس دي تكنولوجيز — الرئيسية',
-    logoAlt: 'جي إس دي تكنولوجيز — خبراء التحول الرقمي',
+    logoAlt: 'جي إس دي تكنولوجيز — مزود حلول الذكاء الاصطناعي للمؤسسات',
     nav: {
       home: 'الرئيسية',
       about: 'عن الشركة',

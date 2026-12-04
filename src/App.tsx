@@ -474,7 +474,7 @@ export default function App() {
       >
         {/* Zone-disciplined 3-part Top Navigation Bar */}
         <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
-          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:gap-5 sm:px-6 lg:gap-6 lg:px-8">
+          <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6 lg:h-[84px] lg:gap-5 lg:px-8">
             {/* Zone 1: Official GSD brand logo */}
             <a
               href="/"
@@ -487,11 +487,15 @@ export default function App() {
             >
               {!logoFailed ? (
                 <img
-                  src="/assets/aistudio/logo-GSD_a8de37a5.jpg"
+                  src="/assets/gsd-logo-nav.png"
+                  srcSet="/assets/gsd-logo-nav.png 1x, /assets/gsd-logo-banner.png 2x"
                   alt={t.logoAlt}
-                  referrerPolicy="no-referrer"
+                  width={640}
+                  height={200}
+                  decoding="async"
+                  fetchPriority="high"
                   onError={() => setLogoFailed(true)}
-                  className="h-10 w-auto rounded-md object-contain sm:h-11"
+                  className="block h-12 w-auto rounded-md object-contain shadow-xs sm:h-14 xl:h-16"
                 />
               ) : (
                 <span className="font-display text-lg font-extrabold tracking-tight text-[#040B29]">
@@ -503,7 +507,7 @@ export default function App() {
             {/* Zone 2: Clean single-line page links */}
             <nav
               aria-label={isRtl ? 'التنقل الرئيسي' : 'Primary Navigation'}
-              className="hidden md:flex items-center gap-4 lg:gap-5 text-sm font-medium text-slate-600"
+              className="hidden lg:flex items-center gap-3.5 xl:gap-5 text-sm font-medium text-slate-600"
             >
               {navItems.map((item) => {
                 const isActive =
@@ -552,7 +556,7 @@ export default function App() {
                 aria-label={mobileMenuOpen ? t.nav.closeMenuAria : t.nav.openMenuAria}
                 aria-expanded={mobileMenuOpen}
                 onClick={() => setMobileMenuOpen((prev) => !prev)}
-                className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-slate-200 text-slate-700 md:hidden hover:bg-slate-50"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-slate-200 text-slate-700 lg:hidden hover:bg-slate-50"
               >
                 {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>
@@ -561,7 +565,7 @@ export default function App() {
 
           {/* Mobile navigation drawer */}
           {mobileMenuOpen && (
-            <div className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 sm:px-6 md:hidden">
+            <div className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 sm:px-6 lg:hidden">
               <nav
                 aria-label={isRtl ? 'قائمة التنقل للهاتف' : 'Mobile Navigation'}
                 className="flex flex-col gap-1"
@@ -732,12 +736,14 @@ export default function App() {
                       transition={{duration: 0.5, delay: 0.1, ease: EASE_OUT}}
                       className="flex min-w-0 flex-col justify-between overflow-hidden rounded-xl border border-white/15 bg-[#040B29]/80 backdrop-blur-sm lg:col-span-5"
                     >
-                      <div className="border-b border-white/10 bg-[#071A66]">
+                      <div className="w-full overflow-hidden border-b border-white/10 bg-[#071A66]">
                         {!logoFailed ? (
                           <img
-                            src="/assets/aistudio/logo-GSD_a8de37a5.jpg"
+                            src="/assets/gsd-logo-banner.png"
                             alt={t.logoAlt}
-                            referrerPolicy="no-referrer"
+                            width={1424}
+                            height={444}
+                            decoding="async"
                             onError={() => setLogoFailed(true)}
                             className="block h-auto w-full object-contain"
                           />
@@ -2528,9 +2534,9 @@ export default function App() {
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                   <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
                     <div className="min-w-0 lg:col-span-5">
-                      <div className="mb-6 overflow-hidden rounded-xl border border-slate-200 bg-[#071A66]">
+                      <div className="mb-6 w-full overflow-hidden rounded-xl border border-slate-200 bg-[#071A66]">
                         <ResilientImage
-                          src="/assets/aistudio/logo-GSD_a8de37a5.jpg"
+                          src="/assets/gsd-logo-banner.png"
                           alt={t.logoAlt}
                           fallbackTitle={content.companyInfo.legalName}
                           className="block h-auto w-full object-contain"
@@ -3027,10 +3033,33 @@ export default function App() {
           <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
             <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-10 md:grid-cols-12">
               <div className="md:col-span-4">
-                <div className="font-display text-lg font-bold text-white">
-                  {content.companyInfo.legalName}
-                </div>
-                <p className="mt-2 max-w-sm text-sm leading-relaxed text-slate-400">
+                {!logoFailed ? (
+                  <a
+                    href="/"
+                    aria-label={t.brandAriaLabel}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateToRoute('top');
+                    }}
+                    className="inline-block overflow-hidden rounded-md border border-white/15 bg-[#071A66]"
+                  >
+                    <img
+                      src="/assets/gsd-logo-nav.png"
+                      srcSet="/assets/gsd-logo-nav.png 1x, /assets/gsd-logo-banner.png 2x"
+                      alt={t.logoAlt}
+                      width={640}
+                      height={200}
+                      decoding="async"
+                      onError={() => setLogoFailed(true)}
+                      className="block h-12 w-auto object-contain"
+                    />
+                  </a>
+                ) : (
+                  <div className="font-display text-lg font-bold text-white">
+                    {content.companyInfo.legalName}
+                  </div>
+                )}
+                <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
                   {t.footer.description}
                 </p>
               </div>
