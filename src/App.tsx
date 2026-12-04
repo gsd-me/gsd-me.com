@@ -2092,8 +2092,9 @@ export default function App() {
                     <div className="min-w-0 space-y-4 lg:col-span-7">
                       <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
                         <ResilientImage
-                          src={content.sectionImages.solutionsFacility.src}
-                          alt={content.sectionImages.solutionsFacility.alt}
+                          key={activeVertical.id}
+                          src={activeVertical.image.src}
+                          alt={activeVertical.image.alt}
                           fallbackTitle={activeVertical.name}
                           className="aspect-[16/10] w-full object-cover object-center sm:aspect-[16/9]"
                         />

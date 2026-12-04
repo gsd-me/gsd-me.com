@@ -19,6 +19,7 @@ export interface VerticalSolution {
   summary: string;
   challenges: string[];
   modules: { title: string; detail: string }[];
+  image: { src: string; alt: string };
 }
 
 export interface SuccessStory {
@@ -720,6 +721,10 @@ export const VERTICAL_SOLUTIONS: VerticalSolution[] = [
       { title: 'Fire, Smoke, Gas & Thermal AI', detail: 'Early flame and smoke plume alerts, gas/vapor warnings, and thermal RDF/kiln hotspot tracking before ignition.' },
       { title: 'Face ID Evidence & On-Site Control', detail: '100% on-site servers pairing violation snapshots with worker Face ID, RCA/CAPA logs, Email, WhatsApp & PLC triggers.' },
     ],
+    image: {
+      src: '/src/assets/images/vertical_industrial_hse_1796421337314.jpg',
+      alt: 'Modern manufacturing floor with overhead gantry crane, forklift safety lane, PPE-equipped engineers, and column-mounted industrial AI cameras',
+    },
   },
   {
     id: 'healthcare',
@@ -739,6 +744,10 @@ export const VERTICAL_SOLUTIONS: VerticalSolution[] = [
       { title: 'Sterile PPE & Hygiene Checks', detail: 'Monitors mask and gown compliance across sterile wards in real time.' },
       { title: 'Augnito Voice AI & DocAi', detail: 'Clinical speech recognition and compliant medical document management workflows.' },
     ],
+    image: {
+      src: '/src/assets/images/vertical_hospitals_healthcare_1796421337435.jpg',
+      alt: 'Modern hospital corridor and ICU ward entrance with biometric staff access terminal, medical personnel in masks and scrubs, and ceiling-mounted AI safety dome cameras',
+    },
   },
   {
     id: 'malls',
@@ -758,6 +767,10 @@ export const VERTICAL_SOLUTIONS: VerticalSolution[] = [
       { title: 'Face Recognition Watchlists', detail: 'Instant VIP and blacklist notifications across mall entrances.' },
       { title: 'Footfall & Heat Mapping', detail: 'Zone-popularity analytics guiding tenant placement and leasing strategy.' },
     ],
+    image: {
+      src: '/src/assets/images/vertical_malls_shopping_1796421338847.jpg',
+      alt: 'Multi-level modern shopping mall atrium with glass skylight, escalators, shoppers, and overhead dome AI crowd counting and security cameras',
+    },
   },
   {
     id: 'compounds',
@@ -777,6 +790,10 @@ export const VERTICAL_SOLUTIONS: VerticalSolution[] = [
       { title: 'Trespassing & Perimeter Tracking', detail: 'Instant intrusion and trespassing alerts before breaches reach villas or resort zones.' },
       { title: 'Fire, Smoke & Sabotage Alerts', detail: 'Immediate AI video alerts for lens obstruction or outdoor smoke/fire hazards.' },
     ],
+    image: {
+      src: '/src/assets/images/vertical_compounds_resorts_1796421340815.jpg',
+      alt: 'Luxury gated residential compound and resort security entrance with automated barrier arms, pole-mounted LPR camera, and palm-lined boulevard',
+    },
   },
   {
     id: 'retail',
@@ -796,6 +813,10 @@ export const VERTICAL_SOLUTIONS: VerticalSolution[] = [
       { title: 'AI Attendance & Face Recognition', detail: 'Automated employee attendance logging, shift tracking, and VIP/blacklist recognition.' },
       { title: 'AI Store Reports & Heatmaps', detail: 'Age/gender demographics, zone heatmaps, and scheduled CSV, Excel, and PDF exports.' },
     ],
+    image: {
+      src: '/src/assets/images/vertical_ai_retail_store_1796421340812.jpg',
+      alt: 'Contemporary smart retail boutique interior with shoppers browsing displays, modern POS checkout counter, and ceiling-mounted AI footfall analytics dome cameras',
+    },
   },
 ];
 
