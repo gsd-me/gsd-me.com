@@ -24,7 +24,7 @@ export const COMPANY_INFO_AR = {
   ...COMPANY_INFO,
   brandName: 'GSD Technologies',
   legalName: 'شركة GSD Technologies مصر',
-  tagline: 'خبراء التحول الرقمي',
+  tagline: 'مزود حلول الذكاء الاصطناعي للمؤسسات',
   address: '4 شارع 151، المعادي الخبيري الشرقية، المعادي، القاهرة، مصر',
   hours: 'الأحد – الخميس · 09:00 – 17:00 بتوقيت القاهرة',
   story:
@@ -41,7 +41,7 @@ export const HERO_METRICS_AR = [
   {
     value: '+25 سنة',
     label: 'خبرة في الشرق الأوسط وأفريقيا',
-    context: 'خبراء التحول الرقمي والتكامل المؤسسي',
+    context: 'مزود حلول الذكاء الاصطناعي للمؤسسات',
   },
   {
     value: '+18 نموذجاً',

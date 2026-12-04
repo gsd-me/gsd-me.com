@@ -78,7 +78,7 @@ export const SECTION_IMAGES = {
 export const COMPANY_INFO = {
   brandName: 'GSD Technologies',
   legalName: 'GSD Technologies Egypt',
-  tagline: 'Digital Transformation Experts',
+  tagline: 'AI Enterprise Solutions Provider',
   domain: 'www.gsd-me.com',
   email: 'sales@gsd-me.com',
   address: '4 Street 151, Maadi Al Khabiri Ash Sharqeyah, Maadi, Cairo, Egypt',
@@ -95,7 +95,7 @@ export const COMPANY_INFO = {
 };
 
 export const HERO_METRICS = [
-  { value: '25+ Yrs', label: 'MEA Experience', context: 'Digital transformation experts' },
+  { value: '25+ Yrs', label: 'MEA Experience', context: 'AI Enterprise Solutions Provider' },
   { value: '18+ AI', label: 'QHSE Vision Modules', context: 'Carrot Vision on legacy CCTV' },
   { value: '60+', label: 'Optimization Engines', context: 'Makkook DIOS decision intelligence' },
   { value: '85%+', label: 'Faster Doc Processing', context: 'GSD-DocAi · 4-week rollout' },

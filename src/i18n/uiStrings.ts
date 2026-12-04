@@ -248,7 +248,7 @@ export interface UiStrings {
 export const UI_STRINGS: Record<Language, UiStrings> = {
   en: {
     brandAriaLabel: 'GSD Technologies — Home',
-    logoAlt: 'GSD Technologies — Enterprise AI Solutions Provider',
+    logoAlt: 'GSD Technologies — AI Enterprise Solutions Provider',
     nav: {
       home: 'Home',
       about: 'About',
@@ -266,7 +266,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       switchToAria: 'Switch website language to Arabic',
     },
     home: {
-      eyebrow: 'Digital Transformation Experts · 25+ Years MEA Experience',
+      eyebrow: 'AI Enterprise Solutions Provider · 25+ Years MEA Experience',
       heroH1: 'AI HSE Compliance, PPE Detection & Video Analytics in Egypt & MEA',
       heroLead:
         'Enterprise AI Video Analytics and CCTV AI Integration turning existing cameras into HSE AI Solutions for Occupational Health & Safety, PPE Detection, Industrial Safety AI, QHSE Automation, Oil & Gas Safety, Retail Video Analytics, VAAS, and Intelligent Document Processing across Egypt and Saudi Arabia.',
@@ -344,7 +344,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       breadcrumb: 'About GSD',
       eyebrow: 'About GSD Technologies Egypt · Maadi, Cairo',
       title: '25+ years of regional ICT leadership meeting practical enterprise AI',
-      officeHeading: 'Digital Transformation Experts · Cairo & MEA',
+      officeHeading: 'AI Enterprise Solutions Provider · Cairo & MEA',
       officeSummary:
         'Headquartered in Maadi, Cairo, our engineering team connects complex manufacturing plants, transport fleets, hospitals, and multi-branch retail operations directly to production-tested computer vision and decision intelligence platforms.',
       missionTitle: 'Our Mission',
@@ -481,7 +481,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     contact: {
       breadcrumb: 'Contact Us',
-      eyebrow: 'Your Partner in Digital Transformation · Maadi, Cairo',
+      eyebrow: 'AI Enterprise Solutions Provider · Maadi, Cairo',
       title: 'Ready to transform your operations? Request a demo or site POC',
       description:
         "Let's build your AI-powered future together. Share your site footprint, camera environment, fleet size, or automation goals with our Cairo engineering team.",
@@ -536,7 +536,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     footer: {
       description:
-        'Digital Transformation Experts. Turning passive surveillance and operational data into real-time industrial safety and measurable ROI across Egypt and MEA.',
+        'AI Enterprise Solutions Provider. Turning passive surveillance and operational data into real-time industrial safety and measurable ROI across Egypt and MEA.',
       pagesHeading: 'Pages',
       solutionPagesHeading: 'Solution Pages',
       cairoOfficeHeading: 'Cairo Office',
@@ -567,7 +567,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       switchToAria: 'تغيير لغة الموقع إلى الإنجليزية',
     },
     home: {
-      eyebrow: 'خبراء التحول الرقمي · أكثر من 25 عاماً من الخبرة في الشرق الأوسط وأفريقيا',
+      eyebrow: 'مزود حلول الذكاء الاصطناعي للمؤسسات · أكثر من 25 عاماً من الخبرة في الشرق الأوسط وأفريقيا',
       heroH1:
         'حلول السلامة المهنية بالذكاء الاصطناعي (HSE) وكشف مهمات الوقاية وتحليل الفيديو في مصر والمنطقة',
       heroLead:
@@ -646,7 +646,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       breadcrumb: 'عن الشركة',
       eyebrow: 'عن GSD Technologies مصر · المعادي، القاهرة',
       title: 'أكثر من 25 عاماً من الريادة الإقليمية في تكنولوجيا المعلومات والذكاء الاصطناعي المؤسسي',
-      officeHeading: 'خبراء التحول الرقمي · القاهرة والشرق الأوسط وأفريقيا',
+      officeHeading: 'مزود حلول الذكاء الاصطناعي للمؤسسات · القاهرة والشرق الأوسط وأفريقيا',
       officeSummary:
         'انطلاقاً من مقرنا الرئيسي في المعادي بالقاهرة، يربط فريقنا الهندسي المصانع الكبرى، وأساطيل النقل، والمستشفيات، وسلاسل التجزئة متعددة الفروع بمنصات الرؤية الحاسوبية وذكاء القرار المختبرة في بيئات التشغيل الفعلية.',
       missionTitle: 'رسالتنا',
@@ -783,7 +783,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     contact: {
       breadcrumb: 'تواصل معنا',
-      eyebrow: 'شريكك في التحول الرقمي · المعادي، القاهرة',
+      eyebrow: 'مزود حلول الذكاء الاصطناعي للمؤسسات · المعادي، القاهرة',
       title: 'هل أنت مستعد لتطوير عملياتك؟ اطلب عرضاً توضيحياً أو تجربة ميدانية (POC)',
       description:
         'دعنا نبني مستقبلك المدعوم بالذكاء الاصطناعي معاً. شاركنا مواصفات موقعك أو عدد الكاميرات أو حجم الأسطول أو أهداف الأتمتة ليتواصل معك فريقنا الهندسي في القاهرة.',
@@ -838,7 +838,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     footer: {
       description:
-        'خبراء التحول الرقمي. نحول كاميرات المراقبة التقليدية والبيانات التشغيلية إلى أمان صناعي فوري وعائد استثماري ملموس في مصر والشرق الأوسط وأفريقيا.',
+        'مزود حلول الذكاء الاصطناعي للمؤسسات. نحول كاميرات المراقبة التقليدية والبيانات التشغيلية إلى أمان صناعي فوري وعائد استثماري ملموس في مصر والشرق الأوسط وأفريقيا.',
       pagesHeading: 'صفحات الموقع',
       solutionPagesHeading: 'صفحات الحلول المتخصصة',
       cairoOfficeHeading: 'مكتب القاهرة',

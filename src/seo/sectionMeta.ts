@@ -47,7 +47,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'Enterprise AI Video Analytics, HSE AI Solutions, CCTV AI Integration, PPE Detection, Industrial Safety AI, QHSE Automation, VAAS & Retail Video Analytics.',
     keywords:
-      'AI, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, VSaaS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Artificial Intelligence, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, AI HSE compliance Egypt, GSD Technologies Egypt',
+      'AI, AI Enterprise Solutions Provider, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, VSaaS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Artificial Intelligence, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, AI HSE compliance Egypt, GSD Technologies Egypt',
     ogImage: '/src/assets/images/hero_control_center_1794852239757.jpg',
     ogImageAlt: 'GSD Technologies AI video analytics and computer vision command room',
     changefreq: 'weekly',
@@ -127,7 +127,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     keywords:
       'AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Eocortex Egypt, Makkook DIOS, Aipix cloud surveillance, AIS edge AI, Claromentis, Augnito, Petrocore, SDS Smart Way Digital Solutions, Minaret Group, Al-Manarat ERP',
     ogImage: '/assets/gsd-logo-banner.png',
-    ogImageAlt: 'GSD Technologies Egypt — Enterprise AI Solutions Provider',
+    ogImageAlt: 'GSD Technologies Egypt — AI Enterprise Solutions Provider',
     changefreq: 'monthly',
     priority: '0.75',
   },
@@ -140,7 +140,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     keywords:
       'AI Video Analytics demo, HSE AI Solutions Egypt, CCTV AI Integration Cairo, PPE Detection POC, QHSE Automation demo, Retail Video Analytics demo, Intelligent Document Processing Cairo, sales@gsd-me.com',
     ogImage: '/assets/gsd-logo-banner.png',
-    ogImageAlt: 'GSD Technologies Egypt — Enterprise AI Solutions Provider',
+    ogImageAlt: 'GSD Technologies Egypt — AI Enterprise Solutions Provider',
     changefreq: 'monthly',
     priority: '0.8',
   },

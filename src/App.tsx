@@ -1,5 +1,5 @@
 import React, {useEffect, useRef, useState} from 'react';
-import {motion, MotionConfig} from 'motion/react';
+import {AnimatePresence, motion, MotionConfig} from 'motion/react';
 import {
   AlertCircle,
   ArrowRight,
@@ -14,12 +14,17 @@ import {
   Mail,
   MapPin,
   Menu,
+  Pause,
   Phone,
+  Play,
+  RotateCcw,
   Send,
   ShieldAlert,
   ShieldCheck,
   ShoppingBag,
   Truck,
+  Volume2,
+  VolumeX,
   Wrench,
   X,
 } from 'lucide-react';
@@ -256,6 +261,9 @@ export default function App() {
     'architecture',
   );
   const [logoFailed, setLogoFailed] = useState(false);
+  const [isHeroVideoMuted, setIsHeroVideoMuted] = useState(true);
+  const [isHeroVideoPlaying, setIsHeroVideoPlaying] = useState(true);
+  const [hasHeroVideoEnded, setHasHeroVideoEnded] = useState(false);
 
   const [form, setForm] = useState<DemoFormState>(() => getInitialForm(lang));
   const [formErrors, setFormErrors] = useState<Partial<Record<keyof DemoFormState, string>>>({});
@@ -266,6 +274,72 @@ export default function App() {
   >(null);
 
   const nameInputRef = useRef<HTMLInputElement>(null);
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+
+  // Reset and ensure the hero animated logo plays once every time Home is opened
+  useEffect(() => {
+    if (activeRouteId !== 'top') return;
+    setHasHeroVideoEnded(false);
+    setIsHeroVideoPlaying(true);
+    const timer = window.setTimeout(() => {
+      const video = heroVideoRef.current;
+      if (!video) return;
+      if (video.paused && !video.ended) {
+        video.play().catch(() => {
+          setIsHeroVideoPlaying(false);
+        });
+      }
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [activeRouteId]);
+
+  // Preload all 5 Solutions vertical WebP images so tab switching is instant
+  useEffect(() => {
+    const urls = content.verticalSolutions.map(
+      (vertical) => getOptimizedWebpSrc(vertical.image.src) ?? vertical.image.src,
+    );
+    const preload = () => {
+      urls.forEach((url) => {
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = url;
+      });
+    };
+    if (activeRouteId === 'solutions') {
+      preload();
+      return;
+    }
+    const timer = window.setTimeout(preload, 900);
+    return () => window.clearTimeout(timer);
+  }, [activeRouteId, content.verticalSolutions]);
+
+  const handleToggleHeroVideoPlay = () => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    if (video.ended || hasHeroVideoEnded) {
+      video.currentTime = 0;
+      setHasHeroVideoEnded(false);
+      video.play().catch(() => {});
+      setIsHeroVideoPlaying(true);
+      return;
+    }
+    if (video.paused) {
+      video.play().catch(() => {});
+      setIsHeroVideoPlaying(true);
+    } else {
+      video.pause();
+      setIsHeroVideoPlaying(false);
+    }
+  };
+
+  const handleToggleHeroVideoMute = () => {
+    const video = heroVideoRef.current;
+    const nextMuted = !isHeroVideoMuted;
+    setIsHeroVideoMuted(nextMuted);
+    if (video) {
+      video.muted = nextMuted;
+    }
+  };
 
   useSectionSeo(activeRouteId, lang);
 
@@ -344,7 +418,7 @@ export default function App() {
     if (innerHash) {
       window.setTimeout(() => {
         document.getElementById(innerHash)?.scrollIntoView({behavior: 'smooth'});
-      }, 80);
+      }, 280);
     } else {
       window.scrollTo({top: 0, behavior: 'smooth'});
     }
@@ -632,6 +706,14 @@ export default function App() {
         </header>
 
         <main id="top" className="flex-1">
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.div
+              key={activeRouteId}
+              initial={{opacity: 0, y: 14}}
+              animate={{opacity: 1, y: 0}}
+              exit={{opacity: 0, y: -10}}
+              transition={{duration: 0.22, ease: EASE_OUT}}
+            >
           {/* ============================================================== */}
           {/* DEDICATED PERSONA SOLUTION SUB-PAGES (/solutions/*)            */}
           {/* ============================================================== */}
@@ -734,50 +816,86 @@ export default function App() {
                       initial={{opacity: 0, y: 24}}
                       animate={{opacity: 1, y: 0}}
                       transition={{duration: 0.5, delay: 0.1, ease: EASE_OUT}}
-                      className="flex min-w-0 flex-col justify-between overflow-hidden rounded-xl border border-white/15 bg-[#040B29]/80 backdrop-blur-sm lg:col-span-5"
+                      className="flex min-w-0 flex-col justify-between overflow-hidden rounded-xl border border-white/15 bg-[#040B29]/85 backdrop-blur-sm lg:col-span-5"
                     >
-                      <div className="w-full overflow-hidden border-b border-white/10 bg-[#071A66]">
-                        {!logoFailed ? (
-                          <img
-                            src="/assets/gsd-logo-banner.png"
-                            alt={t.logoAlt}
-                            width={1424}
-                            height={444}
-                            decoding="async"
-                            onError={() => setLogoFailed(true)}
-                            className="block h-auto w-full object-contain"
-                          />
-                        ) : (
-                          <div className="flex h-28 flex-col items-center justify-center px-6 text-center sm:h-32">
-                            <span className="font-display text-2xl font-bold tracking-wider text-white">
-                              GSD TECHNOLOGIES
-                            </span>
-                            <span className="mt-1 text-xs tracking-[0.22em] text-[#BDE5F6]">
-                              {content.companyInfo.tagline}
-                            </span>
-                          </div>
-                        )}
+                      <div className="relative aspect-video w-full overflow-hidden border-b border-white/10 bg-[#040B29]">
+                        <video
+                          ref={heroVideoRef}
+                          src="/assets/aistudio/gemini_generated_video_2152d52b_f9540e0a.mp4"
+                          poster="/assets/gsd-logo-banner.png"
+                          autoPlay
+                          muted={isHeroVideoMuted}
+                          playsInline
+                          preload="auto"
+                          onPlay={() => {
+                            setIsHeroVideoPlaying(true);
+                            setHasHeroVideoEnded(false);
+                          }}
+                          onPause={() => setIsHeroVideoPlaying(false)}
+                          onEnded={() => {
+                            setIsHeroVideoPlaying(false);
+                            setHasHeroVideoEnded(true);
+                          }}
+                          aria-label={t.logoAlt}
+                          className="block h-full w-full object-cover"
+                        />
+                        <div className="absolute bottom-3 end-3 flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={handleToggleHeroVideoPlay}
+                            aria-label={
+                              hasHeroVideoEnded
+                                ? isRtl
+                                  ? 'إعادة تشغيل الفيديو'
+                                  : 'Replay animated logo'
+                                : isHeroVideoPlaying
+                                  ? isRtl
+                                    ? 'إيقاف الفيديو مؤقتاً'
+                                    : 'Pause animated logo'
+                                  : isRtl
+                                    ? 'تشغيل الفيديو'
+                                    : 'Play animated logo'
+                            }
+                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/75 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
+                          >
+                            {hasHeroVideoEnded ? (
+                              <RotateCcw className="h-3.5 w-3.5" />
+                            ) : isHeroVideoPlaying ? (
+                              <Pause className="h-3.5 w-3.5" />
+                            ) : (
+                              <Play className="h-3.5 w-3.5" />
+                            )}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={handleToggleHeroVideoMute}
+                            aria-label={
+                              isHeroVideoMuted
+                                ? isRtl
+                                  ? 'تشغيل الصوت'
+                                  : 'Unmute animated logo'
+                                : isRtl
+                                  ? 'كتم الصوت'
+                                  : 'Mute animated logo'
+                            }
+                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/75 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
+                          >
+                            {isHeroVideoMuted ? (
+                              <VolumeX className="h-3.5 w-3.5" />
+                            ) : (
+                              <Volume2 className="h-3.5 w-3.5" />
+                            )}
+                          </button>
+                        </div>
                       </div>
 
-                      <div className="relative flex-1 overflow-hidden">
-                        <ResilientImage
-                          src={content.sectionImages.heroControlCenter.src}
-                          alt={content.sectionImages.heroControlCenter.alt}
-                          priority
-                          fallbackTitle={
-                            isRtl ? 'مركز عمليات GSD للتحكم' : 'GSD Operations Command Center'
-                          }
-                          className="aspect-[16/9] h-full w-full object-cover object-center"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#040B29] via-[#040B29]/30 to-transparent" />
-                        <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                          <p className="text-xs font-medium text-[#BDE5F6]">
-                            {t.home.heroCardEyebrow}
-                          </p>
-                          <p className="mt-1 font-display text-base font-semibold text-white sm:text-lg">
-                            {t.home.heroCardTitle}
-                          </p>
-                        </div>
+                      <div className="flex-1 p-5 sm:p-6">
+                        <p className="text-xs font-medium text-[#BDE5F6]">
+                          {t.home.heroCardEyebrow}
+                        </p>
+                        <p className="mt-1.5 font-display text-base font-semibold leading-snug text-white sm:text-lg">
+                          {t.home.heroCardTitle}
+                        </p>
                       </div>
 
                       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-5 py-4 text-xs text-slate-200 sm:px-6">
@@ -2033,7 +2151,15 @@ export default function App() {
                     })}
                   </div>
 
-                  <div className="mt-8 grid grid-cols-1 gap-8 sm:mt-10 lg:grid-cols-12 lg:gap-10">
+                  <AnimatePresence mode="wait" initial={false}>
+                    <motion.div
+                      key={activeVertical.id}
+                      initial={{opacity: 0, y: 10}}
+                      animate={{opacity: 1, y: 0}}
+                      exit={{opacity: 0, y: -8}}
+                      transition={{duration: 0.2, ease: EASE_OUT}}
+                      className="mt-8 grid grid-cols-1 gap-8 sm:mt-10 lg:grid-cols-12 lg:gap-10"
+                    >
                     <div className="min-w-0 lg:col-span-5">
                       <p className="text-xs font-medium text-slate-500">
                         {t.solutions.sectorFocus}
@@ -2090,11 +2216,12 @@ export default function App() {
                     </div>
 
                     <div className="min-w-0 space-y-4 lg:col-span-7">
-                      <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
+                      <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-[#040B29]">
                         <ResilientImage
                           key={activeVertical.id}
                           src={activeVertical.image.src}
                           alt={activeVertical.image.alt}
+                          priority
                           fallbackTitle={activeVertical.name}
                           className="aspect-[16/10] w-full object-cover object-center sm:aspect-[16/9]"
                         />
@@ -2130,7 +2257,8 @@ export default function App() {
                         ))}
                       </div>
                     </div>
-                  </div>
+                    </motion.div>
+                  </AnimatePresence>
 
                   {/* Dedicated Persona Sub-Pages Directory */}
                   <div className="mt-14 border-t border-slate-200 pt-10">
@@ -3027,6 +3155,8 @@ export default function App() {
               </section>
             </>
           )}
+            </motion.div>
+          </AnimatePresence>
         </main>
 
         {/* Quiet Enterprise Footer */}

@@ -14,7 +14,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'تحليلات الفيديو بالذكاء الاصطناعي، وحلول السلامة الصناعية (HSE AI)، ودمج الذكاء الاصطناعي بكاميرات CCTV، وكشف مهمات الوقاية، وأتمتة QHSE ومعالجة الوثائق الذكية.',
     keywords:
-      'AI, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية, GSD Technologies مصر',
+      'AI, AI Enterprise Solutions Provider, مزود حلول الذكاء الاصطناعي للمؤسسات, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية, GSD Technologies مصر',
     ogImageAlt: 'غرفة عمليات الذكاء الاصطناعي وتحليل الفيديو التابعة لشركة GSD Technologies',
     breadcrumbName: 'GSD Technologies مصر',
   },
@@ -50,7 +50,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'أكثر من 25 عاماً من الخبرة الإقليمية في تكنولوجيا المعلومات والذكاء الاصطناعي لتقديم تحليلات الفيديو والسلامة الصناعية وأتمتة الوثائق دون استبدال الكاميرات.',
     keywords:
-      'عن شركة GSD Technologies مصر, تكامل أنظمة الذكاء الاصطناعي القاهرة, خبراء التحول الرقمي المعادي, الرؤية الحاسوبية الشرق الأوسط',
+      'عن شركة GSD Technologies مصر, تكامل أنظمة الذكاء الاصطناعي القاهرة, مزود حلول الذكاء الاصطناعي للمؤسسات, AI Enterprise Solutions Provider, الرؤية الحاسوبية الشرق الأوسط',
     ogImageAlt: 'الفريق الهندسي لشركة GSD Technologies في المعادي بالقاهرة',
     breadcrumbName: 'عن الشركة',
   },
