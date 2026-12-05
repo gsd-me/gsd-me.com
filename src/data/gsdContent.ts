@@ -131,8 +131,8 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: 'x',
     label: 'X',
-    handle: '@GSDTechnologies',
-    href: 'https://x.com/GSDTechnologies',
+    handle: '@gsdegypt',
+    href: 'https://x.com/gsdegypt',
   },
 ];
 
