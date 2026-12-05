@@ -94,6 +94,48 @@ export const COMPANY_INFO = {
     'We go beyond box-moving. We deploy end-to-end AI engines with hands-on engineering precision, translating technology complexity into measurable financial returns for our clients.',
 };
 
+export type SocialPlatformId = 'linkedin' | 'facebook' | 'instagram' | 'tiktok' | 'x';
+
+export interface SocialLinkItem {
+  id: SocialPlatformId;
+  label: string;
+  handle: string;
+  href: string;
+}
+
+export const SOCIAL_LINKS: SocialLinkItem[] = [
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    handle: 'gsd-technologies-me',
+    href: 'https://www.linkedin.com/company/gsd-technologies-me',
+  },
+  {
+    id: 'facebook',
+    label: 'Facebook',
+    handle: 'gsd.technologies.me',
+    href: 'https://www.facebook.com/gsd.technologies.me',
+  },
+  {
+    id: 'instagram',
+    label: 'Instagram',
+    handle: '@gsd.me',
+    href: 'https://www.instagram.com/gsd.me',
+  },
+  {
+    id: 'tiktok',
+    label: 'TikTok',
+    handle: '@gsd.technologies',
+    href: 'https://www.tiktok.com/@gsd.technologies',
+  },
+  {
+    id: 'x',
+    label: 'X',
+    handle: '@GSDTechnologies',
+    href: 'https://x.com/GSDTechnologies',
+  },
+];
+
 export const HERO_METRICS = [
   { value: '25+ Yrs', label: 'MEA Experience', context: 'AI Enterprise Solutions Provider' },
   { value: '18+ AI', label: 'QHSE Vision Modules', context: 'Carrot Vision on legacy CCTV' },

@@ -42,6 +42,7 @@ import {CarrotVisionDashboardPreview} from './components/CarrotVisionDashboardPr
 import {SolutionSubpageView} from './components/SolutionSubpageView';
 import {PageHeaderBanner} from './components/PageHeaderBanner';
 import {NewsBlogSection} from './components/NewsBlogSection';
+import {SocialLinks} from './components/SocialLinks';
 import {getNewsBlogPosts} from './data/newsBlog';
 import {useLanguage, type Language} from './i18n/LanguageContext';
 import {UI_STRINGS} from './i18n/uiStrings';
@@ -2750,6 +2751,15 @@ export default function App() {
                           </div>
                         </div>
                       </dl>
+
+                      <div className="mt-8 border-t border-slate-200 pt-6">
+                        <div className="text-xs font-semibold text-[#040B29]">
+                          {t.contact.followUs}
+                        </div>
+                        <div className="mt-3">
+                          <SocialLinks variant="light" showLabels />
+                        </div>
+                      </div>
                     </div>
 
                     <div
@@ -3193,6 +3203,12 @@ export default function App() {
                 <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
                   {t.footer.description}
                 </p>
+                <div className="mt-5">
+                  <div className="text-xs font-semibold text-white">{t.footer.followUs}</div>
+                  <div className="mt-2.5">
+                    <SocialLinks variant="dark" />
+                  </div>
+                </div>
               </div>
 
               <div className="md:col-span-2">

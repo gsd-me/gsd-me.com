@@ -191,6 +191,7 @@ export interface UiStrings {
     phoneLabel: string;
     hoursLabel: string;
     websiteLabel: string;
+    followUs: string;
     formTitle: string;
     dispatchedTo: string;
     nameLabel: string;
@@ -234,6 +235,7 @@ export interface UiStrings {
   };
   footer: {
     description: string;
+    followUs: string;
     pagesHeading: string;
     solutionPagesHeading: string;
     cairoOfficeHeading: string;
@@ -492,6 +494,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       phoneLabel: 'Direct Telephone',
       hoursLabel: 'Business Hours',
       websiteLabel: 'Website',
+      followUs: 'Follow GSD Technologies',
       formTitle: 'Send a Note or Request a Demo / POC',
       dispatchedTo: 'Dispatched directly to',
       nameLabel: 'Full Name *',
@@ -537,6 +540,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     footer: {
       description:
         'AI Enterprise Solutions Provider. Turning passive surveillance and operational data into real-time industrial safety and measurable ROI across Egypt and MEA.',
+      followUs: 'Follow Us',
       pagesHeading: 'Pages',
       solutionPagesHeading: 'Solution Pages',
       cairoOfficeHeading: 'Cairo Office',
@@ -794,6 +798,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       phoneLabel: 'الهاتف المباشر',
       hoursLabel: 'ساعات العمل',
       websiteLabel: 'الموقع الإلكتروني',
+      followUs: 'تابع GSD Technologies',
       formTitle: 'أرسل استفسارك أو اطلب عرضاً توضيحياً / تجربة ميدانية',
       dispatchedTo: 'يتم الإرسال مباشرة إلى',
       nameLabel: 'الاسم الكامل *',
@@ -839,6 +844,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     footer: {
       description:
         'مزود حلول الذكاء الاصطناعي للمؤسسات. نحول كاميرات المراقبة التقليدية والبيانات التشغيلية إلى أمان صناعي فوري وعائد استثماري ملموس في مصر والشرق الأوسط وأفريقيا.',
+      followUs: 'تابعنا على',
       pagesHeading: 'صفحات الموقع',
       solutionPagesHeading: 'صفحات الحلول المتخصصة',
       cairoOfficeHeading: 'مكتب القاهرة',
