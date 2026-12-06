@@ -770,8 +770,8 @@ export default function App() {
                   }}
                 />
 
-                <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-24">
-                  <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-12">
+                <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+                  <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
                     <motion.div
                       initial={{opacity: 0, y: 20}}
                       animate={{opacity: 1, y: 0}}
@@ -926,7 +926,7 @@ export default function App() {
                     initial={{opacity: 0, y: 18}}
                     animate={{opacity: 1, y: 0}}
                     transition={{duration: 0.5, delay: 0.18, ease: EASE_OUT}}
-                    className="mt-12 grid grid-cols-1 gap-6 border-t border-white/15 pt-8 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"
+                    className="mt-8 grid grid-cols-1 gap-5 border-t border-white/15 pt-6 sm:mt-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6"
                   >
                     {content.heroMetrics.map((metric) => (
                       <div key={metric.label} className="min-w-0">
@@ -942,18 +942,18 @@ export default function App() {
               </section>
 
               {/* Multi-Page Architecture Directory */}
-              <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-                <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end">
+              <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+                <div className="flex flex-col justify-between gap-3 border-b border-slate-200 pb-5 md:flex-row md:items-end">
                   <div>
                     <p className="text-xs font-medium text-[#0B34D6]">{t.home.directoryEyebrow}</p>
-                    <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#040B29] sm:text-3xl">
+                    <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-[#040B29] sm:text-3xl">
                       {t.home.directoryHeading}
                     </h2>
                   </div>
                   <p className="max-w-md text-sm text-slate-600">{t.home.directorySubcopy}</p>
                 </div>
 
-                <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {t.home.directoryCards.map((card) => {
                     const slug = SECTION_SEO_BY_ID[card.id].slug;
                     return (
@@ -988,9 +988,9 @@ export default function App() {
               </section>
 
               {/* Trusted By Leaders Strip on Home */}
-              <section className="border-y border-slate-200 bg-white py-14 sm:py-16">
+              <section className="border-y border-slate-200 bg-white py-10 sm:py-12">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                  <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end">
+                  <div className="flex flex-col justify-between gap-3 border-b border-slate-200 pb-5 md:flex-row md:items-end">
                     <div>
                       <p className="text-xs font-medium text-[#0B34D6]">{t.home.customersEyebrow}</p>
                       <h2 className="mt-1 font-display text-2xl font-bold text-[#040B29]">
@@ -1010,7 +1010,7 @@ export default function App() {
                     </a>
                   </div>
 
-                  <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+                  <div className="mt-6 grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
                     {content.customers.map((customer) => (
                       <div
                         key={`${customer.name}-${customer.sector}`}
@@ -1035,8 +1035,8 @@ export default function App() {
 
               {/* Latest News & Partnership Spotlight on Home */}
               {latestNewsPost && (
-                <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
-                  <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end">
+                <section className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
+                  <div className="flex flex-col justify-between gap-3 border-b border-slate-200 pb-5 md:flex-row md:items-end">
                     <div>
                       <p className="text-xs font-medium text-[#0B34D6]">
                         {t.home.latestNewsEyebrow}
@@ -1058,28 +1058,26 @@ export default function App() {
                     </a>
                   </div>
 
-                  <div className="mt-6 overflow-hidden rounded-xl border border-slate-200 bg-white">
-                    <div className="grid grid-cols-1 items-center lg:grid-cols-12">
-                      <div className="border-b border-slate-200 bg-[#F8FAFC] p-5 lg:col-span-4 lg:border-b-0 lg:border-e">
-                        <a
-                          href="/news-blog"
-                          onClick={(e) => {
-                            e.preventDefault();
-                            navigateToRoute('news-blog');
-                          }}
-                          className="block overflow-hidden rounded-lg border border-slate-200 bg-white"
-                        >
-                          <img
-                            src={latestNewsPost.imageSrc}
-                            alt={latestNewsPost.imageAlt}
-                            loading="lazy"
-                            decoding="async"
-                            referrerPolicy="no-referrer"
-                            className="block h-auto w-full object-contain"
-                          />
-                        </a>
-                      </div>
-                      <div className="p-6 sm:p-8 lg:col-span-8">
+                  <div className="mt-5 overflow-hidden rounded-xl border border-slate-200 bg-white">
+                    <div className="grid grid-cols-1 items-stretch lg:grid-cols-12">
+                      <a
+                        href="/news-blog"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          navigateToRoute('news-blog');
+                        }}
+                        className="block overflow-hidden border-b border-slate-200 bg-[#040B29] lg:col-span-5 lg:border-b-0 lg:border-e"
+                      >
+                        <img
+                          src={latestNewsPost.imageSrc}
+                          alt={latestNewsPost.imageAlt}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="block h-full max-h-[280px] w-full object-cover lg:max-h-none"
+                        />
+                      </a>
+                      <div className="flex flex-col justify-center p-6 sm:p-7 lg:col-span-7">
                         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-500">
                           <span className="font-semibold text-[#0B34D6]">
                             {latestNewsPost.categoryLabel}
@@ -1118,8 +1116,8 @@ export default function App() {
               )}
 
               {/* Bottom CTA Band */}
-              <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-                <div className="flex flex-col items-start justify-between gap-6 rounded-xl bg-[#040B29] p-8 text-white sm:flex-row sm:items-center sm:p-10">
+              <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+                <div className="flex flex-col items-start justify-between gap-5 rounded-xl bg-[#040B29] p-7 text-white sm:flex-row sm:items-center sm:p-8">
                   <div>
                     <p className="text-xs font-medium text-[#BDE5F6]">{t.home.bottomCtaEyebrow}</p>
                     <h2 className="mt-1 font-display text-2xl font-bold text-white">

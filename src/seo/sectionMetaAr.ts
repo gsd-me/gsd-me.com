@@ -118,13 +118,13 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     breadcrumbName: 'ذكاء القرار التشغيلي (مكوك)',
   },
   'news-blog': {
-    title: 'الأخبار والمدونة | شراكة GSD Technologies وCarrot Vision وبتروكور | GSD',
+    title: 'الأخبار والمدونة | GSD DocAI لتحويل إدارة المستندات إلى عائد مالي حقيقي | GSD',
     description:
-      'أحدث أخبار GSD Technologies مصر ومقالات الذكاء الاصطناعي والسلامة الصناعية، بما في ذلك الشراكة الاستراتيجية مع بتروكور (Petrocore) وCarrot Vision لحلول تحليل الفيديو والسلامة في البترول والطاقة والبنوك.',
+      'اكتشف كيف يقلل نظام GSD DocAI تكاليف معالجة المستندات بنسبة 65% بدقة استخلاص تتجاوز 98% باللغتين العربية والإنجليزية وفترة استرداد رأس مال أقل من 6 أشهر، إلى جانب أحدث أخبار وشراكات GSD Technologies.',
     keywords:
-      'أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, الذكاء الاصطناعي, السلامة والصحة المهنية, قطاع البترول, تحليل الفيديو بالذكاء الاصطناعي, أنظمة الحريق والغاز NFPA UL FM, كشف مهمات الوقاية AI-PPE',
+      'الإدارة الذكية للمستندات, استخلاص البيانات بالذكاء الاصطناعي, أتمتة الفواتير والعقود, التحول الرقمي في مصر, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, السلامة والصحة المهنية',
     ogImageAlt:
-      'إعلان الشراكة الاستراتيجية بين GSD Technologies Egypt وCarrot Vision وشركة بتروكور (Petrocore)',
+      'GSD DocAI: تحويل إدارة المستندات إلى عائد مالي حقيقي (ROI) — GSD Technologies',
     breadcrumbName: 'الأخبار والمدونة',
   },
 };

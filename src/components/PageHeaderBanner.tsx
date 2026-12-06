@@ -37,7 +37,7 @@ export function PageHeaderBanner({
           backgroundSize: '100% 100%, 48px 48px, 48px 48px',
         }}
       />
-      <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-11 lg:px-8">
         <nav
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-2 text-xs text-slate-300"
@@ -58,13 +58,13 @@ export function PageHeaderBanner({
           <span className="font-medium text-[#BDE5F6]">{breadcrumbLabel}</span>
         </nav>
 
-        <div className="mt-5 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="mt-3.5 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
           <div className="max-w-3xl">
             <p className="text-xs font-medium text-[#BDE5F6]">{eyebrow}</p>
-            <h1 className="mt-2 font-display text-[clamp(1.9rem,3.6vw,3.1rem)] font-bold leading-[1.1] tracking-tight text-white [text-wrap:balance]">
+            <h1 className="mt-1.5 font-display text-[clamp(1.75rem,3.3vw,2.75rem)] font-bold leading-[1.12] tracking-tight text-white [text-wrap:balance]">
               {title}
             </h1>
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
               {description}
             </p>
           </div>

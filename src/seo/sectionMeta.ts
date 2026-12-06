@@ -199,14 +199,14 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'news-blog',
     slug: '/news-blog',
-    title: 'News & Blog | GSD Technologies, Carrot Vision & Petrocore AI HSE',
+    title: 'News & Blog | GSD DocAI Financial ROI, Carrot Vision & Petrocore',
     description:
-      'Latest GSD Technologies Egypt announcements and AI insights—including the strategic partnership with Petrocore & Carrot Vision for Oil & Gas Safety, Fire & Gas NFPA/UL/FM, and AI Video Analytics.',
+      'Discover how GSD DocAI cuts document processing costs by 65% with 98%+ Arabic & English OCR accuracy and sub-6-month ROI, alongside GSD Technologies Egypt news and partnerships.',
     keywords:
-      'GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI Video Analytics, HSE AI Solutions, Oil & Gas Safety, Fire and Gas NFPA UL FM, AI PPE Detection, CCTV AI Integration, Industrial Safety AI, Smart Safety Egypt, Digital Transformation Egypt',
-    ogImage: '/assets/aistudio/petrocore_1b50ef9c.jpg',
+      'AI Document Management Egypt, Intelligent OCR Arabic English, GSD DocAI, Automated Invoice Processing ROI, Enterprise Document Automation MEA, GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI Video Analytics, HSE AI Solutions, Oil & Gas Safety, Smart Safety Egypt',
+    ogImage: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
     ogImageAlt:
-      'Strategic Partnership Announcement between GSD Technologies Egypt, Carrot Vision, and Petrocore',
+      'GSD DocAI — Turning Document Workflows into Real Financial ROI | GSD Technologies',
     changefreq: 'weekly',
     priority: '0.85',
   },
@@ -224,6 +224,9 @@ export function getSectionByPathname(pathname: string): SectionId | null {
   const normalized = pathname.replace(/\/+$/, '') || '/';
   if (normalized === '/our-partners-1') {
     return 'partners';
+  }
+  if (normalized.startsWith('/blog/')) {
+    return 'news-blog';
   }
   const match = SECTION_SEO_LIST.find((item) => item.slug === normalized);
   return match ? match.id : null;

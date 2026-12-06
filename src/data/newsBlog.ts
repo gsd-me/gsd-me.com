@@ -14,6 +14,40 @@ export interface NewsHighlightPoint {
   description: string;
 }
 
+export interface NewsComparisonTable {
+  heading: string;
+  intro: string;
+  headers: [string, string, string];
+  rows: {
+    metric: string;
+    legacy: string;
+    automated: string;
+  }[];
+}
+
+export interface NewsExtraSection {
+  heading: string;
+  points: NewsHighlightPoint[];
+}
+
+export interface NewsKeyMetric {
+  value: string;
+  label: string;
+  detail: string;
+}
+
+export interface NewsAttachmentPdf {
+  src: string;
+  fileName: string;
+  title: string;
+  subtitle: string;
+  slidesCountLabel: string;
+  downloadLabel: string;
+  previewOpenLabel: string;
+  previewHideLabel: string;
+  openNewTabLabel: string;
+}
+
 export interface LocalizedNewsPost {
   categoryLabel: string;
   location: string;
@@ -24,15 +58,26 @@ export interface LocalizedNewsPost {
   introParagraphs: string[];
   impactHeading: string;
   impactPoints: NewsHighlightPoint[];
+  comparisonTable?: NewsComparisonTable;
+  extraSections?: NewsExtraSection[];
+  closingHeading?: string;
   closingParagraph: string;
-  signatoriesHeading: string;
-  signatories: NewsSignatory[];
+  closingSecondaryParagraph?: string;
+  signatoriesHeading?: string;
+  signatories?: NewsSignatory[];
+  keyMetricsHeading?: string;
+  keyMetrics?: NewsKeyMetric[];
+  attachmentPdf?: NewsAttachmentPdf;
   sectorsLabel: string;
   sectors: string[];
   topics: string[];
   imageAlt: string;
   imageCaption: string;
   demoPreselect: string;
+  ctaLabel: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string;
 }
 
 export interface NewsBlogPost {
@@ -54,6 +99,349 @@ export interface ResolvedNewsBlogPost extends LocalizedNewsPost {
 }
 
 export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
+  {
+    id: 'gsd-docai-document-processing-financial-roi',
+    slug: 'gsd-docai-document-processing-financial-roi',
+    categoryType: 'blog',
+    publishedIso: '2026-12-06',
+    imageSrc: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
+    en: {
+      categoryLabel: 'Technical Article · Enterprise ROI',
+      location: 'Egypt & MEA',
+      dateLabel: 'December 2026',
+      readTime: '5 min read',
+      title:
+        'Turning Document Workflows into Real Financial ROI: Manual Processing vs. GSD DocAI',
+      excerpt:
+        'Discover how GSD DocAI cuts document processing costs by 65%, delivers 98%+ Arabic & English OCR accuracy, and achieves a sub-6-month ROI payback for enterprises in Egypt & MEA.',
+      introParagraphs: [
+        'In 2026, enterprises across Egypt and the Middle East are scrutinizing every technology investment through a single lens: measurable financial return. While most organizations track direct expenses like paper, printing, and physical storage, the far larger drain on profitability is the hidden operational cost of manual document handling.',
+        'When accounting, procurement, legal, and operations teams spend hours manually keying data from invoices, contracts, and purchase orders into ERP systems, the business pays twice—first in wasted payroll hours, and second in delayed approvals, human data-entry errors, and lost records.',
+        'GSD DocAI, developed by GSD Technologies, eliminates that operational bottleneck by transforming unstructured paper files and scanned PDFs into clean, structured, ERP-ready data in seconds.',
+      ],
+      impactHeading: 'The Hidden Cost of Manual Document Processing',
+      impactPoints: [
+        {
+          index: '01',
+          title: '30%+ of Staff Time Lost to Data Entry & Search',
+          description:
+            'Skilled finance and operations employees spend nearly a third of their week typing figures, cross-checking line items, and hunting through folders for missing annexes or historical records.',
+        },
+        {
+          index: '02',
+          title: 'Slow Approval & Reconciliation Cycles',
+          description:
+            'Multi-day delays in routing invoices and verifying 3-way matches slow down supplier settlements, cash collection, and month-end closings.',
+        },
+        {
+          index: '03',
+          title: 'Costly Human Errors & Compliance Exposure',
+          description:
+            'A single mistyped figure, duplicate invoice payment, or misplaced contract clause can lead to financial leakage, audit findings, or vendor disputes.',
+        },
+      ],
+      comparisonTable: {
+        heading: 'How GSD DocAI Flips the Financial Equation',
+        intro:
+          'Built specifically for enterprise workflows in Egypt and the MEA region, GSD DocAI combines high-accuracy Arabic and English Optical Character Recognition (OCR) with intelligent document understanding to automate the entire document lifecycle.',
+        headers: ['Operational Metric', 'Legacy Manual Processing', 'GSD DocAI Automated'],
+        rows: [
+          {
+            metric: 'Operating Cost',
+            legacy: 'High recurring labor & administrative overhead',
+            automated: '65% reduction in document processing costs',
+          },
+          {
+            metric: 'Extraction Accuracy',
+            legacy: 'Prone to fatigue-induced typos & misreads',
+            automated: '98%+ extraction accuracy (Arabic & English)',
+          },
+          {
+            metric: 'System Integration',
+            legacy: 'Manual re-keying into business software',
+            automated: 'Direct auto-sync with existing ERP & CRM systems',
+          },
+          {
+            metric: 'Investment Payback',
+            legacy: 'Ongoing sunk operational expense',
+            automated: 'Sub-6-month ROI payback period',
+          },
+        ],
+      },
+      extraSections: [
+        {
+          heading: 'Core Capabilities Driving Immediate Value',
+          points: [
+            {
+              index: '01',
+              title: 'Bilingual Intelligent Extraction (Arabic & English)',
+              description:
+                'Accurately captures headers, tables, line items, and stamps from complex invoices, contracts, purchase orders, and official forms without rigid templates.',
+            },
+            {
+              index: '02',
+              title: 'Seamless ERP & CRM Synchronization',
+              description:
+                'Validates extracted fields against business rules, flags duplicate invoices automatically, and pushes structured records directly into your ERP or financial system.',
+            },
+            {
+              index: '03',
+              title: 'Instant Semantic Search & Retrieval',
+              description:
+                'Converts static archives into a searchable knowledge base—allowing managers and auditors to retrieve any contract clause or transaction record in seconds.',
+            },
+            {
+              index: '04',
+              title: 'Enterprise Data Sovereignty (On-Premise or Private Cloud)',
+              description:
+                'Processes sensitive financial, legal, and customer records inside your own secure infrastructure to ensure full compliance and data privacy.',
+            },
+          ],
+        },
+        {
+          heading: 'Real Business Impact Across Departments',
+          points: [
+            {
+              index: '01',
+              title: 'Finance & Accounts Payable',
+              description:
+                'Accelerate invoice processing and 3-way matching by up to 80%, eliminate duplicate payments, and close books faster without adding headcount.',
+            },
+            {
+              index: '02',
+              title: 'Procurement & Supply Chain',
+              description:
+                'Automate purchase order validation and delivery note reconciliation to eliminate bottlenecks between warehouse receiving and finance.',
+            },
+            {
+              index: '03',
+              title: 'Legal & Compliance',
+              description:
+                'Maintain complete visibility over contract renewal dates, obligations, and regulatory documentation with instant audit-ready retrieval.',
+            },
+          ],
+        },
+      ],
+      closingHeading: 'Calculate Your Organization’s DocAI ROI',
+      closingParagraph:
+        'You do not need to overhaul your core systems to modernize how your business handles documents. GSD DocAI integrates directly alongside your existing ERP and workflows, delivering measurable cost savings from the very first month of deployment.',
+      closingSecondaryParagraph:
+        'Ready to see how much your team can save? Contact GSD Technologies at www.gsd-me.com to schedule a 15-minute ROI assessment and live demonstration using your own sample documents.',
+      keyMetricsHeading: 'Verified DocAI Financial Impact',
+      keyMetrics: [
+        {
+          value: '65%',
+          label: 'Lower Processing Cost',
+          detail: 'Immediate reduction in manual keying and administrative overhead.',
+        },
+        {
+          value: '98%+',
+          label: 'Bilingual OCR Accuracy',
+          detail: 'Arabic & English extraction across invoices, POs, stamps & tables.',
+        },
+        {
+          value: '< 6 Mo',
+          label: 'ROI Payback Period',
+          detail: 'Auto-syncs directly with existing ERP & CRM systems from month one.',
+        },
+      ],
+      sectorsLabel: 'Key Beneficiary Departments',
+      sectors: [
+        'Finance & Accounts Payable',
+        'Procurement & Supply Chain',
+        'Legal & Compliance',
+        'Enterprise Operations',
+      ],
+      topics: [
+        '#GSD_DocAI',
+        '#AIDocumentManagement',
+        '#IntelligentOCR',
+        '#InvoiceAutomation',
+        '#EnterpriseAI',
+        '#ROI',
+        '#Egypt',
+        '#MEA',
+      ],
+      imageAlt:
+        'GSD DocAI intelligent document processing and automated Arabic/English OCR workflow feeding enterprise ERP systems',
+      imageCaption:
+        'GSD DocAI converts unstructured Arabic and English invoices, contracts, and purchase orders into validated, ERP-ready financial data in seconds.',
+      demoPreselect: 'GSD-DocAi — 15-Minute ROI Assessment & Live Document Demo',
+      ctaLabel: 'Schedule a 15-Min DocAI ROI Assessment',
+      seoTitle: 'GSD DocAI: Turning Document Workflows into Real Financial ROI | GSD Technologies',
+      seoDescription:
+        'Discover how GSD DocAI cuts document processing costs by 65%, delivers 98%+ Arabic & English OCR accuracy, and achieves a sub-6-month ROI payback for enterprises in Egypt & MEA.',
+      seoKeywords:
+        'AI Document Management Egypt, Intelligent OCR Arabic English, GSD DocAI, Automated Invoice Processing ROI, Enterprise Document Automation MEA',
+    },
+    ar: {
+      categoryLabel: 'مقال تقني · العائد المالي للمؤسسات',
+      location: 'مصر والشرق الأوسط وأفريقيا',
+      dateLabel: 'ديسمبر 2026',
+      readTime: 'قراءة ٥ دقائق',
+      title: 'تحويل إدارة المستندات إلى عائد مالي حقيقي (ROI): المعالجة اليدوية مقابل GSD DocAI',
+      excerpt:
+        'اكتشف كيف يقلل نظام GSD DocAI تكاليف معالجة المستندات بنسبة 65% بدقة استخلاص تتجاوز 98% باللغتين العربية والإنجليزية وفترة استرداد رأس مال أقل من 6 أشهر.',
+      introParagraphs: [
+        'في عام 2026، تقيس المؤسسات والشركات في مصر والشرق الأوسط كل استثمار تكنولوجي بمعيار واحد حاسم: العائد المالي القابل للقياس. وبينما تراقب معظم الشركات التكاليف المباشرة مثل الورق والطباعة ومخازن الأرشيف، فإن الاستنزاف الأكبر للربحية يكمن في التكلفة التشغيلية الخفية لإدارة المستندات يدوياً.',
+        'عندما تقضي فرق الحسابات، والمشتريات، والشؤون القانونية، والعمليات ساعات طويلة يومياً في إدخال بيانات الفواتير، والعقود، وأوامر التوريد يدوياً إلى أنظمة تخطيط موارد المؤسسات (ERP)، تدفع الشركة التكلفة مرتين: أولاً في ساعات العمل المهدرة، وثانياً في تأخر الاعتمادات المالية، وأخطاء الإدخال البشري، وفقدان المستندات.',
+        'يأتي نظام GSD DocAI، المطور من قِبل GSD Technologies، ليقضي على هذا الاختناق التشغيلي من خلال تحويل الملفات الورقية غير المهيكلة وملفات الـ PDF الممسوحة ضوئياً إلى بيانات رقمية دقيقة وجاهزة للربط الفوري مع أنظمتك في ثوانٍ.',
+      ],
+      impactHeading: 'التكلفة الخفية للمعالجة اليدوية للمستندات',
+      impactPoints: [
+        {
+          index: '01',
+          title: 'إهدار أكثر من 30% من وقت الموظفين في الإدخال والبحث',
+          description:
+            'يقضي موظفو المالية والعمليات ما يقرب من ثلث أسبوع العمل في كتابة الأرقام، ومطابقة البنود، والبحث داخل الملفات عن ملاحق العقود أو السجلات السابقة.',
+        },
+        {
+          index: '02',
+          title: 'بطء دورات الاعتماد والمطابقات المالية',
+          description:
+            'التأخير لعدة أيام في تمرير الفواتير ومراجعة المطابقة الثلاثية (3-Way Matching) يبطئ سداد مستحقات الموردين، وتحصيل التدفقات النقدية، وإغلاق الحسابات الشهرية.',
+        },
+        {
+          index: '03',
+          title: 'أخطاء بشرية مكلفة ومخاطر الامتثال',
+          description:
+            'خطأ واحد في إدخال رقم، أو سداد فاتورة مكررة، أو ضياع بند تعاقدي قد يؤدي إلى خسائر مالية مباشرة أو نزاعات مع الموردين والجهات الرقابية.',
+        },
+      ],
+      comparisonTable: {
+        heading: 'كيف يغير GSD DocAI المعادلة المالية؟',
+        intro:
+          'صُمم نظام GSD DocAI خصيصاً لبيئة الأعمال في مصر ومنطقة الشرق الأوسط وأفريقيا، حيث يجمع بين تقنيات التعرف الضوئي على الحروف (OCR) فائقة الدقة باللغتين العربية والإنجليزية، والذكاء الاصطناعي لفهم سياق المستندات وأتمتة دورتها بالكامل.',
+        headers: ['المؤشر التشغيلي', 'المعالجة اليدوية التقليدية', 'الأتمتة عبر GSD DocAI'],
+        rows: [
+          {
+            metric: 'تكلفة التشغيل',
+            legacy: 'أعباء إدارية وساعات عمل مرتفعة ومتكررة',
+            automated: 'توفير 65% في تكاليف معالجة المستندات',
+          },
+          {
+            metric: 'دقة استخلاص البيانات',
+            legacy: 'عرضة للأخطاء البشرية الناتجة عن الإرهاق',
+            automated: 'دقة استخلاص تتجاوز 98% (عربي وإنجليزي)',
+          },
+          {
+            metric: 'التكامل مع الأنظمة',
+            legacy: 'إعادة إدخال البيانات يدوياً في برامج الشركة',
+            automated: 'ربط ومزامنة تلقائية مع أنظمة ERP و CRM',
+          },
+          {
+            metric: 'فترة استرداد الاستثمار',
+            legacy: 'تكلفة تشغيلية مستمرة بدون عائد مباشر',
+            automated: 'فترة استرداد رأس مال (ROI) أقل من 6 أشهر',
+          },
+        ],
+      },
+      extraSections: [
+        {
+          heading: 'القدرات الأساسية التي تحقق وفورات فورية',
+          points: [
+            {
+              index: '01',
+              title: 'استخلاص ذكي ثنائي اللغة (العربية والإنجليزية)',
+              description:
+                'قراءة واستخراج البيانات الأساسية، والجداول، والبنود، والأختام من الفواتير المعقدة، والعقود، وأوامر التوريد، والمستندات الرسمية دون الحاجة لقوالب ثابتة.',
+            },
+            {
+              index: '02',
+              title: 'مزامنة سلسة مع أنظمة ERP و CRM',
+              description:
+                'التحقق الآلي من صحة البيانات المستخرجة وفق قواعد العمل، واكتشاف الفواتير المكررة تلقائياً، وترحيل السجلات مباشرة إلى النظام المالي للشركة.',
+            },
+            {
+              index: '03',
+              title: 'بحث دلالي فوري واسترجاع في ثوانٍ',
+              description:
+                'تحويل الأرشيف الجامد إلى قاعدة معرفة رقمية قابلة للبحث الفوري — مما يتيح للمديرين والمراجعين الوصول إلى أي بند تعاقدي أو معاملة مالية خلال ثوانٍ.',
+            },
+            {
+              index: '04',
+              title: 'سيادة وأمان كامل للبيانات (On-Premise أو Private Cloud)',
+              description:
+                'معالجة السجلات المالية والقانونية وبيانات العملاء داخل البنية التحتية الآمنة لشركتك لضمان الخصوصية الكاملة والامتثال التنظيمي.',
+            },
+          ],
+        },
+        {
+          heading: 'الأثر الفعلي على إدارات الشركة',
+          points: [
+            {
+              index: '01',
+              title: 'الإدارة المالية والحسابات',
+              description:
+                'تسريع معالجة الفواتير والمطابقات المالية بنسبة تصل إلى 80%، ومنع التكرار في المدفوعات، وإغلاق الحسابات بدقة وسرعة دون زيادة عدد الموظفين.',
+            },
+            {
+              index: '02',
+              title: 'المشتريات وسلاسل الإمداد',
+              description:
+                'أتمتة مراجعة أوامر التوريد ومطابقتها مع أذون الاستلام لتقليل التأخير بين المخازن والإدارة المالية.',
+            },
+            {
+              index: '03',
+              title: 'الشؤون القانونية والامتثال',
+              description:
+                'متابعة دقيقة لتواريخ تجديد العقود والالتزامات التعاقدية مع جاهزية فورية لأي مراجعة أو تدقيق خارجي.',
+            },
+          ],
+        },
+      ],
+      closingHeading: 'احسب العائد المتوقع (ROI) لمؤسستك',
+      closingParagraph:
+        'لست بحاجة إلى تغيير أنظمتك الأساسية لتحديث طريقة إدارة المستندات في شركتك. يتكامل GSD DocAI بسلاسة مع أنظمة الـ ERP الحالية ليحقق وفورات مالية ملموسة منذ الشهر الأول للتشغيل.',
+      closingSecondaryParagraph:
+        'هل أنت مستعد لمعرفة حجم التوفير الذي يمكن أن يحققه فريقك؟ تواصل مع GSD Technologies عبر موقعنا www.gsd-me.com لجدولة جلسة تقييم للعائد على الاستثمار (15 دقيقة) وعرض عملي مباشر باستخدام نماذج من مستندات شركتك.',
+      keyMetricsHeading: 'الأثر المالي الموثق لنظام GSD DocAI',
+      keyMetrics: [
+        {
+          value: '65%',
+          label: 'خفض تكاليف المعالجة',
+          detail: 'توفير فوري في ساعات الإدخال اليدوي والأعباء الإدارية المتكررة.',
+        },
+        {
+          value: '+98%',
+          label: 'دقة الاستخلاص (عربي وإنجليزي)',
+          detail: 'قراءة دقيقة للفواتير والعقود والجداول والأختام دون قوالب جامدة.',
+        },
+        {
+          value: '< 6 أشهر',
+          label: 'فترة استرداد رأس المال (ROI)',
+          detail: 'تكامل مباشر مع أنظمة ERP وCRM مع وفورات ملموسة منذ الشهر الأول.',
+        },
+      ],
+      sectorsLabel: 'الإدارات الأكثر استفادة',
+      sectors: [
+        'الإدارة المالية والحسابات',
+        'المشتريات وسلاسل الإمداد',
+        'الشؤون القانونية والامتثال',
+        'العمليات المؤسسية',
+      ],
+      topics: [
+        '#GSD_DocAI',
+        '#الإدارة_الذكية_للمستندات',
+        '#استخلاص_البيانات_بالذكاء_الاصطناعي',
+        '#أتمتة_الفواتير_والعقود',
+        '#التحول_الرقمي_في_مصر',
+        '#ERP',
+        '#ROI',
+      ],
+      imageAlt:
+        'منظومة GSD DocAI للإدارة الذكية للمستندات واستخلاص البيانات باللغتين العربية والإنجليزية والربط الفوري مع أنظمة ERP',
+      imageCaption:
+        'يحوّل GSD DocAI الفواتير والعقود وأوامر التوريد باللغتين العربية والإنجليزية إلى بيانات منظمة ومطابقة جاهزة للترحيل الفوري إلى أنظمة ERP.',
+      demoPreselect: 'GSD-DocAi — جلسة تقييم العائد على الاستثمار (15 دقيقة) وعرض مباشر',
+      ctaLabel: 'احجز جلسة تقييم العائد (15 دقيقة) لـ GSD DocAI',
+      seoTitle: 'GSD DocAI: تحويل إدارة المستندات إلى عائد مالي حقيقي (ROI) | GSD Technologies',
+      seoDescription:
+        'اكتشف كيف يقلل نظام GSD DocAI تكاليف معالجة المستندات بنسبة 65% بدقة استخلاص تتجاوز 98% باللغتين العربية والإنجليزية وفترة استرداد رأس مال أقل من 6 أشهر.',
+      seoKeywords:
+        'الإدارة الذكية للمستندات, استخلاص البيانات بالذكاء الاصطناعي, أتمتة الفواتير والعقود, التحول الرقمي في مصر, GSD DocAI',
+    },
+  },
   {
     id: 'petrocore-carrot-vision-partnership',
     slug: 'gsd-technologies-carrot-vision-petrocore-strategic-partnership',
@@ -136,6 +524,7 @@ export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
         'Official partnership signing between GSD Technologies Egypt, Carrot Vision, and Petrocore.',
       demoPreselect:
         'Carrot Vision AI & Petrocore HSE Partnership — Oil & Gas, Fire & Gas AI Video Analytics',
+      ctaLabel: 'Request an AI HSE & Fire/Gas Demo',
     },
     ar: {
       categoryLabel: 'أخبار الشراكات · بيان صحفي',
@@ -216,6 +605,7 @@ export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
         'مراسم توقيع الشراكة الاستراتيجية بين GSD Technologies Egypt وCarrot Vision وشركة بتروكور (Petrocore).',
       demoPreselect:
         'شراكة Carrot Vision وبتروكور — حلول تحليل الفيديو والسلامة الصناعية (HSE) والحريق والغاز',
+      ctaLabel: 'اطلب عرضاً لحلول Carrot Vision وبتروكور',
     },
   },
 ];
