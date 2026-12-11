@@ -1275,12 +1275,7 @@ export const ECOSYSTEM_LANDING_PAGES: EcosystemLandingData[] = [
       src: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
       alt: 'GSD-DocAi high-speed document scanning, neural OCR indexing, and digital approval workflows in an enterprise office',
     },
-    vendorLogos: [
-      {src: '/assets/partners/claromentis.jpg', alt: 'Claromentis logo'},
-      {src: '/assets/partners/augnito.png', alt: 'Augnito logo'},
-      {src: '/assets/partners/tsplus.png', alt: 'TSPlus logo'},
-    ],
-    demoPreselect: 'GSD-DocAi & Workplace — Intelligent Document Processing & DMS',
+    demoPreselect: 'GSD-DocAi — Intelligent Document Processing & DMS',
     kpis: [
       {value: '85%', label: 'Faster Turnaround', context: 'Hours instead of 5–7 business days'},
       {value: '100%', label: 'Compliance Guarantee', context: 'ISO 15489-1 & 21 CFR Part 11 aligned'},

@@ -76,8 +76,19 @@ export interface UiStrings {
     deepDiveHeading: string;
     deepDiveTabs: {
       carrot: string;
+      docai: string;
       attendance: string;
       retail: string;
+    };
+    docai: {
+      cta: string;
+      tabs: {
+        architecture: string;
+        governance: string;
+        roi: string;
+      };
+      roadmapHeading: string;
+      challengesHeading: string;
     };
     carrot: {
       cta: string;
@@ -373,8 +384,19 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       deepDiveHeading: 'Deep dive into flagship AI modules',
       deepDiveTabs: {
         carrot: 'Carrot Vision QHSE',
+        docai: 'GSD-DocAi & Neural OCR',
         attendance: 'Smart Employee Attendance',
         retail: 'Retail Command & Virtual Manager',
+      },
+      docai: {
+        cta: 'Request GSD-DocAi Demo',
+        tabs: {
+          architecture: '4-Tier Architecture & Roadmap',
+          governance: 'Security, ABAC & Copilot UX',
+          roi: 'Manual vs. DocAi ROI',
+        },
+        roadmapHeading: '4-Week Enterprise Implementation Roadmap',
+        challengesHeading: 'Enterprise Document Challenges Solved',
       },
       carrot: {
         cta: 'Request Carrot Vision Demo',
@@ -678,8 +700,19 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       deepDiveHeading: 'استعراض تفصيلي لأبرز منصات المنظومة',
       deepDiveTabs: {
         carrot: 'منظومة Carrot Vision للسلامة',
+        docai: 'GSD-DocAi والاستخلاص العصبي',
         attendance: 'الحضور الذكي وتقارير الموارد البشرية',
         retail: 'إدارة التجزئة والمدير الافتراضي',
+      },
+      docai: {
+        cta: 'اطلب عرض GSD-DocAi',
+        tabs: {
+          architecture: 'المعمارية الرباعية وخطة 4 أسابيع',
+          governance: 'الأمان وحوكمة ABAC وCopilot',
+          roi: 'مقارنة العائد المالي (ROI)',
+        },
+        roadmapHeading: 'خارطة تنفيذ مؤسسية خلال 4 أسابيع',
+        challengesHeading: 'تحديات إدارة المستندات التي تعالجها المنظومة',
       },
       carrot: {
         cta: 'اطلب عرض Carrot Vision',

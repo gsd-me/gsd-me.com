@@ -676,25 +676,20 @@ export const ECOSYSTEM_SERVICES: EcosystemService[] = [
     id: 'gsd-docai',
     index: '06',
     category: 'Intelligent Document Processing & DMS',
-    name: 'GSD-DocAi & Workplace',
-    partner: 'GSD-DocAi · Claromentis · Augnito · TSPlus',
-    headline: 'Compliant, auditable Intelligent Document Processing (IDP), DMS & digital workplace',
+    name: 'GSD-DocAi',
+    partner: 'GSD Technologies · Neural OCR & ISO 15489 Governance',
+    headline: 'Compliant, auditable Intelligent Document Processing (IDP), Neural OCR & ISO 15489 Governance',
     summary:
-      'Enterprise Intelligent Document Processing, intranet, process automation, and clinical voice AI—led by GSD-DocAi to replace scattered files and slow approvals with full production deployment in four weeks.',
+      'Enterprise Intelligent Document Processing and governance built by GSD Technologies—replacing scattered paper files and slow manual approvals with Arabic & English neural OCR, SLA workflows, and full production deployment in four weeks.',
     highlights: [
       'Document Management Challenge — eliminates scattered documents, manual retention bottlenecks, and slow approvals creating compliance risk',
-      'Four-Tier Document Management — scanner ingestion, neural OCR, SLA approval workflows, and governed cloud archive with Claromentis & TSPlus',
-      'Measurable Value — 85%+ faster document processing, full ISO 15489 and 21 CFR Part 11 alignment, and zero lost records (plus Augnito voice AI)',
+      'Four-Tier Document Management — zero-client scanner/camera ingestion, bilingual neural OCR, 12h/24h/48h SLA workflows, and ABAC governance',
+      'Measurable Financial ROI — 85%+ faster turnaround, 65% cost reduction, full ISO 15489 and 21 CFR Part 11 alignment, and zero lost records',
       '4-Week Enterprise Rollout — four weeks from document types and role permissions to full production onboarding',
     ],
     metrics: [
       { value: '85%+', label: 'Faster doc processing' },
       { value: '4 Weeks', label: 'Concept to full rollout' },
-    ],
-    vendorLogos: [
-      { src: '/assets/partners/claromentis.jpg', alt: 'Claromentis logo' },
-      { src: '/assets/partners/augnito.png', alt: 'Augnito logo' },
-      { src: '/assets/partners/tsplus.png', alt: 'TSPlus logo' },
     ],
     image: {
       src: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',

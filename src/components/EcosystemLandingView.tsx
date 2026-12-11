@@ -614,9 +614,11 @@ export function EcosystemLandingView({
                   href={page.slug}
                   aria-current={isCurrent ? 'page' : undefined}
                   onClick={(e) => {
-                    e.preventDefault();
-                    if (!isCurrent) {
-                      onNavigateEcosystemPage(page.slug);
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
+                      e.preventDefault();
+                      if (!isCurrent) {
+                        onNavigateEcosystemPage(page.slug);
+                      }
                     }
                   }}
                   className={`group flex flex-col justify-between rounded-xl border p-4 transition-colors ${

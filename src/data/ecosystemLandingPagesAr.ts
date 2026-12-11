@@ -1171,12 +1171,7 @@ export const ECOSYSTEM_LANDING_PAGES_AR: EcosystemLandingData[] = [
       src: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
       alt: 'منظومة GSD-DocAi للمسح الضوئي السريع والاستخلاص العصبي ومسارات الاعتماد المؤسسية',
     },
-    vendorLogos: [
-      {src: '/assets/partners/claromentis.jpg', alt: 'شعار Claromentis'},
-      {src: '/assets/partners/augnito.png', alt: 'شعار Augnito'},
-      {src: '/assets/partners/tsplus.png', alt: 'شعار TSPlus'},
-    ],
-    demoPreselect: 'GSD-DocAi وبيئة العمل الرقمية — معالجة الوثائق الذكية والأرشفة',
+    demoPreselect: 'GSD-DocAi — معالجة الوثائق الذكية والأرشفة',
     kpis: [
       {value: '85%', label: 'تسريع دورة العمل', context: 'ساعات بدلاً من 5 إلى 7 أيام عمل'},
       {value: '100%', label: 'ضمان الامتثال القانوني', context: 'متوافق مع ISO 15489-1 و21 CFR Part 11'},
