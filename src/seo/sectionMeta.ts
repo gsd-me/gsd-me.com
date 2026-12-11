@@ -4,6 +4,16 @@ export type SolutionSubpageId =
   | 'sol-fleet-dms'
   | 'sol-decision-intelligence';
 
+export type EcosystemPageId =
+  | 'eco-carrot-vision'
+  | 'eco-eocortex'
+  | 'eco-makkook-dios'
+  | 'eco-aipix'
+  | 'eco-vehicle-ai'
+  | 'eco-gsd-docai'
+  | 'eco-gsd-ai-attendance'
+  | 'eco-retail-command';
+
 export type SectionId =
   | 'top'
   | 'ecosystem'
@@ -14,7 +24,8 @@ export type SectionId =
   | 'partners'
   | 'news-blog'
   | 'contact'
-  | SolutionSubpageId;
+  | SolutionSubpageId
+  | EcosystemPageId;
 
 export function isSolutionSubpageId(id: string): id is SolutionSubpageId {
   return (
@@ -24,6 +35,30 @@ export function isSolutionSubpageId(id: string): id is SolutionSubpageId {
     id === 'sol-decision-intelligence'
   );
 }
+
+export function isEcosystemPageId(id: string): id is EcosystemPageId {
+  return (
+    id === 'eco-carrot-vision' ||
+    id === 'eco-eocortex' ||
+    id === 'eco-makkook-dios' ||
+    id === 'eco-aipix' ||
+    id === 'eco-vehicle-ai' ||
+    id === 'eco-gsd-docai' ||
+    id === 'eco-gsd-ai-attendance' ||
+    id === 'eco-retail-command'
+  );
+}
+
+export const ECOSYSTEM_SERVICE_TO_PAGE_ID: Record<string, EcosystemPageId> = {
+  'carrot-vision': 'eco-carrot-vision',
+  eocortex: 'eco-eocortex',
+  'makkook-dios': 'eco-makkook-dios',
+  aipix: 'eco-aipix',
+  'vehicle-ai': 'eco-vehicle-ai',
+  'gsd-docai': 'eco-gsd-docai',
+  'gsd-ai-attendance': 'eco-gsd-ai-attendance',
+  'retail-command': 'eco-retail-command',
+};
 
 export interface SectionSeoConfig {
   id: SectionId;
@@ -209,6 +244,110 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
       'GSD DocAI — Turning Document Workflows into Real Financial ROI | GSD Technologies',
     changefreq: 'weekly',
     priority: '0.85',
+  },
+  {
+    id: 'eco-carrot-vision',
+    slug: '/ecosystem/carrot-vision',
+    title: 'Carrot Vision AI | 24/7 Industrial QHSE & CCTV Safety | GSD',
+    description:
+      'The leading AI QHSE management system on existing CCTV: 18+ safety modules (PPE, fire & smoke, thermal RDF, fall, crane, forklift) running 100% on-premise with 96% fewer violations.',
+    keywords:
+      'Carrot Vision AI Egypt, Industrial QHSE AI, PPE Detection CCTV, Thermal Fire Detection, Overhead Crane Safety AI, Forklift Safety AI, HSE AI Solutions',
+    ogImage: '/src/assets/images/solution_carrot_vision_1794865969929.jpg',
+    ogImageAlt: 'Carrot Vision AI industrial QHSE monitoring on existing CCTV cameras',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-eocortex',
+    slug: '/ecosystem/eocortex',
+    title: 'Eocortex Open-Platform AI VMS & 7 Sector Solutions | GSD',
+    description:
+      'Hardware-agnostic AI VMS running 25+ native analytics across 100+ camera brands and 7 sectors: restaurants, hospitals, malls, compounds, corporate offices, hotels, and retail.',
+    keywords:
+      'Eocortex Egypt, Open-Platform AI VMS, ONVIF Video Analytics, LPR Barrier Control, Face Recognition VMS, Crowd Counting AI, Smart Facility VMS',
+    ogImage: '/src/assets/images/solutions_smart_facility_1794852240500.jpg',
+    ogImageAlt: 'Eocortex open-platform AI VMS for smart commercial facilities',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-makkook-dios',
+    slug: '/ecosystem/makkook-dios',
+    title: 'Makkook DIOS | Decision Intelligence Operating System | GSD',
+    description:
+      'Optimization-native Decision Intelligence OS with 60+ mathematical solver engines across Production, Supply Chain, Logistics & Retail—delivering 300%+ Year-1 ROI in 2–3 months.',
+    keywords:
+      'Makkook DIOS Egypt, Decision Intelligence OS, Mathematical Optimization AI, Production Scheduling Optimization, Supply Chain AI MEA, Fleet Routing Optimization',
+    ogImage: '/src/assets/images/solution_makkook_dios_1794865969666.jpg',
+    ogImageAlt: 'Makkook DIOS optimization across manufacturing, logistics, and retail',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-aipix',
+    slug: '/ecosystem/aipix-suite',
+    title: 'Aipix & GSD AI Video Analytics Suite for Commercial Business | GSD',
+    description:
+      'Cloud VSaaS & 8-module AI Video Analytics Suite: People Counting, Visitor Demographics, Car Counting & Parking, Visitor Emotions, Restricted Zones, Fire & Smoke, and Multi-Branch Cloud Monitoring.',
+    keywords:
+      'Aipix Suite Middle East, Cloud VSaaS Egypt, Commercial AI Video Analytics, People Counting AI, Visitor Emotions AI, Car Parking Analytics, Multi-Branch Cloud CCTV',
+    ogImage: '/src/assets/images/vertical_malls_shopping_1796421338847.jpg',
+    ogImageAlt: 'GSD and Aipix commercial AI video analytics suite',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-vehicle-ai',
+    slug: '/ecosystem/dms-adas',
+    title: 'Vehicle AI Monitoring: In-Cabin DMS & Forward ADAS | GSD',
+    description:
+      'Protect commercial fleets with real-time in-cabin Driver Monitoring (fatigue, phone distraction, biometric Driver ID) and forward ADAS collision, headway, and lane departure alerts.',
+    keywords:
+      'DMS Driver Monitoring Egypt, ADAS Fleet Safety, AI Driver Camera, Fatigue Detection Fleet, Mobile Phone Detection Driver, Commercial Fleet AI MEA',
+    ogImage: '/src/assets/images/case_gas_fleet_1796287618846.jpg',
+    ogImageAlt: 'Commercial fleet trucks protected by in-cabin DMS and forward ADAS AI cameras',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-gsd-docai',
+    slug: '/ecosystem/gsd-docai',
+    title: 'GSD-DocAi | Neural OCR, IDP & ISO 15489 Document Governance | GSD',
+    description:
+      'Enterprise Intelligent Document Management with zero-client scanning, Arabic & English neural OCR, SLA approval workflows, ABAC security, and ISO 15489 / 21 CFR Part 11 compliance in 4 weeks.',
+    keywords:
+      'GSD-DocAi Egypt, Intelligent Document Processing, Arabic English Neural OCR, ISO 15489 Governance, 21 CFR Part 11 Compliance, Automated Document Workflows MEA',
+    ogImage: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
+    ogImageAlt: 'GSD-DocAi intelligent document management and neural OCR suite',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-gsd-ai-attendance',
+    slug: '/ecosystem/gsd-ai-attendance',
+    title: 'Smart Employee Attendance & HR Insights on Existing CCTV | GSD',
+    description:
+      '100% in-house, private AI employee attendance using existing security cameras—zero monthly fees, stops buddy punching, supports split & past-midnight shifts, and exports 5 payroll formats.',
+    keywords:
+      'AI Employee Attendance Egypt, Camera Attendance System, Replace Fingerprint Punch Machine, In-House HR Attendance Software, Multi-Branch Attendance CCTV',
+    ogImage: '/src/assets/images/about_cairo_engineering_1794852240968.jpg',
+    ogImageAlt: 'Smart employee attendance and HR reporting powered by existing cameras',
+    changefreq: 'weekly',
+    priority: '0.92',
+  },
+  {
+    id: 'eco-retail-command',
+    slug: '/ecosystem/retail-command',
+    title: 'Retail Command & Virtual Manager | True Conversion & POS AI | GSD',
+    description:
+      'Real-time visibility across 10 to 50+ retail branches: dual-camera staff subtraction, true shopper footfall, direct POS sync (AOV, UPT), and AI Virtual Manager prescriptive actions.',
+    keywords:
+      'Retail Command Virtual Manager, True Conversion Rate Retail, Staff-Subtracted Footfall Counting, POS Camera Integration Egypt, Multi-Branch Retail AI Analytics',
+    ogImage: '/src/assets/images/vertical_ai_retail_store_1796421340812.jpg',
+    ogImageAlt: 'Retail Command and Virtual Manager multi-branch conversion analytics',
+    changefreq: 'weekly',
+    priority: '0.92',
   },
 ];
 

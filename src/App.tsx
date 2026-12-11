@@ -31,8 +31,11 @@ import {
 import {ECOSYSTEM_SERVICES} from './data/gsdContent';
 import {ECOSYSTEM_SERVICES_AR, getGsdContent} from './data/gsdContentAr';
 import {getSolutionSubpageById, getSolutionSubpages} from './data/solutionSubpagesAr';
+import {getEcosystemLandingPageById} from './data/ecosystemLandingPagesAr';
 import {
+  ECOSYSTEM_SERVICE_TO_PAGE_ID,
   getSectionByPathname,
+  isEcosystemPageId,
   isSolutionSubpageId,
   SECTION_SEO_BY_ID,
   SectionId,
@@ -40,6 +43,7 @@ import {
 import {useSectionSeo} from './seo/useSectionSeo';
 import {CarrotVisionDashboardPreview} from './components/CarrotVisionDashboardPreview';
 import {SolutionSubpageView} from './components/SolutionSubpageView';
+import {EcosystemLandingView} from './components/EcosystemLandingView';
 import {PageHeaderBanner} from './components/PageHeaderBanner';
 import {NewsBlogSection} from './components/NewsBlogSection';
 import {SocialLinks} from './components/SocialLinks';
@@ -398,6 +402,9 @@ export default function App() {
   const activeSubpage = isSolutionSubpageId(activeRouteId)
     ? getSolutionSubpageById(activeRouteId, lang) ?? null
     : null;
+  const activeEcosystemPage = isEcosystemPageId(activeRouteId)
+    ? getEcosystemLandingPageById(activeRouteId, lang) ?? null
+    : null;
 
   const activeKnownOptions = new Set<string>([
     t.contact.generalOption,
@@ -538,6 +545,8 @@ export default function App() {
 
   const isSolutionsActive =
     activeRouteId === 'solutions' || isSolutionSubpageId(activeRouteId);
+  const isEcosystemActive =
+    activeRouteId === 'ecosystem' || isEcosystemPageId(activeRouteId);
 
   const arrowDirClass = isRtl ? 'rotate-180' : '';
 
@@ -586,7 +595,11 @@ export default function App() {
             >
               {navItems.map((item) => {
                 const isActive =
-                  item.id === 'solutions' ? isSolutionsActive : activeRouteId === item.id;
+                  item.id === 'solutions'
+                    ? isSolutionsActive
+                    : item.id === 'ecosystem'
+                      ? isEcosystemActive
+                      : activeRouteId === item.id;
                 return (
                   <a
                     key={item.id}
@@ -663,7 +676,12 @@ export default function App() {
                   {label: t.nav.newsBlog, id: 'news-blog' as SectionId, slug: '/news-blog'},
                   {label: t.nav.contact, id: 'contact' as SectionId, slug: '/contact-us'},
                 ].map((item) => {
-                  const isCurrent = activeRouteId === item.id;
+                  const isCurrent =
+                    item.id === 'solutions'
+                      ? isSolutionsActive
+                      : item.id === 'ecosystem'
+                        ? isEcosystemActive
+                        : activeRouteId === item.id;
                   return (
                     <a
                       key={item.id}
@@ -1311,24 +1329,38 @@ export default function App() {
                       service.id === 'gsd-ai-attendance' ||
                       service.id === 'retail-command';
 
+                    const ecoPageId = ECOSYSTEM_SERVICE_TO_PAGE_ID[service.id];
+                    const ecoSlug = ecoPageId
+                      ? SECTION_SEO_BY_ID[ecoPageId].slug
+                      : '/gsd-services-ecosystem';
+
                     return (
                       <article
                         key={service.id}
                         id={`ecosystem-${service.id}`}
-                        className={`flex min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-colors duration-150 hover:border-[#0B34D6]/40 ${spanClass}`}
+                        className={`flex min-w-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-colors duration-150 hover:border-[#0B34D6]/50 ${spanClass}`}
                       >
                         {service.image && (
-                          <div className="relative aspect-[16/8] w-full overflow-hidden border-b border-slate-200 bg-slate-100">
+                          <a
+                            href={ecoSlug}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              if (ecoPageId) {
+                                navigateToRoute(ecoPageId);
+                              }
+                            }}
+                            className="group relative block aspect-[16/8] w-full overflow-hidden border-b border-slate-200 bg-slate-100"
+                          >
                             <ResilientImage
                               src={service.image.src}
                               alt={service.image.alt}
                               fallbackTitle={service.name}
-                              className="h-full w-full object-cover object-center"
+                              className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
                             />
-                          </div>
+                          </a>
                         )}
 
-                        <div className="flex flex-1 flex-col justify-between p-5 sm:p-8">
+                        <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
                           <div>
                             <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
                               <div className="flex flex-wrap items-center gap-2">
@@ -1353,14 +1385,25 @@ export default function App() {
                               )}
                             </div>
 
-                            <h2 className="mt-4 font-display text-xl font-bold tracking-tight text-[#040B29] sm:text-2xl">
-                              {service.name}
+                            <h2 className="mt-3.5 font-display text-xl font-bold tracking-tight text-[#040B29] sm:text-2xl">
+                              <a
+                                href={ecoSlug}
+                                onClick={(e) => {
+                                  e.preventDefault();
+                                  if (ecoPageId) {
+                                    navigateToRoute(ecoPageId);
+                                  }
+                                }}
+                                className="transition-colors hover:text-[#0B34D6]"
+                              >
+                                {service.name}
+                              </a>
                             </h2>
                             <p className="mt-1 text-sm font-medium text-slate-800">{service.headline}</p>
-                            <p className="mt-3 text-sm leading-relaxed text-slate-600">{service.summary}</p>
+                            <p className="mt-2.5 text-sm leading-relaxed text-slate-600">{service.summary}</p>
 
                             <ul
-                              className={`mt-6 grid gap-2.5 border-t border-slate-100 pt-5 ${
+                              className={`mt-5 grid gap-2.5 border-t border-slate-100 pt-4 ${
                                 isWide ? 'sm:grid-cols-2' : 'grid-cols-1'
                               }`}
                             >
@@ -1376,8 +1419,8 @@ export default function App() {
                             </ul>
                           </div>
 
-                          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
-                            <div className="flex flex-wrap items-center gap-6">
+                          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4">
+                            <div className="flex flex-wrap items-center gap-5">
                               {service.metrics.map((m) => (
                                 <div key={m.label}>
                                   <div
@@ -1394,6 +1437,19 @@ export default function App() {
                             </div>
 
                             <div className="flex flex-wrap items-center gap-2.5">
+                              {ecoPageId && (
+                                <a
+                                  href={ecoSlug}
+                                  onClick={(e) => {
+                                    e.preventDefault();
+                                    navigateToRoute(ecoPageId);
+                                  }}
+                                  className="inline-flex min-h-[42px] items-center gap-1.5 rounded-md bg-[#0B34D6] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#06249E]"
+                                >
+                                  <span>{t.ecosystem.openLandingPageLabel}</span>
+                                  <ArrowRight className={`h-3.5 w-3.5 ${arrowDirClass}`} />
+                                </a>
+                              )}
                               {hasDeepDive && (
                                 <button
                                   type="button"
@@ -1408,7 +1464,7 @@ export default function App() {
                                       .getElementById('carrot-vision-qhse')
                                       ?.scrollIntoView({behavior: 'smooth'});
                                   }}
-                                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-md border border-slate-200 px-3.5 py-2 text-xs font-medium text-slate-700 whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:text-[#0B34D6]"
+                                  className="inline-flex min-h-[42px] items-center gap-1.5 rounded-md border border-slate-200 px-3.5 py-2 text-xs font-medium text-slate-700 whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:text-[#0B34D6]"
                                 >
                                   <span>{t.ecosystem.openModuleLabel}</span>
                                 </button>
@@ -1416,10 +1472,9 @@ export default function App() {
                               <button
                                 type="button"
                                 onClick={() => handleRequestDemo(`${service.name} — ${service.category}`)}
-                                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-md border border-slate-200 px-4 py-2 text-xs font-semibold text-[#040B29] whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:bg-[#0B34D6] hover:text-white"
+                                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-md border border-slate-200 px-3.5 py-2 text-xs font-semibold text-[#040B29] whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:text-[#0B34D6]"
                               >
                                 <span>{t.nav.requestDemo}</span>
-                                <ArrowRight className={`h-3.5 w-3.5 ${arrowDirClass}`} />
                               </button>
                             </div>
                           </div>
@@ -2103,6 +2158,18 @@ export default function App() {
           )}
 
           {/* ============================================================== */}
+          {/* DEDICATED ECOSYSTEM SOLUTION LANDING PAGES (/ecosystem/*)      */}
+          {/* ============================================================== */}
+          {activeEcosystemPage && (
+            <EcosystemLandingView
+              data={activeEcosystemPage}
+              onNavigateHub={(target) => navigateToRoute(target ?? 'ecosystem')}
+              onNavigateEcosystemPage={navigateToSubpage}
+              onRequestDemo={(preselect) => handleRequestDemo(preselect)}
+            />
+          )}
+
+          {/* ============================================================== */}
           {/* SOLUTIONS HUB PAGE (/our-solutions)                            */}
           {/* ============================================================== */}
           {activeRouteId === 'solutions' && (
@@ -2614,17 +2681,29 @@ export default function App() {
                       </div>
 
                       <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4">
-                        <a
-                          href={`/gsd-services-ecosystem#ecosystem-${partner.ecosystemServiceId}`}
-                          onClick={(e) => {
-                            e.preventDefault();
-                            navigateToRoute('ecosystem', `ecosystem-${partner.ecosystemServiceId}`);
-                          }}
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B34D6] transition-colors hover:text-[#040B29] hover:underline"
-                        >
-                          <span>{partner.ecosystemCta}</span>
-                          <ArrowRight className={`h-3.5 w-3.5 ${arrowDirClass}`} />
-                        </a>
+                        {(() => {
+                          const partnerEcoPageId = ECOSYSTEM_SERVICE_TO_PAGE_ID[partner.ecosystemServiceId];
+                          const partnerEcoHref = partnerEcoPageId
+                            ? SECTION_SEO_BY_ID[partnerEcoPageId].slug
+                            : `/gsd-services-ecosystem#ecosystem-${partner.ecosystemServiceId}`;
+                          return (
+                            <a
+                              href={partnerEcoHref}
+                              onClick={(e) => {
+                                e.preventDefault();
+                                if (partnerEcoPageId) {
+                                  navigateToRoute(partnerEcoPageId);
+                                } else {
+                                  navigateToRoute('ecosystem', `ecosystem-${partner.ecosystemServiceId}`);
+                                }
+                              }}
+                              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B34D6] transition-colors hover:text-[#040B29] hover:underline"
+                            >
+                              <span>{partner.ecosystemCta}</span>
+                              <ArrowRight className={`h-3.5 w-3.5 ${arrowDirClass}`} />
+                            </a>
+                          );
+                        })()}
                         {partner.websiteUrl && (
                           <a
                             href={partner.websiteUrl}

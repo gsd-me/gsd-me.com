@@ -60,6 +60,19 @@ function upsertSectionJsonLd(
       name: meta.title,
       item: canonicalUrl,
     });
+  } else if (slug.startsWith('/ecosystem/')) {
+    breadcrumbs.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: lang === 'ar' ? 'منظومة الخدمات' : 'GSD Services Ecosystem',
+      item: `${origin}/gsd-services-ecosystem`,
+    });
+    breadcrumbs.push({
+      '@type': 'ListItem',
+      position: 3,
+      name: meta.title,
+      item: canonicalUrl,
+    });
   } else if (slug !== '/') {
     breadcrumbs.push({
       '@type': 'ListItem',

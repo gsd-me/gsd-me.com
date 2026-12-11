@@ -70,6 +70,7 @@ export interface UiStrings {
     bannerTitle: string;
     bannerBadge: string;
     openModuleLabel: string;
+    openLandingPageLabel: string;
     discussPrefix: string;
     deepDiveEyebrow: string;
     deepDiveHeading: string;
@@ -366,6 +367,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       bannerTitle: 'Real-time PPE verification, crane zone geofencing, and thermal hazard analytics',
       bannerBadge: '99% ONVIF IP Compatible',
       openModuleLabel: 'Open Full Module',
+      openLandingPageLabel: 'Explore Solution Page',
       discussPrefix: 'Discuss',
       deepDiveEyebrow: 'Interactive Platform Specifications',
       deepDiveHeading: 'Deep dive into flagship AI modules',
@@ -670,6 +672,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       bannerTitle: 'مراقبة فورية لمهمات الوقاية، ومناطق الأوناش، والتحليل الحراري للمخاطر',
       bannerBadge: 'توافق مع 99% من كاميرات ONVIF',
       openModuleLabel: 'عرض التفاصيل الكاملة',
+      openLandingPageLabel: 'استعرض صفحة الحل',
       discussPrefix: 'ناقش حل',
       deepDiveEyebrow: 'المواصفات التفاعلية للمنصات',
       deepDiveHeading: 'استعراض تفصيلي لأبرز منصات المنظومة',
