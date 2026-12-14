@@ -112,7 +112,10 @@ function injectSectionMetaIntoHtml(
       `<meta name="twitter:image:alt" content="${escapeHtmlAttr(section.ogImageAlt)}" />`,
     )
     .replace(/<\/head>/, `    ${sectionJsonLd}\n  </head>`)
-    .replace(/<div id="root"><\/div>/, `<div id="root">${prerenderedBody}</div>`);
+    .replace(
+      /<div id="root"><\/div>/,
+      `<div id="root"></div>\n    <noscript>${prerenderedBody}</noscript>`,
+    );
 
   return html;
 }

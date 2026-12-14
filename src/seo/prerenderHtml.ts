@@ -147,11 +147,11 @@ export function buildPrerenderJsonLd(section: SectionSeoConfig, origin: string):
 }
 
 /**
- * Generates clean, crawler-readable semantic HTML that is pre-rendered directly
- * inside `<div id="root">...</div>` at build time for every route.
- * Googlebot and other search engines immediately read all headings, ROI metrics,
- * comparison tables, FAQs, and internal links without needing to execute JavaScript.
- * React replaces this container cleanly upon client hydration.
+ * Generates clean, crawler-readable semantic HTML that is injected inside
+ * `<noscript>...</noscript>` at build time for every route.
+ * Search engine crawlers and non-JS clients read all headings, ROI metrics,
+ * comparison tables, FAQs, and internal links directly from static HTML, while
+ * browsers with JavaScript enabled never flash unstyled text before React mounts.
  */
 export function buildPrerenderBodyHtml(section: SectionSeoConfig): string {
   if (section.id === 'ar-hub') {
