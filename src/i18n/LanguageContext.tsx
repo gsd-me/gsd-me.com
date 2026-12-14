@@ -24,6 +24,11 @@ function resolveInitialLanguage(): Language {
     // Ignore storage access errors in restricted browsing modes
   }
 
+  const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+  if (pathname === '/ar' || pathname.startsWith('/ar/')) {
+    return 'ar';
+  }
+
   const params = new URLSearchParams(window.location.search);
   const queryLang = params.get('lang');
   if (queryLang === 'ar') {

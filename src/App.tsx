@@ -33,8 +33,10 @@ import {ECOSYSTEM_SERVICES_AR, getGsdContent} from './data/gsdContentAr';
 import {getSolutionSubpageById, getSolutionSubpages} from './data/solutionSubpagesAr';
 import {getEcosystemLandingPageById} from './data/ecosystemLandingPagesAr';
 import {
+  ARABIC_TO_EN_ROUTE_MAP,
   ECOSYSTEM_SERVICE_TO_PAGE_ID,
   getSectionByPathname,
+  isArabicPageId,
   isEcosystemPageId,
   isSolutionSubpageId,
   SECTION_SEO_BY_ID,
@@ -43,6 +45,8 @@ import {
 import {useSectionSeo} from './seo/useSectionSeo';
 import {SolutionSubpageView} from './components/SolutionSubpageView';
 import {EcosystemLandingView} from './components/EcosystemLandingView';
+import {ArabicLandingView} from './components/ArabicLandingView';
+import {ARABIC_LANDING_PAGES} from './data/arabicLandingPages';
 import {PageHeaderBanner} from './components/PageHeaderBanner';
 import {NewsBlogSection} from './components/NewsBlogSection';
 import {SocialLinks} from './components/SocialLinks';
@@ -242,7 +246,7 @@ function resolveInitialRoute(): SectionId {
 }
 
 export default function App() {
-  const {lang, isRtl, toggleLang} = useLanguage();
+  const {lang, isRtl, setLang, toggleLang} = useLanguage();
   const t = UI_STRINGS[lang];
   const content = getGsdContent(lang);
   const localizedSubpages = getSolutionSubpages(lang);
@@ -368,6 +372,9 @@ export default function App() {
 
     const handlePopState = () => {
       const nextRoute = resolveInitialRoute();
+      if (isArabicPageId(nextRoute)) {
+        setLang('ar');
+      }
       setActiveRouteId(nextRoute);
       const nextHash = window.location.hash.replace('#', '');
       if (nextHash) {
@@ -404,6 +411,9 @@ export default function App() {
 
   const navigateToRoute = (routeId: SectionId, innerHash?: string) => {
     setMobileMenuOpen(false);
+    if (isArabicPageId(routeId)) {
+      setLang('ar');
+    }
     const config = SECTION_SEO_BY_ID[routeId] ?? SECTION_SEO_BY_ID.top;
     const nextUrl = innerHash ? `${config.slug}#${innerHash}` : config.slug;
     if (window.location.pathname + window.location.hash !== nextUrl) {
@@ -417,6 +427,21 @@ export default function App() {
     } else {
       window.scrollTo({top: 0, behavior: 'smooth'});
     }
+  };
+
+  const handleLanguageSwitch = () => {
+    if (isArabicPageId(activeRouteId)) {
+      const enTarget = ARABIC_TO_EN_ROUTE_MAP[activeRouteId];
+      setLang('en');
+      navigateToRoute(enTarget);
+      return;
+    }
+    toggleLang();
+  };
+
+  const handleSwitchArabicToEnglish = (targetRoute: SectionId) => {
+    setLang('en');
+    navigateToRoute(targetRoute);
   };
 
   const navigateToSubpage = (slug: string) => {
@@ -612,7 +637,7 @@ export default function App() {
             <div className="flex items-center gap-2 shrink-0 sm:gap-2.5">
               <button
                 type="button"
-                onClick={toggleLang}
+                onClick={handleLanguageSwitch}
                 aria-label={t.nav.switchToAria}
                 className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#040B29] whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:text-[#0B34D6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B34D6]"
               >
@@ -690,7 +715,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => {
-                      toggleLang();
+                      handleLanguageSwitch();
                       setMobileMenuOpen(false);
                     }}
                     className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-[#040B29] hover:border-[#0B34D6] hover:text-[#0B34D6]"
@@ -720,6 +745,18 @@ export default function App() {
               exit={{opacity: 0, y: -10}}
               transition={{duration: 0.22, ease: EASE_OUT}}
             >
+          {/* ============================================================== */}
+          {/* DEDICATED ARABIC SEO HUB & LANDING PAGES (/ar & /ar/*)         */}
+          {/* ============================================================== */}
+          {isArabicPageId(activeRouteId) && (
+            <ArabicLandingView
+              pageId={activeRouteId}
+              onNavigateRoute={navigateToRoute}
+              onRequestDemo={handleRequestDemo}
+              onSwitchToEnglish={handleSwitchArabicToEnglish}
+            />
+          )}
+
           {/* ============================================================== */}
           {/* DEDICATED PERSONA SOLUTION SUB-PAGES (/solutions/*)            */}
           {/* ============================================================== */}
@@ -2640,6 +2677,40 @@ export default function App() {
                     </li>
                   ))}
                 </ul>
+
+                <div className="mt-5 border-t border-white/10 pt-4">
+                  <a
+                    href="/ar"
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
+                        e.preventDefault();
+                        navigateToRoute('ar-hub');
+                      }
+                    }}
+                    className="text-xs font-semibold text-[#BDE5F6] transition-colors hover:text-white hover:underline"
+                  >
+                    {isRtl ? 'بوابة الحلول العربية (/ar)' : 'Arabic Landing Pages (/ar)'}
+                  </a>
+                  <ul className="mt-2 space-y-1.5 text-xs">
+                    {ARABIC_LANDING_PAGES.map((arPage) => (
+                      <li key={arPage.id}>
+                        <a
+                          href={arPage.slug}
+                          dir="rtl"
+                          onClick={(e) => {
+                            if (!e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
+                              e.preventDefault();
+                              navigateToRoute(arPage.id);
+                            }
+                          }}
+                          className="inline-block py-0.5 text-slate-400 transition-colors hover:text-white"
+                        >
+                          {arPage.shortTitle}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
 
               <div className="md:col-span-3">
@@ -2676,12 +2747,25 @@ export default function App() {
               <div className="flex flex-wrap items-center gap-4 font-mono text-slate-400">
                 <button
                   type="button"
-                  onClick={toggleLang}
+                  onClick={handleLanguageSwitch}
                   className="inline-flex items-center gap-1.5 font-sans text-xs font-medium text-[#BDE5F6] transition-colors hover:text-white hover:underline"
                 >
                   <Globe className="h-3.5 w-3.5" />
                   <span>{t.nav.switchToLabel}</span>
                 </button>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="/ar"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
+                      e.preventDefault();
+                      navigateToRoute('ar-hub');
+                    }
+                  }}
+                  className="font-sans text-xs font-medium text-[#BDE5F6] transition-colors hover:text-white hover:underline"
+                >
+                  gsd-me.com/ar
+                </a>
                 <span aria-hidden="true">·</span>
                 <span>gsd-me.com</span>
               </div>

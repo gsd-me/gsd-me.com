@@ -10,6 +10,11 @@ import {
   SECTION_SEO_LIST,
   SectionSeoConfig,
 } from './src/seo/sectionMeta';
+import {
+  buildHreflangTags,
+  buildPrerenderBodyHtml,
+  buildPrerenderJsonLd,
+} from './src/seo/prerenderHtml';
 
 function escapeHtmlAttr(value: string): string {
   return value
@@ -27,8 +32,18 @@ function injectSectionMetaIntoHtml(
   const cleanOrigin = origin.replace(/\/+$/, '');
   const canonicalUrl = section.slug === '/' ? `${cleanOrigin}/` : `${cleanOrigin}${section.slug}`;
   const ogImageUrl = `${cleanOrigin}${section.ogImage}`;
+  const isArabicRoute = section.lang === 'ar';
+  const htmlLang = isArabicRoute ? 'ar' : 'en';
+  const htmlDir = isArabicRoute ? 'rtl' : 'ltr';
+  const ogLocale = isArabicRoute ? 'ar_EG' : 'en_EG';
+  const ogLocaleAlt = isArabicRoute ? 'en_EG' : 'ar_EG';
+  const ogSiteName = isArabicRoute ? 'شركة GSD Technologies مصر' : 'GSD Technologies Egypt';
+  const hreflangTags = buildHreflangTags(section, cleanOrigin);
+  const sectionJsonLd = buildPrerenderJsonLd(section, cleanOrigin);
+  const prerenderedBody = buildPrerenderBodyHtml(section);
 
-  return templateHtml
+  let html = templateHtml
+    .replace(/<html[^>]*>/, `<html lang="${htmlLang}" dir="${htmlDir}">`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtmlAttr(section.title)}</title>`)
     .replace(
       /<meta\s+name="description"[\s\S]*?\/>/,
@@ -40,7 +55,21 @@ function injectSectionMetaIntoHtml(
     )
     .replace(
       /<link\s+rel="canonical"[\s\S]*?\/>/,
-      `<link rel="canonical" href="${escapeHtmlAttr(canonicalUrl)}" />`,
+      `<link rel="canonical" href="${escapeHtmlAttr(canonicalUrl)}" />${
+        hreflangTags ? `\n    ${hreflangTags}` : ''
+      }`,
+    )
+    .replace(
+      /<meta\s+property="og:site_name"[\s\S]*?\/>/,
+      `<meta property="og:site_name" content="${escapeHtmlAttr(ogSiteName)}" />`,
+    )
+    .replace(
+      /<meta\s+property="og:locale"[\s\S]*?\/>/,
+      `<meta property="og:locale" content="${ogLocale}" />`,
+    )
+    .replace(
+      /<meta\s+property="og:locale:alternate"[\s\S]*?\/>/,
+      `<meta property="og:locale:alternate" content="${ogLocaleAlt}" />`,
     )
     .replace(
       /<meta\s+property="og:url"[\s\S]*?\/>/,
@@ -81,7 +110,11 @@ function injectSectionMetaIntoHtml(
     .replace(
       /<meta\s+name="twitter:image:alt"[\s\S]*?\/>/,
       `<meta name="twitter:image:alt" content="${escapeHtmlAttr(section.ogImageAlt)}" />`,
-    );
+    )
+    .replace(/<\/head>/, `    ${sectionJsonLd}\n  </head>`)
+    .replace(/<div id="root"><\/div>/, `<div id="root">${prerenderedBody}</div>`);
+
+  return html;
 }
 
 function gsdDynamicSeoAndSitemapPlugin(): Plugin {

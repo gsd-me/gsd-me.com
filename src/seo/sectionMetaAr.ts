@@ -14,7 +14,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'تحليلات الفيديو بالذكاء الاصطناعي، وحلول السلامة الصناعية (HSE AI)، ودمج الذكاء الاصطناعي بكاميرات CCTV، وكشف مهمات الوقاية، وأتمتة QHSE ومعالجة الوثائق الذكية.',
     keywords:
-      'AI, AI Enterprise Solutions Provider, مزود حلول الذكاء الاصطناعي للمؤسسات, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, Video Analytics, Computer Vision, AI Security, Artificial Intel, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية, GSD Technologies مصر',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, AI HSE video analytics Egypt, PPE detection software Egypt, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS, AI document management Egypt, Retail POS video analytics, مزود حلول الذكاء الاصطناعي للمؤسسات, كشف مهمات الوقاية PPE, تحليل الفيديو الصناعي للحريق والدخان, مراقبة الأوناش العلوية',
     ogImageAlt: 'غرفة عمليات الذكاء الاصطناعي وتحليل الفيديو التابعة لشركة GSD Technologies',
     breadcrumbName: 'GSD Technologies مصر',
   },
@@ -23,7 +23,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'نشر منظومات Carrot Vision للسلامة الصناعية، وEocortex، والمراقبة السحابية Aipix VAAS، ومكوك لذكاء القرار، وكاميرات السائقين DMS لرصد الهاتف، وGSD-DocAi لمعالجة الوثائق الذكية.',
     keywords:
-      'AI Video Analytics, VAAS, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, Retail Video Analytics, People Counting & Heatmaps, Mobile Phone Detection, AI Security, Carrot Vision مصر, شريك Eocortex مصر, Cloud VSaaS الشرق الأوسط, مكوك لذكاء القرار, GSD-DocAi',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, AI HSE video analytics Egypt, PPE detection software Egypt, AI document management Egypt, Retail POS video analytics, Carrot Vision مصر, مكوك لذكاء القرار, GSD-DocAi',
     ogImageAlt: 'الرؤية الحاسوبية الصناعية ومراقبة مهمات الوقاية والأوناش العلوية',
     breadcrumbName: 'منظومة الخدمات',
   },
@@ -32,7 +32,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'حلول دمج الذكاء الاصطناعي بكاميرات CCTV للسلامة والصحة المهنية، وسلامة النفط والغاز، وبوابات اللوحات LPR في القاهرة، وعدّ الزوار والخرائط الحرارية للتجزئة والمولات.',
     keywords:
-      'Industrial HSE, Occupational Health & Safety, Industrial Safety AI, Oil & Gas Safety, PPE Detection, Predictive Safety Analytics, People Counting & Heatmaps, Retail Video Analytics, AI Security, بوابات LPR مصر, كاميرات قراءة اللوحات القاهرة, حساب زوار التجزئة مصر, الخرائط الحرارية للمولات',
+      'أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, Retail POS video analytics, AI document management Egypt, بوابات LPR مصر, كاميرات قراءة اللوحات القاهرة, حساب زوار التجزئة مصر, الخرائط الحرارية للمولات',
     ogImageAlt: 'كاميرات ذكاء اصطناعي للتعرف على الوجوه وحساب الزوار وسلامة المنشآت',
     breadcrumbName: 'الحلول',
   },
@@ -50,7 +50,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'أكثر من 25 عاماً من الخبرة الإقليمية في تكنولوجيا المعلومات والذكاء الاصطناعي لتقديم تحليلات الفيديو والسلامة الصناعية وأتمتة الوثائق دون استبدال الكاميرات.',
     keywords:
-      'عن شركة GSD Technologies مصر, تكامل أنظمة الذكاء الاصطناعي القاهرة, مزود حلول الذكاء الاصطناعي للمؤسسات, AI Enterprise Solutions Provider, الرؤية الحاسوبية الشرق الأوسط',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, عن شركة GSD Technologies مصر, تكامل أنظمة الذكاء الاصطناعي القاهرة, مزود حلول الذكاء الاصطناعي للمؤسسات, AI Enterprise Solutions Provider, الرؤية الحاسوبية الشرق الأوسط',
     ogImageAlt: 'الفريق الهندسي لشركة GSD Technologies في المعادي بالقاهرة',
     breadcrumbName: 'عن الشركة',
   },
@@ -68,7 +68,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'شراكات معتمدة في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus وبتروكور (Petrocore) وSDS ومجموعة المنارات (Minaret Group).',
     keywords:
-      'شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط, بتروكور Petrocore, SDS Smart Way Digital Solutions, مجموعة المنارات, Minaret Group, ERP',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Aipix partner Egypt, Eocortex Egypt, شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط, بتروكور Petrocore, SDS Smart Way Digital Solutions, مجموعة المنارات, Minaret Group, ERP',
     ogImageAlt: 'شعار شركة GSD Technologies مصر — مزود حلول الذكاء الاصطناعي للمؤسسات',
     breadcrumbName: 'الشركاء',
   },
@@ -77,7 +77,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'احجز عرضاً مباشراً لأنظمة تحليل الفيديو ومهمات الوقاية وإدارة الوثائق والمدير الافتراضي للتجزئة. تواصل عبر sales@gsd-me.com أو +20 102 631 2200.',
     keywords:
-      'طلب عرض تحليل فيديو مصر, تواصل GSD Technologies القاهرة, حجز تجربة POC المعادي, sales@gsd-me.com',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, تحليل الفيديو بالذكاء الاصطناعي مصر, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, طلب عرض تحليل فيديو مصر, تواصل GSD Technologies القاهرة, حجز تجربة POC المعادي, sales@gsd-me.com',
     ogImageAlt: 'بطاقة التواصل الخاصة بمكتب GSD Technologies في المعادي بالقاهرة',
     breadcrumbName: 'تواصل معنا',
   },
@@ -86,7 +86,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'الامتثال الصناعي لمتطلبات HSE في مصر والسعودية عبر Carrot Vision: كشف مهمات الوقاية PPE، والإنذار المبكر للحريق والدخان، ومراقبة الأوناش العلوية.',
     keywords:
-      'السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو للحريق والدخان, مراقبة الأوناش العلوية, Carrot Vision مصر',
+      'أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, السلامة المهنية بالذكاء الاصطناعي مصر, كشف مهمات الوقاية PPE, تحليل الفيديو للحريق والدخان, مراقبة الأوناش العلوية, Carrot Vision مصر',
     ogImageAlt: 'منظومة Carrot Vision لمراقبة مهمات الوقاية والأوناش داخل المصانع',
     breadcrumbName: 'السلامة الصناعية وتحليل الفيديو',
   },
@@ -95,7 +95,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'قياس عدد الزوار الحقيقي والربط مع نقاط البيع POS، والخرائط الحرارية للمولات، وبوابات التعرف على اللوحات LPR للكمبوندات والمولات في مصر والسعودية.',
     keywords:
-      'حساب زوار التجزئة مصر, ربط الكاميرات بنقاط البيع POS, بوابات LPR للكمبوندات, الخرائط الحرارية للمولات, نظام الحضور الذكي',
+      'ربط الكاميرات بنقاط البيع POS, Retail POS video analytics, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, Aipix partner Egypt, Eocortex Egypt, حساب زوار التجزئة مصر, بوابات LPR للكمبوندات, الخرائط الحرارية للمولات, نظام الحضور الذكي',
     ogImageAlt: 'مراقبة المجمعات التجارية والمولات الذكية بالذكاء الاصطناعي',
     breadcrumbName: 'التجزئة والمولات والكمبوندات الذكية',
   },
@@ -122,7 +122,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'اكتشف كيف يقلل نظام GSD DocAI تكاليف معالجة المستندات بنسبة 65% بدقة استخلاص تتجاوز 98% باللغتين العربية والإنجليزية وفترة استرداد رأس مال أقل من 6 أشهر، إلى جانب أحدث أخبار وشراكات GSD Technologies.',
     keywords:
-      'الإدارة الذكية للمستندات, استخلاص البيانات بالذكاء الاصطناعي, أتمتة الفواتير والعقود, التحول الرقمي في مصر, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, السلامة والصحة المهنية',
+      'أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, الإدارة الذكية للمستندات, استخلاص البيانات بالذكاء الاصطناعي, أتمتة الفواتير والعقود, التحول الرقمي في مصر, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي',
     ogImageAlt:
       'GSD DocAI: تحويل إدارة المستندات إلى عائد مالي حقيقي (ROI) — GSD Technologies',
     breadcrumbName: 'الأخبار والمدونة',
@@ -132,7 +132,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'نظام Carrot Vision للسلامة الصناعية على كاميرات CCTV الحالية: أكثر من 18 وحدة أمان (مهمات الوقاية PPE، الحريق والدخان، الكاميرات الحرارية، الأوناش، الرافعات) بتشغيل محلي 100%.',
     keywords:
-      'Carrot Vision مصر, السلامة المهنية بالذكاء الاصطناعي, كشف مهمات الوقاية PPE, الكاميرات الحرارية, مراقبة الأوناش, السلامة الصناعية HSE AI',
+      'أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, Carrot Vision مصر, كشف مهمات الوقاية PPE, الكاميرات الحرارية, مراقبة الأوناش, السلامة الصناعية HSE AI',
     ogImageAlt: 'منظومة Carrot Vision AI لمراقبة السلامة المهنية في المصانع',
     breadcrumbName: 'Carrot Vision AI',
   },
@@ -141,7 +141,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'منصة إدارة الفيديو المفتوحة Eocortex مع أكثر من 25 وحدة ذكاء اصطناعي أصلية وتوافق مع أكثر من 100 علامة كاميرات عبر 7 قطاعات: المطاعم، المستشفيات، المولات، الكمبوندات، الشركات، الفنادق والتجزئة.',
     keywords:
-      'Eocortex مصر, تحليلات الفيديو بالذكاء الاصطناعي, منصة VMS مفتوحة, قراءة اللوحات LPR, التعرف على الوجوه, حساب الزوار',
+      'Eocortex Egypt, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Eocortex مصر, منصة VMS مفتوحة, قراءة اللوحات LPR, التعرف على الوجوه, حساب الزوار',
     ogImageAlt: 'منصة Eocortex AI VMS المفتوحة للقطاعات التجارية والمنشآت الذكية',
     breadcrumbName: 'منصة Eocortex',
   },
@@ -159,7 +159,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'باقة تحليلات الفيديو بالذكاء الاصطناعي للأعمال التجارية: عدّ الزوار، الديموغرافيا، عدّ السيارات والمواقف، تحليل المشاعر، المناطق المحظورة، كشف الحريق والدخان، ومراقبة الفروع سحابياً.',
     keywords:
-      'Aipix الشرق الأوسط, تحليلات الفيديو السحابية VAAS, عد الزوار بالذكاء الاصطناعي, تحليل مشاعر العملاء, كشف الحريق والدخان, مراقبة الفروع',
+      'Aipix partner Egypt, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Aipix الشرق الأوسط, تحليلات الفيديو السحابية VAAS, عد الزوار بالذكاء الاصطناعي, تحليل مشاعر العملاء, كشف الحريق والدخان, مراقبة الفروع',
     ogImageAlt: 'باقة GSD وAipix لتحليلات الفيديو الذكية للأعمال التجارية',
     breadcrumbName: 'منظومة Aipix',
   },
@@ -177,7 +177,7 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'منصة GSD-DocAi لمعالجة المستندات بالذكاء الاصطناعي: مسح ضوئي بدون برامج، استخلاص عصبي عربي وإنجليزي، مسارات اعتماد بـ SLA، وحوكمة كاملة وفق ISO 15489 و21 CFR Part 11 خلال 4 أسابيع.',
     keywords:
-      'GSD-DocAi, إدارة الوثائق الذكية مصر, استخلاص البيانات OCR عربي إنجليزي, أتمتة الفواتير والعقود, ISO 15489, 21 CFR Part 11',
+      'أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, GSD-DocAi, إدارة الوثائق الذكية مصر, استخلاص البيانات OCR عربي إنجليزي, أتمتة الفواتير والعقود, ISO 15489, 21 CFR Part 11',
     ogImageAlt: 'منظومة GSD-DocAi لإدارة الوثائق الذكية والاستخلاص العصبي',
     breadcrumbName: 'GSD-DocAi',
   },
@@ -195,8 +195,53 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     description:
       'اربط الرؤية الحاسوبية بنقاط البيع POS عبر 10 إلى 50+ فرعاً لاستبعاد دخول الموظفين من حركة الزوار وقياس معدل التحويل الحقيقي ومتوسط قيمة السلة (AOV) بتوصيات المدير الافتراضي.',
     keywords:
-      'المدير الافتراضي للتجزئة, قياس التحويل الحقيقي, ربط الكاميرات بنقاط البيع POS, حساب زوار المتاجر مصر, تحليل فروع التجزئة',
+      'ربط الكاميرات بنقاط البيع POS, Retail POS video analytics, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, المدير الافتراضي للتجزئة, قياس التحويل الحقيقي, حساب زوار المتاجر مصر, تحليل فروع التجزئة',
     ogImageAlt: 'منصة إدارة التجزئة والمدير الافتراضي للربط بين الكاميرات ونقاط البيع',
     breadcrumbName: 'إدارة التجزئة والمدير الافتراضي',
+  },
+  'ar-hub': {
+    title: 'حلول الذكاء الاصطناعي للمؤسسات والمصانع في مصر | شركة GSD Technologies',
+    description:
+      'اكتشف حلول شركة GSD Technologies مصر للسلامة المهنية HSE بالذكاء الاصطناعي، وتطوير كاميرات المراقبة القائمة (Eocortex و Aipix)، وأرشفة المستندات GSD DocAI، وربط الكاميرات بنقاط البيع POS بتشغيل محلي On-Premises.',
+    keywords:
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS',
+    ogImageAlt: 'شركة GSD Technologies مصر — حلول الذكاء الاصطناعي للمصانع والمؤسسات',
+    breadcrumbName: 'الحلول العربية',
+  },
+  'ar-hse-safety': {
+    title: 'أنظمة السلامة المهنية بالذكاء الاصطناعي في المصانع ومواقع الإنشاءات | GSD Technologies مصر',
+    description:
+      'قلّل حوادث العمل وغرامات الامتثال بنسبة تصل إلى 96% عبر كاميرات مراقبة ارتداء الخوذة ومهمات الوقاية PPE بالذكاء الاصطناعي على السيرفرات المحلية (On-Premises) دون إنترنت فائق السرعة أو اشتراكات سحابية.',
+    keywords:
+      'أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Carrot Vision مصر',
+    ogImageAlt: 'أنظمة السلامة المهنية بالذكاء الاصطناعي في المصانع ومواقع الإنشاءات — GSD Technologies مصر',
+    breadcrumbName: 'السلامة الصناعية والإنشاءات (HSE)',
+  },
+  'ar-video-analytics': {
+    title: 'تطوير كاميرات المراقبة بالذكاء الاصطناعي دون تغيير البنية التحتية | GSD Technologies',
+    description:
+      'شغّل تحليلات Aipix و Eocortex بالذكاء الاصطناعي على كاميرات المراقبة الموجودة بالفعل في المصانع والمخازن والمنتجعات السياحية، ووفّر 40%–60% من تكلفة الإحلال الكامل.',
+    keywords:
+      'تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
+    ogImageAlt: 'تطوير كاميرات المراقبة بالذكاء الاصطناعي دون تغيير البنية التحتية عبر Aipix و Eocortex',
+    breadcrumbName: 'تطوير كاميرات المراقبة القائمة',
+  },
+  'ar-gsd-docai': {
+    title: 'نظام إدارة وأرشفة المستندات بالذكاء الاصطناعي للشركات في مصر | GSD DocAI',
+    description:
+      'تحول رقمي آمن محلياً (Data Sovereignty) لمديري العمليات والـ IT: استخلاص بيانات عربي وإنجليزي بدقة +98%، وتكامل مباشر مع ERP، وتوفير 65% من التكلفة مع استرداد الاستثمار في أقل من 6 أشهر.',
+    keywords:
+      'أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, GSD DocAI, نظام إدارة المستندات مصر, سيادة البيانات On-Premises, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
+    ogImageAlt: 'نظام إدارة وأرشفة المستندات بالذكاء الاصطناعي للشركات في مصر — GSD DocAI',
+    breadcrumbName: 'إدارة المستندات الذكية (GSD DocAI)',
+  },
+  'ar-retail-pos': {
+    title: 'ربط الكاميرات بنقاط البيع POS وتحليلات التجزئة بالذكاء الاصطناعي | GSD Technologies مصر',
+    description:
+      'اربط كاميرات الفروع بنقاط البيع POS لاستبعاد حركة الموظفين من عدّ الزوار وحساب معدل التحويل الحقيقي ومنع تسرب الإيرادات عبر توصيات المدير الافتراضي بالذكاء الاصطناعي.',
+    keywords:
+      'ربط الكاميرات بنقاط البيع POS, Retail POS video analytics, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, المدير الافتراضي للتجزئة, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
+    ogImageAlt: 'ربط الكاميرات بنقاط البيع POS وتحليلات التجزئة بالذكاء الاصطناعي — GSD Technologies مصر',
+    breadcrumbName: 'تحليلات التجزئة وربط POS',
   },
 };
