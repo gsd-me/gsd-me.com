@@ -1,0 +1,20 @@
+{
+  "name": "GSD Technologies Egypt",
+  "short_name": "GSD Technologies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040B29",
+  "theme_color": "#0B34D6",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png?v=20261214",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png?v=20261214",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
