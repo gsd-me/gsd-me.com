@@ -270,6 +270,11 @@ export function buildPrerenderBodyHtml(section: SectionSeoConfig): string {
       <p>GSD Technologies Egypt — AI Enterprise Solutions Provider delivering on-premise AI Video Analytics, Industrial HSE &amp; PPE Detection (Carrot Vision AI), Open-Platform VMS (Eocortex &amp; Aipix), Intelligent Document Management (GSD DocAI), and Retail POS Video Analytics across Egypt, Saudi Arabia, and MEA.</p>
       <p>Address: 4 Street 151, Maadi, Cairo, Egypt | Email: sales@gsd-me.com | Phone: +20 102 631 2200</p>
     </section>
+    <section dir="rtl" lang="ar">
+      <h2>شركة GSD Technologies مصر (جي اس دي تكنولوجيز مصر) — تحليل الفيديو بالذكاء الاصطناعي في مصر وأنظمة السلامة والصحة المهنية بالكاميرات</h2>
+      <p>تقدم شركة جي اس دي تكنولوجيز مصر حلول تحليل الفيديو بالذكاء الاصطناعي في مصر وأنظمة السلامة والصحة المهنية بالكاميرات، وتطوير كاميرات المراقبة القائمة عبر Eocortex و Aipix، وأرشفة المستندات بالذكاء الاصطناعي (GSD DocAI)، وربط الكاميرات بنقاط البيع POS بتشغيل محلي On-Premises.</p>
+      <nav><a href="/ar">بوابة الحلول العربية</a> | <a href="/ar/industrial-hse-safety">أنظمة السلامة والصحة المهنية بالكاميرات</a> | <a href="/ar/ai-video-analytics-upgrade">تحليل الفيديو بالذكاء الاصطناعي في مصر</a> | <a href="/ar/gsd-docai-document-management">أرشفة المستندات بالذكاء الاصطناعي</a> | <a href="/ar/retail-pos-video-analytics">ربط الكاميرات بنقاط البيع POS</a></nav>
+    </section>
     <nav aria-label="Site Directory">${navLinksHtml}</nav>
   </main>`;
 }

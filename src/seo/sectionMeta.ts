@@ -112,7 +112,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'Enterprise AI Video Analytics, HSE AI Solutions, CCTV AI Integration, PPE Detection, Industrial Safety AI, QHSE Automation, VAAS & Retail Video Analytics.',
     keywords:
-      'GSD Technologies Egypt, GSD-ME AI, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, AI HSE video analytics Egypt, PPE detection software Egypt, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, AI document management Egypt, Retail POS video analytics, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS, AI Enterprise Solutions Provider, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, VSaaS, Video Analytics, Computer Vision, AI Security, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, AI HSE compliance Egypt',
+      'GSD Technologies Egypt, GSD-ME AI, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, تحليل الفيديو بالذكاء الاصطناعي في مصر, أنظمة السلامة والصحة المهنية بالكاميرات, AI HSE video analytics Egypt, PPE detection software Egypt, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, AI document management Egypt, Retail POS video analytics, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS, AI Enterprise Solutions Provider, AI Video Analytics, HSE AI Solutions, AI Safety, CCTV, VAAS, VSaaS, Video Analytics, Computer Vision, AI Security, Industrial HSE, Occupational Health & Safety, PPE Detection, Oil & Gas Safety, Predictive Safety Analytics, CCTV AI Integration, QHSE Automation, Intelligent Document Processing, People Counting & Heatmaps, Retail Video Analytics, Mobile Phone Detection, Industrial Safety AI, AI HSE compliance Egypt',
     ogImage: '/src/assets/images/hero_control_center_1794852239757.jpg',
     ogImageAlt: 'GSD Technologies AI video analytics and computer vision command room',
     changefreq: 'weekly',
@@ -138,7 +138,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'Turnkey CCTV AI Integration for Industrial HSE, Occupational Health & Safety, PPE Detection, People Counting & Heatmaps, AI Security & LPR gate control.',
     keywords:
-      'AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, Retail POS video analytics, AI document management Egypt, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحويل كاميرات المراقبة إلى كاميرات ذكية, ربط الكاميرات بنقاط البيع POS, HSE AI Solutions, Industrial HSE, Occupational Health & Safety, Industrial Safety AI, PPE Detection, Oil & Gas Safety, CCTV, CCTV AI Integration, AI Security, Video Analytics, Computer Vision, People Counting & Heatmaps, Retail Video Analytics, LPR gate control Egypt, ANPR camera system Cairo, ONVIF AI video analytics Egypt',
+      'تحليل الفيديو بالذكاء الاصطناعي في مصر, أنظمة السلامة والصحة المهنية بالكاميرات, جي اس دي تكنولوجيز مصر, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, Retail POS video analytics, AI document management Egypt, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحويل كاميرات المراقبة إلى كاميرات ذكية, ربط الكاميرات بنقاط البيع POS, HSE AI Solutions, Industrial HSE, Occupational Health & Safety, Industrial Safety AI, PPE Detection, Oil & Gas Safety, CCTV, CCTV AI Integration, AI Security, Video Analytics, Computer Vision, People Counting & Heatmaps, Retail Video Analytics, LPR gate control Egypt, ANPR camera system Cairo, ONVIF AI video analytics Egypt',
     ogImage: '/src/assets/images/solutions_smart_facility_1794852240500.jpg',
     ogImageAlt: 'AI cameras running face recognition, AI counting, and facility safety monitoring',
     changefreq: 'weekly',
@@ -396,7 +396,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'اكتشف حلول شركة GSD Technologies مصر للسلامة المهنية HSE بالذكاء الاصطناعي، وتطوير كاميرات المراقبة القائمة (Eocortex و Aipix)، وأرشفة المستندات GSD DocAI، وربط الكاميرات بنقاط البيع POS بتشغيل محلي On-Premises.',
     keywords:
-      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, تحليل الفيديو بالذكاء الاصطناعي في مصر, أنظمة السلامة والصحة المهنية بالكاميرات, GSD Technologies Egypt, GSD-ME AI, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, أرشفة المستندات بالذكاء الاصطناعي, ربط الكاميرات بنقاط البيع POS',
     ogImage: '/src/assets/images/hero_control_center_1794852239757.jpg',
     ogImageAlt: 'شركة GSD Technologies مصر — حلول الذكاء الاصطناعي للمصانع والمؤسسات',
     changefreq: 'weekly',
@@ -411,7 +411,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'قلّل حوادث العمل وغرامات الامتثال بنسبة تصل إلى 96% عبر كاميرات مراقبة ارتداء الخوذة ومهمات الوقاية PPE بالذكاء الاصطناعي على السيرفرات المحلية (On-Premises) دون إنترنت فائق السرعة أو اشتراكات سحابية.',
     keywords:
-      'أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Carrot Vision مصر',
+      'أنظمة السلامة والصحة المهنية بالكاميرات, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي, كاميرات مراقبة ارتداء الخوذة في المصانع, تحليل الفيديو بالذكاء الاصطناعي في مصر, AI HSE video analytics Egypt, PPE detection software Egypt, On-premise AI video analytics Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Carrot Vision مصر',
     ogImage: '/src/assets/images/solution_carrot_vision_1794865969929.jpg',
     ogImageAlt: 'أنظمة السلامة المهنية بالذكاء الاصطناعي في المصانع ومواقع الإنشاءات — GSD Technologies مصر',
     changefreq: 'weekly',
@@ -426,7 +426,7 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     description:
       'شغّل تحليلات Aipix و Eocortex بالذكاء الاصطناعي على كاميرات المراقبة الموجودة بالفعل في المصانع والمخازن والمنتجعات السياحية، ووفّر 40%–60% من تكلفة الإحلال الكامل.',
     keywords:
-      'تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
+      'تحليل الفيديو بالذكاء الاصطناعي في مصر, تحليل الفيديو بالذكاء الاصطناعي مصر, تحويل كاميرات المراقبة إلى كاميرات ذكية, On-premise AI video analytics Egypt, Aipix partner Egypt, Eocortex Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
     ogImage: '/src/assets/images/solutions_smart_facility_1794852240500.jpg',
     ogImageAlt: 'تطوير كاميرات المراقبة بالذكاء الاصطناعي دون تغيير البنية التحتية عبر Aipix و Eocortex',
     changefreq: 'weekly',
