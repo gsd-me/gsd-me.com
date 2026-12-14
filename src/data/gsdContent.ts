@@ -1157,4 +1157,14 @@ export const PARTNERS: PartnerItem[] = [
     ecosystemCta: 'Explore Digital Transformation & DocAi in Ecosystem',
     websiteUrl: 'https://minaret.group/',
   },
+  {
+    name: 'Industry Run',
+    domain: 'Industrial Automation, Smart SCADA, MES & Industry 4.0 · Strategic Partner',
+    summary:
+      'Industry Run empowers industrial plants with modern smart automation, SCADA, MES, smart maintenance, and production digitalization systems that save time, cost, and energy. Together with GSD Technologies, we combine plant-floor automation and machine vision with AI HSE video analytics and decision intelligence.',
+    logoSrc: '/assets/partners/industry-run.png',
+    ecosystemServiceId: 'carrot-vision',
+    ecosystemCta: 'Explore Industrial AI & HSE in Ecosystem',
+    websiteUrl: 'https://www.industry-run.com/about.html',
+  },
 ];

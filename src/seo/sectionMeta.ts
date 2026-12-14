@@ -188,9 +188,9 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
     slug: '/our-partners',
     title: 'AI Security, VAAS & Computer Vision Partners MEA | GSD',
     description:
-      'Authorized Egypt & MEA partnerships with Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, AIS, Claromentis, Augnito, TSPlus, Petrocore, SDS & Minaret Group.',
+      'Authorized Egypt & MEA partnerships with Carrot Vision HSE AI, Eocortex Video Analytics, Aipix VAAS, Makkook DIOS, AIS, Claromentis, Augnito, TSPlus, Petrocore, SDS, Minaret Group & Industry Run.',
     keywords:
-      'Aipix partner Egypt, Eocortex Egypt, GSD Technologies Egypt, GSD-ME AI, AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Makkook DIOS, Aipix cloud surveillance, AIS edge AI, Claromentis, Augnito, Petrocore, SDS Smart Way Digital Solutions, Minaret Group, Al-Manarat ERP',
+      'Aipix partner Egypt, Eocortex Egypt, GSD Technologies Egypt, GSD-ME AI, AI Security, VAAS, Video Analytics, Computer Vision, HSE AI Solutions, Intelligent Document Processing, Carrot Vision partner, Makkook DIOS, Aipix cloud surveillance, AIS edge AI, Claromentis, Augnito, Petrocore, SDS Smart Way Digital Solutions, Minaret Group, Al-Manarat ERP, Industry Run, Industrial Automation SCADA MES Egypt',
     ogImage: '/assets/gsd-logo-banner.png',
     ogImageAlt: 'GSD Technologies Egypt — AI Enterprise Solutions Provider',
     changefreq: 'monthly',

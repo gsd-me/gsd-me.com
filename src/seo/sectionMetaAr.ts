@@ -66,9 +66,9 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
   partners: {
     title: 'شركاء التكنولوجيا المعتمدون في الرؤية الحاسوبية وأتمتة الأعمال | GSD',
     description:
-      'شراكات معتمدة في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus وبتروكور (Petrocore) وSDS ومجموعة المنارات (Minaret Group).',
+      'شراكات معتمدة في مصر والشرق الأوسط مع Carrot Vision وEocortex ومكوك وAipix وAIS وClaromentis وAugnito وTSPlus وبتروكور (Petrocore) وSDS ومجموعة المنارات (Minaret Group) وIndustry Run.',
     keywords:
-      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Aipix partner Egypt, Eocortex Egypt, شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط, بتروكور Petrocore, SDS Smart Way Digital Solutions, مجموعة المنارات, Minaret Group, ERP',
+      'شركة GSD Technologies, جي اس دي تكنولوجيز مصر, Aipix partner Egypt, Eocortex Egypt, شركاء GSD Technologies, وكيل Carrot Vision مصر, شريك Eocortex القاهرة, مكوك لذكاء القرار, Aipix الشرق الأوسط, بتروكور Petrocore, SDS Smart Way Digital Solutions, مجموعة المنارات, Minaret Group, ERP, Industry Run, الأتمتة الصناعية SCADA MES مصر',
     ogImageAlt: 'شعار شركة GSD Technologies مصر — مزود حلول الذكاء الاصطناعي للمؤسسات',
     breadcrumbName: 'الشركاء',
   },
