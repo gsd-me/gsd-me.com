@@ -264,14 +264,14 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'news-blog',
     slug: '/news-blog',
-    title: 'News & Blog | GSD DocAI Financial ROI, Carrot Vision & Petrocore',
+    title: 'News & Blog | GSD Technologies × Industry Run, GSD DocAI & Petrocore',
     description:
-      'Discover how GSD DocAI cuts document processing costs by 65% with 98%+ Arabic & English OCR accuracy and sub-6-month ROI, alongside GSD Technologies Egypt news and partnerships.',
+      'Read the latest GSD Technologies Egypt announcements including our strategic partnership with Industry Run, GSD DocAI ROI insights, and Carrot Vision × Petrocore collaboration.',
     keywords:
-      'AI document management Egypt, أرشفة المستندات بالذكاء الاصطناعي, Intelligent OCR Arabic English, GSD DocAI, GSD Technologies Egypt, GSD-ME AI, Automated Invoice Processing ROI, Enterprise Document Automation MEA, GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI HSE video analytics Egypt, HSE AI Solutions, Oil & Gas Safety, Smart Safety Egypt',
-    ogImage: '/src/assets/images/solution_gsd_docai_1794865969909.jpg',
+      'GSD Technologies Egypt, Industry Run, Strategic Partnership Egypt, Digital Transformation Egypt, Operational Excellence, AI document management Egypt, أرشفة المستندات بالذكاء الاصطناعي, GSD DocAI, GSD-ME AI, GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI HSE video analytics Egypt',
+    ogImage: '/assets/aistudio/1797586181015_49586856.jpg',
     ogImageAlt:
-      'GSD DocAI — Turning Document Workflows into Real Financial ROI | GSD Technologies',
+      'Strategic Partnership between GSD Technologies and Industry Run in Egypt',
     changefreq: 'weekly',
     priority: '0.85',
   },

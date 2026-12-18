@@ -184,14 +184,20 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                       : 'border-slate-200 bg-white/70 hover:border-slate-300 hover:bg-white'
                   }`}
                 >
-                  <div className="h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
+                  <div
+                    className={`h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-slate-200 ${
+                      post.imageFit === 'contain' ? 'bg-white' : 'bg-slate-100'
+                    }`}
+                  >
                     <img
                       src={post.imageSrc}
                       alt=""
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover"
+                      className={`h-full w-full ${
+                        post.imageFit === 'contain' ? 'object-contain p-0.5' : 'object-cover'
+                      }`}
                     />
                   </div>
                   <div className="min-w-0 flex-1">
@@ -273,15 +279,27 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                 </div>
               </div>
 
-              <div className="flex flex-col border-t border-slate-200 bg-[#040B29] lg:col-span-5 lg:border-s lg:border-t-0">
-                <div className="relative flex-1 overflow-hidden bg-[#040B29]">
+              <div
+                className={`flex flex-col border-t border-slate-200 lg:col-span-5 lg:border-s lg:border-t-0 ${
+                  activePost.imageFit === 'contain' ? 'bg-slate-50' : 'bg-[#040B29]'
+                }`}
+              >
+                <div
+                  className={`relative flex flex-1 items-center justify-center overflow-hidden ${
+                    activePost.imageFit === 'contain' ? 'bg-white p-2 sm:p-3' : 'bg-[#040B29]'
+                  }`}
+                >
                   <img
                     src={activePost.imageSrc}
                     alt={activePost.imageAlt}
                     loading="eager"
                     decoding="async"
                     referrerPolicy="no-referrer"
-                    className="block h-full max-h-[380px] w-full object-cover lg:max-h-none"
+                    className={
+                      activePost.imageFit === 'contain'
+                        ? 'block max-h-[540px] w-full object-contain'
+                        : 'block h-full max-h-[380px] w-full object-cover lg:max-h-none'
+                    }
                   />
                 </div>
                 <figcaption className="border-t border-white/10 bg-[#040B29] px-5 py-3 text-xs leading-relaxed text-slate-300">
@@ -314,7 +332,11 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                 <div className="border-b border-slate-200/80 px-6 py-2.5 text-xs font-semibold text-[#040B29]">
                   {activePost.signatoriesHeading}
                 </div>
-                <dl className="grid grid-cols-1 divide-y divide-slate-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                <dl
+                  className={`grid grid-cols-1 divide-y divide-slate-200 sm:divide-x sm:divide-y-0 ${
+                    activePost.signatories.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'
+                  }`}
+                >
                   {activePost.signatories.map((item) => (
                     <div key={item.organization} className="px-6 py-4">
                       <dt className="text-xs font-semibold text-[#0B34D6]">{item.organization}</dt>

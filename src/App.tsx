@@ -1108,7 +1108,11 @@ export default function App() {
                           e.preventDefault();
                           navigateToRoute('news-blog');
                         }}
-                        className="block overflow-hidden border-b border-slate-200 bg-[#040B29] lg:col-span-5 lg:border-b-0 lg:border-e"
+                        className={`flex items-center justify-center overflow-hidden border-b border-slate-200 lg:col-span-5 lg:border-b-0 lg:border-e ${
+                          latestNewsPost.imageFit === 'contain'
+                            ? 'bg-slate-50 p-2 sm:p-3'
+                            : 'bg-[#040B29]'
+                        }`}
                       >
                         <img
                           src={latestNewsPost.imageSrc}
@@ -1116,7 +1120,11 @@ export default function App() {
                           loading="lazy"
                           decoding="async"
                           referrerPolicy="no-referrer"
-                          className="block h-full max-h-[280px] w-full object-cover lg:max-h-none"
+                          className={
+                            latestNewsPost.imageFit === 'contain'
+                              ? 'block max-h-[380px] w-full object-contain'
+                              : 'block h-full max-h-[280px] w-full object-cover lg:max-h-none'
+                          }
                         />
                       </a>
                       <div className="flex flex-col justify-center p-6 sm:p-7 lg:col-span-7">

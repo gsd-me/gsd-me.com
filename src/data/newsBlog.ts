@@ -86,6 +86,7 @@ export interface NewsBlogPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
+  imageFit?: 'cover' | 'contain';
   en: LocalizedNewsPost;
   ar: LocalizedNewsPost;
 }
@@ -96,9 +97,177 @@ export interface ResolvedNewsBlogPost extends LocalizedNewsPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
+  imageFit?: 'cover' | 'contain';
 }
 
 export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
+  {
+    id: 'gsd-technologies-industry-run-strategic-partnership',
+    slug: 'gsd-technologies-industry-run-strategic-partnership',
+    categoryType: 'news',
+    publishedIso: '2026-12-18',
+    imageSrc: '/assets/aistudio/1797586181015_49586856.jpg',
+    imageFit: 'contain',
+    en: {
+      categoryLabel: 'Strategic Partnership · Company News',
+      location: 'Cairo, Egypt',
+      dateLabel: 'December 2026',
+      readTime: '3 min read',
+      title:
+        'A New Step Toward Business Efficiency and Digital Transformation in the Egyptian Market',
+      excerpt:
+        'GSD Technologies signs a strategic partnership agreement with Industry Run, attended by Eng. Mohamed Kamal (CEO of Industry Run) and Mr. Tamer Sabry (CEO of GSD Technologies), to deliver integrated operational, ROI-driven, and IT/HSE solutions across Egypt.',
+      introParagraphs: [
+        'We are pleased to announce at GSD Technologies the signing of a strategic partnership agreement with Industry Run, in the presence of Eng. Mohamed Kamal (CEO of Industry Run) and Mr. Tamer Sabry (CEO of GSD Technologies), for joint cooperation in delivering integrated business solutions tailored to the needs of the Egyptian market.',
+        'This partnership aims to combine the expertise of both companies to deliver real, tangible value to our clients across Egypt, focusing on operational efficiency, measurable ROI, and enterprise readiness.',
+      ],
+      impactHeading: 'Core Pillars of the GSD Technologies & Industry Run Partnership',
+      impactPoints: [
+        {
+          index: '01',
+          title: 'Enhancing Operational & Production Efficiency',
+          description:
+            'Practical solutions that support operations and production managers in reducing waste and improving day-to-day performance.',
+        },
+        {
+          index: '02',
+          title: 'Maximizing Return on Investment (ROI)',
+          description:
+            'Transforming operational challenges into measurable outcomes that help executive leadership make faster, more accurate decisions.',
+        },
+        {
+          index: '03',
+          title: 'Supporting IT, Security & HSE Teams',
+          description:
+            'Integrated systems that simplify management and oversight while elevating facility readiness and business continuity.',
+        },
+      ],
+      closingParagraph:
+        'We believe that strong partnerships are the foundation for delivering innovative solutions that make a real difference in the local market, and we look forward to achieving new shared successes with our partners at Industry Run in the coming phase.',
+      signatoriesHeading: 'Partnership Signatories',
+      signatories: [
+        {
+          organization: 'GSD Technologies',
+          representative: 'Mr. Tamer Sabry',
+          role: 'Chief Executive Officer, GSD Technologies',
+        },
+        {
+          organization: 'Industry Run',
+          representative: 'Eng. Mohamed Kamal',
+          role: 'Chief Executive Officer, Industry Run',
+        },
+      ],
+      sectorsLabel: 'Focus Domains',
+      sectors: [
+        'Manufacturing & Production',
+        'Digital Transformation',
+        'IT & Enterprise Operations',
+        'Security & HSE Readiness',
+      ],
+      topics: [
+        '#GSD_Technologies',
+        '#IndustryRun',
+        '#StrategicPartnership',
+        '#DigitalTransformation',
+        '#Egypt',
+        '#BusinessSolutions',
+        '#ROI',
+        '#OperationalExcellence',
+      ],
+      imageAlt:
+        'Strategic Partnership announcement graphic between GSD Technologies and Industry Run featuring Mr. Tamer Sabry and Eng. Mohamed Kamal signing the agreement',
+      imageCaption:
+        'Signing of the strategic partnership agreement between GSD Technologies (Mr. Tamer Sabry, CEO) and Industry Run (Eng. Mohamed Kamal, CEO) in Cairo, Egypt.',
+      demoPreselect:
+        'GSD Technologies × Industry Run — Integrated Industrial Digital Transformation & Operational Excellence',
+      ctaLabel: 'Explore Joint Enterprise Solutions',
+      seoTitle:
+        'GSD Technologies & Industry Run Strategic Partnership in Egypt | Operational Excellence & Digital Transformation',
+      seoDescription:
+        'GSD Technologies and Industry Run sign a strategic partnership in Egypt to boost production efficiency, maximize ROI, and empower IT, security, and HSE teams.',
+      seoKeywords:
+        'GSD Technologies Egypt, Industry Run, Strategic Partnership Egypt, Digital Transformation Egypt, Operational Excellence, Business Solutions Egypt, ROI, HSE & IT Solutions',
+    },
+    ar: {
+      categoryLabel: 'شراكة استراتيجية · أخبار الشركة',
+      location: 'القاهرة، مصر',
+      dateLabel: 'ديسمبر ٢٠٢٦',
+      readTime: 'قراءة ٣ دقائق',
+      title: 'خطوة جديدة نحو تعزيز كفاءة الأعمال والتحول الرقمي في السوق المصري',
+      excerpt:
+        'يسعدنا في GSD Technologies الإعلان عن توقيع اتفاقية شراكة استراتيجية مع شركة Industry Run بحضور م. محمد كمال (الرئيس التنفيذي لـ Industry Run)، والسيد Tamer Sabry المدير التنفيذي لشركة GSD Technologies للتعاون المشترك في تقديم حلول أعمال متكاملة تلبي احتياجات السوق المصري.',
+      introParagraphs: [
+        'يسعدنا في GSD Technologies الإعلان عن توقيع اتفاقية شراكة استراتيجية مع شركة Industry Run بحضور م. محمد كمال (الرئيس التنفيذي لـ Industry Run)، والسيد Tamer Sabry المدير التنفيذي لشركة GSD Technologies للتعاون المشترك في تقديم حلول أعمال متكاملة تلبي احتياجات السوق المصري.',
+        'تهدف هذه الشراكة إلى الجمع بين خبرة الشركتين لتقديم قيمة حقيقية وملموسة لعملائنا في السوق المصري عبر حلول عملية تدعم التشغيل والإنتاج وتعظّم العائد على الاستثمار.',
+      ],
+      impactHeading: 'المحاور الرئيسية للشراكة الاستراتيجية بين GSD Technologies و Industry Run',
+      impactPoints: [
+        {
+          index: '01',
+          title: 'رفع كفاءة التشغيل والإنتاج',
+          description:
+            'حلول عملية تدعم مديري التشغيل والإنتاج في تقليل الهدر وتحسين الأداء اليومي.',
+        },
+        {
+          index: '02',
+          title: 'تعظيم العائد على الاستثمار (ROI)',
+          description:
+            'تحويل التحديات التشغيلية إلى نتائج قابلة للقياس تساعد الإدارة العليا على اتخاذ قرارات أسرع وأدق.',
+        },
+        {
+          index: '03',
+          title: 'دعم فرق تكنولوجيا المعلومات والأمن والسلامة',
+          description:
+            'أنظمة متكاملة تسهّل الإدارة والمتابعة وترفع من جاهزية المنشآت واستمرارية الأعمال.',
+        },
+      ],
+      closingParagraph:
+        'نؤمن أن الشراكات القوية هي الأساس لتقديم حلول مبتكرة تصنع فارقاً حقيقياً في السوق المحلي، ونتطلع لتحقيق نجاحات مشتركة جديدة مع شركائنا في Industry Run خلال المرحلة المقبلة.',
+      signatoriesHeading: 'أطراف وممثلو الشراكة',
+      signatories: [
+        {
+          organization: 'GSD Technologies',
+          representative: 'السيد/ Tamer Sabry (تامر صبري)',
+          role: 'المدير التنفيذي لشركة GSD Technologies',
+        },
+        {
+          organization: 'Industry Run',
+          representative: 'م. محمد كمال',
+          role: 'الرئيس التنفيذي لشركة Industry Run',
+        },
+      ],
+      sectorsLabel: 'مجالات التركيز',
+      sectors: [
+        'التشغيل والإنتاج الصناعي',
+        'التحول الرقمي في مصر',
+        'تكنولوجيا المعلومات واستمرارية الأعمال',
+        'الأمن والسلامة المهنية',
+      ],
+      topics: [
+        '#GSD_Technologies',
+        '#IndustryRun',
+        '#StrategicPartnership',
+        '#DigitalTransformation',
+        '#Egypt',
+        '#BusinessSolutions',
+        '#ROI',
+        '#OperationalExcellence',
+      ],
+      imageAlt:
+        'إعلان الشراكة الاستراتيجية بين GSD Technologies وشركة Industry Run بحضور م. محمد كمال والسيد تامر صبري',
+      imageCaption:
+        'مراسم توقيع اتفاقية الشراكة الاستراتيجية بين شركة GSD Technologies (السيد تامر صبري، المدير التنفيذي) وشركة Industry Run (م. محمد كمال، الرئيس التنفيذي).',
+      demoPreselect:
+        'شراكة GSD Technologies و Industry Run — حلول التحول الرقمي وكفاءة التشغيل والأمن والسلامة',
+      ctaLabel: 'اطلب عرضاً للحلول المشتركة',
+      seoTitle:
+        'شراكة استراتيجية بين GSD Technologies و Industry Run لتعزيز التحول الرقمي وكفاءة الأعمال في مصر',
+      seoDescription:
+        'إعلان توقيع اتفاقية شراكة استراتيجية بين GSD Technologies و Industry Run بحضور م. محمد كمال والسيد تامر صبري لرفع كفاءة التشغيل والإنتاج وتعظيم العائد على الاستثمار في السوق المصري.',
+      seoKeywords:
+        'GSD Technologies, Industry Run, شراكة استراتيجية مصر, التحول الرقمي في السوق المصري, رفع كفاءة التشغيل والإنتاج, تعظيم العائد على الاستثمار ROI, جي اس دي تكنولوجيز مصر',
+    },
+  },
   {
     id: 'gsd-docai-document-processing-financial-roi',
     slug: 'gsd-docai-document-processing-financial-roi',
@@ -619,6 +788,7 @@ export function getNewsBlogPosts(lang: Language): ResolvedNewsBlogPost[] {
       categoryType: post.categoryType,
       publishedIso: post.publishedIso,
       imageSrc: post.imageSrc,
+      imageFit: post.imageFit,
       ...localized,
     };
   });

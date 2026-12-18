@@ -118,13 +118,13 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     breadcrumbName: 'ذكاء القرار التشغيلي (مكوك)',
   },
   'news-blog': {
-    title: 'الأخبار والمدونة | GSD DocAI لتحويل إدارة المستندات إلى عائد مالي حقيقي | GSD',
+    title: 'الأخبار والمدونة | شراكة GSD Technologies و Industry Run وأحدث مقالات التحول الرقمي | GSD',
     description:
-      'اكتشف كيف يقلل نظام GSD DocAI تكاليف معالجة المستندات بنسبة 65% بدقة استخلاص تتجاوز 98% باللغتين العربية والإنجليزية وفترة استرداد رأس مال أقل من 6 أشهر، إلى جانب أحدث أخبار وشراكات GSD Technologies.',
+      'تابع أحدث إعلانات وشراكات GSD Technologies في السوق المصري بما في ذلك الشراكة الاستراتيجية مع Industry Run، ومقالات العائد المالي لـ GSD DocAI، وشراكة بتروكور وCarrot Vision.',
     keywords:
-      'أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, الإدارة الذكية للمستندات, استخلاص البيانات بالذكاء الاصطناعي, أتمتة الفواتير والعقود, التحول الرقمي في مصر, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر, أنظمة السلامة والصحة المهنية بالذكاء الاصطناعي',
+      'شراكة GSD Technologies و Industry Run, Industry Run مصر, التحول الرقمي في السوق المصري, كفاءة التشغيل والإنتاج, أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر',
     ogImageAlt:
-      'GSD DocAI: تحويل إدارة المستندات إلى عائد مالي حقيقي (ROI) — GSD Technologies',
+      'الشراكة الاستراتيجية بين GSD Technologies و Industry Run لتعزيز كفاءة الأعمال والتحول الرقمي في مصر',
     breadcrumbName: 'الأخبار والمدونة',
   },
   'eco-carrot-vision': {
