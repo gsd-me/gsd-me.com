@@ -87,7 +87,7 @@ export const COMPANY_INFO = {
   story:
     'GSD Technologies bridges the gap between complex industrial environments and cutting-edge Artificial Intelligence—protecting lives, optimizing operations, and delivering measurable ROI across Egypt and the MEA region.',
   mission:
-    'Deliver specialized AI solutions—Intelligent Video Analytics, Industrial HSE, AI Quality Assurance, and Cybersecurity—enabling clients to make real-time decisions that protect assets and safeguard human lives.',
+    'Equip Egypt’s enterprises with Intelligent Video Analytics and Industrial HSE solutions that drive real-time operational decisions, reduce risk, protect high-value assets, and safeguard human lives.',
   vision:
     'To be the leading AI-powered digital transformation partner in the MEA region, converting legacy systems into proactive, intelligent, life-saving business assets.',
   approach:
