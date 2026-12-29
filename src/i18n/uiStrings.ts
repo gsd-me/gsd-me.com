@@ -507,15 +507,15 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     contact: {
       breadcrumb: 'Contact Us',
-      eyebrow: 'AI Enterprise Solutions Provider · Maadi, Cairo',
+      eyebrow: 'AI Enterprise Solutions Provider · Egypt (HQ) & Oman',
       title: 'Ready to transform your operations? Request a demo or site POC',
       description:
-        "Let's build your AI-powered future together. Share your site footprint, camera environment, fleet size, or automation goals with our Cairo engineering team.",
-      directHeading: 'Direct Cairo Engineering & Sales Contacts',
+        "Let's build your AI-powered future together. Share your site footprint, camera environment, fleet size, or automation goals with our Egypt and Oman teams.",
+      directHeading: 'Direct Regional Offices & Contacts',
       directBody:
-        'Speak directly with our systems integration specialists in Maadi, Cairo for on-site CCTV compatibility audits, Carrot Vision POCs, DMS fleet trials, and Makkook optimization workshops.',
-      emailLabel: 'Sales & Engineering Email',
-      phoneLabel: 'Direct Telephone',
+        'Connect directly with our Egypt HQ or Oman office for on-site CCTV compatibility audits, Carrot Vision POCs, DMS fleet trials, and Makkook optimization workshops.',
+      emailLabel: 'Email',
+      phoneLabel: 'Phone / Mobile',
       hoursLabel: 'Business Hours',
       websiteLabel: 'Website',
       followUs: 'Follow GSD Technologies',
@@ -567,7 +567,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       followUs: 'Follow Us',
       pagesHeading: 'Pages',
       solutionPagesHeading: 'Solution Pages',
-      cairoOfficeHeading: 'Cairo Office',
+      cairoOfficeHeading: 'Our Offices',
       copyright: 'Copyright © 2026 GSD Technologies Egypt — All Rights Reserved.',
     },
     common: {
@@ -823,15 +823,15 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
     },
     contact: {
       breadcrumb: 'تواصل معنا',
-      eyebrow: 'مزود حلول الذكاء الاصطناعي للمؤسسات · المعادي، القاهرة',
+      eyebrow: 'مزود حلول الذكاء الاصطناعي للمؤسسات · مصر (المقر الرئيسي) وسلطنة عُمان',
       title: 'هل أنت مستعد لتطوير عملياتك؟ اطلب عرضاً توضيحياً أو تجربة ميدانية (POC)',
       description:
-        'دعنا نبني مستقبلك المدعوم بالذكاء الاصطناعي معاً. شاركنا مواصفات موقعك أو عدد الكاميرات أو حجم الأسطول أو أهداف الأتمتة ليتواصل معك فريقنا الهندسي في القاهرة.',
-      directHeading: 'قنوات التواصل المباشر مع فريق الهندسة والمبيعات بالقاهرة',
+        'دعنا نبني مستقبلك المدعوم بالذكاء الاصطناعي معاً. شاركنا مواصفات موقعك أو عدد الكاميرات أو حجم الأسطول أو أهداف الأتمتة ليتواصل معك فريقنا في مصر وسلطنة عُمان.',
+      directHeading: 'مكاتبنا الإقليمية وقنوات التواصل المباشر',
       directBody:
-        'تواصل مباشرةً مع مهندسي تكامل الأنظمة لدينا في المعادي بالقاهرة لترتيب فحص توافق الكاميرات في موقعك، أو تجربة Carrot Vision الميدانية، أو اختبارات أساطيل DMS، أو ورش تحسين العمليات بمنصة مكوك.',
-      emailLabel: 'بريد المبيعات والهندسة',
-      phoneLabel: 'الهاتف المباشر',
+        'تواصل مباشرةً مع مكتب مصر (المقر الرئيسي) أو مكتب سلطنة عُمان لترتيب فحص توافق الكاميرات في موقعك، أو تجربة Carrot Vision الميدانية، أو اختبارات أساطيل DMS، أو ورش تحسين العمليات بمنصة مكوك.',
+      emailLabel: 'البريد الإلكتروني',
+      phoneLabel: 'الهاتف / الجوال',
       hoursLabel: 'ساعات العمل',
       websiteLabel: 'الموقع الإلكتروني',
       followUs: 'تابع GSD Technologies',
@@ -883,7 +883,7 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       followUs: 'تابعنا على',
       pagesHeading: 'صفحات الموقع',
       solutionPagesHeading: 'صفحات الحلول المتخصصة',
-      cairoOfficeHeading: 'مكتب القاهرة',
+      cairoOfficeHeading: 'مكاتبنا الإقليمية',
       copyright: 'جميع الحقوق محفوظة © 2026 شركة GSD Technologies مصر.',
     },
     common: {

@@ -2229,78 +2229,77 @@ export default function App() {
                         {t.contact.directBody}
                       </p>
 
-                      <dl className="mt-8 space-y-5 border-t border-slate-200 pt-8 text-sm">
-                        <div className="flex items-start gap-3">
-                          <Building2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
-                          <div className="min-w-0">
-                            <dt className="font-semibold text-[#040B29]">
-                              {content.companyInfo.legalName}
-                            </dt>
-                            <dd className="mt-0.5 break-words text-slate-600">
-                              {content.companyInfo.address}
-                            </dd>
-                          </div>
-                        </div>
-                        <div className="flex items-start gap-3">
-                          <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
-                          <div className="min-w-0">
-                            <dt className="font-semibold text-[#040B29]">
-                              {t.contact.emailLabel}
-                            </dt>
-                            <dd className="mt-0.5 font-mono text-slate-700">
-                              <a
-                                dir="ltr"
-                                href={`mailto:${content.companyInfo.email}`}
-                                className="break-all hover:text-[#0B34D6] hover:underline"
-                              >
-                                {content.companyInfo.email}
-                              </a>
-                            </dd>
-                          </div>
-                        </div>
-                        <div className="flex items-start gap-3">
-                          <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
-                          <div className="min-w-0">
-                            <dt className="font-semibold text-[#040B29]">
-                              {t.contact.phoneLabel}
-                            </dt>
-                            <dd className="mt-1 flex flex-col gap-1 font-mono text-slate-700">
-                              {content.companyInfo.phones.map((phone) => (
+                      <div className="mt-8 space-y-5 border-t border-slate-200 pt-7 text-sm">
+                        {content.companyInfo.offices.map((office, idx) => (
+                          <div
+                            key={office.id}
+                            className={idx > 0 ? 'border-t border-slate-200 pt-5' : ''}
+                          >
+                            <div className="flex items-start gap-3">
+                              <Building2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
+                              <div className="min-w-0">
+                                <div className="font-semibold text-[#040B29]">{office.title}</div>
+                                <p className="mt-0.5 break-words text-slate-600">
+                                  {office.address}
+                                </p>
+                              </div>
+                            </div>
+                            <div className="mt-3 space-y-2 ps-7">
+                              <div className="flex items-center gap-2 font-mono text-xs text-slate-700 sm:text-sm">
+                                <Mail className="h-3.5 w-3.5 shrink-0 text-[#0B34D6]" />
                                 <a
-                                  key={phone}
                                   dir="ltr"
-                                  href={`tel:${phone}`}
-                                  className={`hover:text-[#0B34D6] hover:underline ${
-                                    isRtl ? 'text-right' : 'text-left'
-                                  }`}
+                                  href={`mailto:${office.email}`}
+                                  className="break-all hover:text-[#0B34D6] hover:underline"
                                 >
-                                  {phone}
+                                  {office.email}
                                 </a>
+                              </div>
+                              {office.phones.map((phone) => (
+                                <div
+                                  key={phone}
+                                  className="flex items-center gap-2 font-mono text-xs text-slate-700 sm:text-sm"
+                                >
+                                  <Phone className="h-3.5 w-3.5 shrink-0 text-[#0B34D6]" />
+                                  <a
+                                    dir="ltr"
+                                    href={`tel:${phone.replace(/\s+/g, '')}`}
+                                    className="hover:text-[#0B34D6] hover:underline"
+                                  >
+                                    {phone}
+                                  </a>
+                                </div>
                               ))}
-                            </dd>
+                            </div>
                           </div>
-                        </div>
-                        <div className="flex items-start gap-3">
-                          <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
-                          <div className="min-w-0">
-                            <dt className="font-semibold text-[#040B29]">
-                              {t.contact.hoursLabel}
-                            </dt>
-                            <dd className="mt-0.5 text-slate-600">{content.companyInfo.hours}</dd>
+                        ))}
+
+                        <dl className="space-y-4 border-t border-slate-200 pt-5">
+                          <div className="flex items-start gap-3">
+                            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
+                            <div className="min-w-0">
+                              <dt className="font-semibold text-[#040B29]">
+                                {t.contact.hoursLabel}
+                              </dt>
+                              <dd className="mt-0.5 text-slate-600">{content.companyInfo.hours}</dd>
+                            </div>
                           </div>
-                        </div>
-                        <div className="flex items-start gap-3">
-                          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
-                          <div className="min-w-0">
-                            <dt className="font-semibold text-[#040B29]">
-                              {t.contact.websiteLabel}
-                            </dt>
-                            <dd dir="ltr" className={`mt-0.5 font-mono text-slate-600 ${isRtl ? 'text-right' : 'text-left'}`}>
-                              {content.companyInfo.domain}
-                            </dd>
+                          <div className="flex items-start gap-3">
+                            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0B34D6]" />
+                            <div className="min-w-0">
+                              <dt className="font-semibold text-[#040B29]">
+                                {t.contact.websiteLabel}
+                              </dt>
+                              <dd
+                                dir="ltr"
+                                className={`mt-0.5 font-mono text-slate-600 ${isRtl ? 'text-right' : 'text-left'}`}
+                              >
+                                {content.companyInfo.domain}
+                              </dd>
+                            </div>
                           </div>
-                        </div>
-                      </dl>
+                        </dl>
+                      </div>
 
                       <div className="mt-8 border-t border-slate-200 pt-6">
                         <div className="text-xs font-semibold text-[#040B29]">
@@ -2858,26 +2857,36 @@ export default function App() {
                 <div className="text-xs font-semibold text-white">
                   {t.footer.cairoOfficeHeading}
                 </div>
-                <p className="mt-3 text-sm leading-relaxed text-slate-400">
-                  {content.companyInfo.address}
-                </p>
-                <div className="mt-3 flex flex-col gap-1.5 font-mono text-xs text-[#BDE5F6]">
-                  <a
-                    dir="ltr"
-                    href={`mailto:${content.companyInfo.email}`}
-                    className={`hover:underline ${isRtl ? 'text-right' : 'text-left'}`}
-                  >
-                    {content.companyInfo.email}
-                  </a>
-                  {content.companyInfo.phones.map((phone) => (
-                    <a
-                      key={phone}
-                      dir="ltr"
-                      href={`tel:${phone}`}
-                      className={`hover:underline ${isRtl ? 'text-right' : 'text-left'}`}
+                <div className="mt-3 space-y-4">
+                  {content.companyInfo.offices.map((office, idx) => (
+                    <div
+                      key={office.id}
+                      className={idx > 0 ? 'border-t border-white/10 pt-3.5' : ''}
                     >
-                      {phone}
-                    </a>
+                      <div className="text-xs font-semibold text-[#BDE5F6]">{office.title}</div>
+                      <p className="mt-1 text-xs leading-relaxed text-slate-400">
+                        {office.address}
+                      </p>
+                      <div className="mt-1.5 flex flex-col gap-1 font-mono text-xs text-[#BDE5F6]">
+                        <a
+                          dir="ltr"
+                          href={`mailto:${office.email}`}
+                          className={`hover:underline ${isRtl ? 'text-right' : 'text-left'}`}
+                        >
+                          {office.email}
+                        </a>
+                        {office.phones.map((phone) => (
+                          <a
+                            key={phone}
+                            dir="ltr"
+                            href={`tel:${phone.replace(/\s+/g, '')}`}
+                            className={`hover:underline ${isRtl ? 'text-right' : 'text-left'}`}
+                          >
+                            {phone}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
                   ))}
                 </div>
               </div>

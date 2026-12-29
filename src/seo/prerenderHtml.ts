@@ -174,7 +174,8 @@ export function buildPrerenderBodyHtml(section: SectionSeoConfig): string {
       </header>
       <section>${cardsHtml}</section>
       <footer>
-        <p>شركة GSD Technologies مصر — 4 شارع 151، المعادي، القاهرة | sales@gsd-me.com | +20 102 631 2200</p>
+        <p>مكتب مصر (المقر الرئيسي): 4 شارع 151، المعادي الخبيري الشرقية، المعادي، القاهرة، مصر | sales@gsd-me.com | +20 102 631 2200</p>
+        <p>مكتب سلطنة عُمان: مكاتب إكسلانس (Excellence Offices)، شارع 564، بوشر، مسقط، سلطنة عُمان | mady@gsd-me.com | +968 7778 6668</p>
         <nav><a href="/">English Home</a> | <a href="/gsd-services-ecosystem">Ecosystem</a> | <a href="/contact-us">تواصل معنا</a></nav>
       </footer>
     </main>`;
@@ -268,7 +269,8 @@ export function buildPrerenderBodyHtml(section: SectionSeoConfig): string {
     </header>
     <section>
       <p>GSD Technologies Egypt — AI Enterprise Solutions Provider delivering on-premise AI Video Analytics, Industrial HSE &amp; PPE Detection (Carrot Vision AI), Open-Platform VMS (Eocortex &amp; Aipix), Intelligent Document Management (GSD DocAI), and Retail POS Video Analytics across Egypt, Saudi Arabia, and MEA.</p>
-      <p>Address: 4 Street 151, Maadi, Cairo, Egypt | Email: sales@gsd-me.com | Phone: +20 102 631 2200</p>
+      <p>Egypt Office (HQ): 4 Street 151, Maadi Al Khabiri Ash Sharqeyah, Maadi, Cairo, Egypt | Email: sales@gsd-me.com | Phone: +20 102 631 2200</p>
+      <p>Oman Office: Excellence Offices, 564 St., Bawsher, Muscat, Sultanate of Oman | Email: mady@gsd-me.com | Mobile: +968 7778 6668</p>
     </section>
     <section dir="rtl" lang="ar">
       <h2>شركة GSD Technologies مصر (جي اس دي تكنولوجيز مصر) — تحليل الفيديو بالذكاء الاصطناعي في مصر وأنظمة السلامة والصحة المهنية بالكاميرات</h2>

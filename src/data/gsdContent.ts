@@ -75,6 +75,14 @@ export const SECTION_IMAGES = {
   },
 };
 
+export interface OfficeLocation {
+  id: string;
+  title: string;
+  address: string;
+  email: string;
+  phones: string[];
+}
+
 export const COMPANY_INFO = {
   brandName: 'GSD Technologies',
   legalName: 'GSD Technologies Egypt',
@@ -83,6 +91,22 @@ export const COMPANY_INFO = {
   email: 'sales@gsd-me.com',
   address: '4 Street 151, Maadi Al Khabiri Ash Sharqeyah, Maadi, Cairo, Egypt',
   phones: ['+20 102 631 2200'],
+  offices: [
+    {
+      id: 'egypt-hq',
+      title: 'Egypt Office (HQ)',
+      address: '4 Street 151, Maadi Al Khabiri Ash Sharqeyah, Maadi, Cairo, Egypt',
+      email: 'sales@gsd-me.com',
+      phones: ['+20 102 631 2200'],
+    },
+    {
+      id: 'oman-office',
+      title: 'Oman Office',
+      address: 'Excellence Offices, 564 St., Bawsher, Muscat, Sultanate of Oman',
+      email: 'mady@gsd-me.com',
+      phones: ['+968 7778 6668'],
+    },
+  ] as OfficeLocation[],
   hours: 'Sunday – Thursday · 09:00 – 17:00 EET',
   story:
     'GSD Technologies bridges the gap between complex industrial environments and cutting-edge Artificial Intelligence—protecting lives, optimizing operations, and delivering measurable ROI across Egypt and the MEA region.',
