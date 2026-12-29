@@ -118,13 +118,13 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     breadcrumbName: 'ذكاء القرار التشغيلي (مكوك)',
   },
   'news-blog': {
-    title: 'الأخبار والمدونة | شراكة GSD Technologies و Industry Run وأحدث مقالات التحول الرقمي | GSD',
+    title: 'الأخبار والمدونة | شراكة GSD Technologies مع العاصمة للخدمات المساندة (CSS) في سلطنة عُمان | GSD',
     description:
-      'تابع أحدث إعلانات وشراكات GSD Technologies في السوق المصري بما في ذلك الشراكة الاستراتيجية مع Industry Run، ومقالات العائد المالي لـ GSD DocAI، وشراكة بتروكور وCarrot Vision.',
+      'تعلن GSD Technologies عن شراكة استراتيجية مع شركة العاصمة للخدمات المساندة (CSS) لتوسيع قدرات الذكاء الاصطناعي للمؤسسات والتنفيذ الميداني في سلطنة عُمان، إلى جانب أحدث شراكاتنا ومقالات التحول الرقمي.',
     keywords:
-      'شراكة GSD Technologies و Industry Run, Industry Run مصر, التحول الرقمي في السوق المصري, كفاءة التشغيل والإنتاج, أرشفة المستندات بالذكاء الاصطناعي, AI document management Egypt, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD Technologies Egypt, GSD-ME AI, GSD DocAI, أخبار GSD Technologies, شراكة بتروكور, Petrocore, Carrot Vision مصر',
+      'شراكة GSD Technologies و Capital Support Services, العاصمة للخدمات المساندة عُمان, CSS Oman, الذكاء الاصطناعي في سلطنة عُمان, شراكة GSD Technologies و Industry Run, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD DocAI, شراكة بتروكور',
     ogImageAlt:
-      'الشراكة الاستراتيجية بين GSD Technologies و Industry Run لتعزيز كفاءة الأعمال والتحول الرقمي في مصر',
+      'شراكة استراتيجية بين GSD Technologies وشركة العاصمة للخدمات المساندة (CSS) للتوسع في سلطنة عُمان',
     breadcrumbName: 'الأخبار والمدونة',
   },
   'eco-carrot-vision': {

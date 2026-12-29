@@ -48,6 +48,30 @@ export interface NewsAttachmentPdf {
   openNewTabLabel: string;
 }
 
+export interface NewsQuote {
+  text: string;
+  attribution: string;
+}
+
+export interface NewsAboutOrg {
+  name: string;
+  description: string;
+  websiteLabel: string;
+  websiteUrl: string;
+}
+
+export interface NewsMediaInquiries {
+  heading: string;
+  intro: string;
+  emailLabel: string;
+  email: string;
+  phoneLabel: string;
+  phone: string;
+  websiteLabel: string;
+  websiteText: string;
+  websiteUrl: string;
+}
+
 export interface LocalizedNewsPost {
   categoryLabel: string;
   location: string;
@@ -58,11 +82,14 @@ export interface LocalizedNewsPost {
   introParagraphs: string[];
   impactHeading: string;
   impactPoints: NewsHighlightPoint[];
+  quote?: NewsQuote;
   comparisonTable?: NewsComparisonTable;
   extraSections?: NewsExtraSection[];
   closingHeading?: string;
   closingParagraph: string;
   closingSecondaryParagraph?: string;
+  aboutOrganizations?: NewsAboutOrg[];
+  mediaInquiries?: NewsMediaInquiries;
   signatoriesHeading?: string;
   signatories?: NewsSignatory[];
   keyMetricsHeading?: string;
@@ -86,7 +113,7 @@ export interface NewsBlogPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
-  imageFit?: 'cover' | 'contain';
+  imageFit?: 'cover' | 'contain' | 'contain-dark';
   en: LocalizedNewsPost;
   ar: LocalizedNewsPost;
 }
@@ -97,10 +124,214 @@ export interface ResolvedNewsBlogPost extends LocalizedNewsPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
-  imageFit?: 'cover' | 'contain';
+  imageFit?: 'cover' | 'contain' | 'contain-dark';
 }
 
 export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
+  {
+    id: 'gsd-technologies-capital-support-services-oman-partnership',
+    slug: 'gsd-technologies-capital-support-services-oman-partnership',
+    categoryType: 'news',
+    publishedIso: '2026-12-29',
+    imageSrc: '/assets/aistudio/Gemini_Generated_Image_61aad678a86991e1_449044d2.jpeg',
+    imageFit: 'contain-dark',
+    en: {
+      categoryLabel: 'Partnerships · Oman Expansion',
+      location: 'Muscat, Oman / Cairo, Egypt',
+      dateLabel: 'December 29, 2026',
+      readTime: '3 min read',
+      title:
+        'GSD Technologies Partners with Capital Support Services (CSS) to Expand Capabilities in Oman',
+      excerpt:
+        'GSD Technologies announces a strategic partnership with Capital Support Services (CSS) to expand enterprise AI capabilities and on-the-ground execution across Oman.',
+      introParagraphs: [
+        'Muscat, Oman / Cairo, Egypt — GSD Technologies, an enterprise AI solutions provider, has announced a strategic partnership with Capital Support Services (CSS) (capitaloman.com) to strengthen its operational footprint and service delivery across the Sultanate of Oman.',
+        'The collaboration unites GSD Technologies’ enterprise AI platforms and technical expertise with CSS’s established local presence and industrial support capabilities in Oman—including manpower supply, subcontracting, heavy equipment rental, and management services. Together, both organizations aim to help enterprises across the Sultanate deploy practical, results-driven AI solutions directly into day-to-day operations.',
+      ],
+      impactHeading: 'What This Partnership Delivers',
+      impactPoints: [
+        {
+          index: '01',
+          title: 'Stronger Local Execution',
+          description:
+            'Faster on-the-ground coordination, resource mobilization, and responsive delivery for enterprise and industrial projects across Oman.',
+        },
+        {
+          index: '02',
+          title: 'Integrated Operational Impact',
+          description:
+            'Pairing AI-driven visibility and automation with established site-level operations to improve efficiency and decision-making.',
+        },
+        {
+          index: '03',
+          title: 'Unified Regional Support',
+          description:
+            'A single, aligned point of engagement combining technical depth with local market knowledge.',
+        },
+      ],
+      quote: {
+        text: 'Expanding our presence in Oman through a partnership with Capital Support Services reflects our commitment to delivering real operational value where our clients operate. By combining our enterprise AI capabilities with CSS’s strong local foundation, we are well positioned to support organizations across the Sultanate.',
+        attribution: 'GSD Technologies',
+      },
+      closingHeading: 'Moving Forward in Oman',
+      closingParagraph:
+        'As organizations across Oman accelerate digital transformation, the partnership between GSD Technologies and Capital Support Services provides the technical capability and local operational support needed to move initiatives smoothly from planning to execution.',
+      aboutOrganizations: [
+        {
+          name: 'About GSD Technologies',
+          description:
+            'GSD Technologies is an enterprise AI solutions provider focused on empowering business growth through AI across the MEA region and beyond. The company delivers scalable AI systems built for measurable operational performance.',
+          websiteLabel: 'www.gsd-me.com',
+          websiteUrl: 'https://www.gsd-me.com',
+        },
+        {
+          name: 'About Capital Support Services (CSS)',
+          description:
+            'Capital Support Services (capitaloman.com) is an Oman-based services provider supporting industrial and commercial operations across the Sultanate with manpower supply, subcontracting, heavy equipment rental, and management services.',
+          websiteLabel: 'capitaloman.com',
+          websiteUrl: 'https://capitaloman.com',
+        },
+      ],
+      mediaInquiries: {
+        heading: 'Media & Project Inquiries',
+        intro: 'For partnership details, project inquiries, or enterprise AI consultations in Oman:',
+        emailLabel: 'Email',
+        email: 'sales@gsd-me.com',
+        phoneLabel: 'Phone',
+        phone: '+20 102 631 2200',
+        websiteLabel: 'Website',
+        websiteText: 'www.gsd-me.com',
+        websiteUrl: 'https://www.gsd-me.com',
+      },
+      sectorsLabel: 'Focus Domains',
+      sectors: [
+        'Oman Enterprise AI',
+        'Industrial & Site Operations',
+        'Contracting & Heavy Equipment',
+        'Regional Digital Transformation',
+      ],
+      topics: [
+        '#GSD_Technologies',
+        '#CapitalSupportServices',
+        '#CSS_Oman',
+        '#OmanExpansion',
+        '#StrategicPartnership',
+        '#EnterpriseAI',
+        '#DigitalTransformation',
+        '#Muscat',
+      ],
+      imageAlt:
+        'Strategic Partnership banner between GSD Technologies and Capital Support Services (CSS) for Oman Expansion',
+      imageCaption:
+        'GSD Technologies partners with Capital Support Services (CSS) to expand enterprise AI capabilities and on-the-ground execution across the Sultanate of Oman.',
+      demoPreselect:
+        'GSD Technologies × Capital Support Services (CSS) — Enterprise AI & Industrial Execution in Oman',
+      ctaLabel: 'Request an Oman AI Consultation',
+      seoTitle: 'GSD Technologies Partners with Capital Support Services (CSS) in Oman',
+      seoDescription:
+        'GSD Technologies announces a strategic partnership with Capital Support Services (CSS) to expand enterprise AI capabilities and on-the-ground execution across Oman.',
+      seoKeywords:
+        'GSD Technologies Oman, Capital Support Services, CSS Oman, capitaloman.com, Enterprise AI Oman, Strategic Partnership Oman, Industrial AI Muscat, Digital Transformation Oman',
+    },
+    ar: {
+      categoryLabel: 'الشراكات · التوسع في سلطنة عُمان',
+      location: 'مسقط، عُمان / القاهرة، مصر',
+      dateLabel: '٢٩ ديسمبر ٢٠٢٦',
+      readTime: 'قراءة ٣ دقائق',
+      title:
+        'شركة GSD Technologies تعقد شراكة استراتيجية مع العاصمة للخدمات المساندة (CSS) لتوسيع قدراتها في سلطنة عُمان',
+      excerpt:
+        'تعلن شركة GSD Technologies عن شراكة استراتيجية مع العاصمة للخدمات المساندة (Capital Support Services - CSS) لتوسيع قدرات الذكاء الاصطناعي للمؤسسات والتنفيذ الميداني في سلطنة عُمان.',
+      introParagraphs: [
+        'مسقط، عُمان / القاهرة، مصر — أعلنت شركة GSD Technologies، المزوّد الرائد لحلول الذكاء الاصطناعي للمؤسسات، عن شراكة استراتيجية مع شركة العاصمة للخدمات المساندة (Capital Support Services - CSS) (capitaloman.com) لتعزيز حضورها التشغيلي وتقديم خدماتها في جميع أنحاء سلطنة عُمان.',
+        'يجمع هذا التعاون بين منصات الذكاء الاصطناعي للمؤسسات والخبرة التقنية لدى GSD Technologies وبين الحضور المحلي الراسخ وقدرات الدعم الصناعي لشركة CSS في سلطنة عُمان — بما يشمل توفير القوى العاملة، والمقاولات من الباطن، وتأجير المعدات الثقيلة، والخدمات الإدارية. وتهدف الشركتان معاً إلى مساعدة المؤسسات في السلطنة على نشر حلول ذكاء اصطناعي عملية وموجهة بالنتائج مباشرةً ضمن العمليات اليومية.',
+      ],
+      impactHeading: 'ما تقدمه هذه الشراكة للسوق العُماني',
+      impactPoints: [
+        {
+          index: '01',
+          title: 'تنفيذ ميداني محلي أقوى',
+          description:
+            'تنسيق ميداني أسرع، وتعبئة فورية للموارد، وتسليم سريع الاستجابة للمشاريع المؤسسية والصناعية في مختلف أنحاء سلطنة عُمان.',
+        },
+        {
+          index: '02',
+          title: 'أثر تشغيلي متكامل',
+          description:
+            'دمج الرؤية والأتمتة المدعومة بالذكاء الاصطناعي مع العمليات الميدانية الراسخة لرفع الكفاءة وتحسين جودة اتخاذ القرار.',
+        },
+        {
+          index: '03',
+          title: 'دعم إقليمي موحّد',
+          description:
+            'نقطة تواصل واحدة متكاملة تجمع بين العمق التقني والمعرفة الدقيقة بالسوق المحلي في سلطنة عُمان.',
+        },
+      ],
+      quote: {
+        text: 'يعكس توسّع حضورنا في سلطنة عُمان من خلال الشراكة مع شركة العاصمة للخدمات المساندة (CSS) التزامنا بتقديم قيمة تشغيلية حقيقية حيثما يعمل عملاؤنا. ومن خلال الجمع بين قدراتنا في الذكاء الاصطناعي للمؤسسات والقاعدة المحلية القوية لشركة CSS، أصبحنا في موقع مثالي لدعم المؤسسات في مختلف أنحاء السلطنة.',
+        attribution: 'GSD Technologies',
+      },
+      closingHeading: 'المضي قدماً في سلطنة عُمان',
+      closingParagraph:
+        'مع تسارع وتيرة التحول الرقمي لدى المؤسسات في سلطنة عُمان، توفر الشراكة بين GSD Technologies والعاصمة للخدمات المساندة (CSS) القدرات التقنية والدعم التشغيلي المحلي اللازم لنقل المبادرات بسلاسة من مرحلة التخطيط إلى التنفيذ الفعلي.',
+      aboutOrganizations: [
+        {
+          name: 'عن شركة GSD Technologies',
+          description:
+            'تُعد GSD Technologies مزوّداً لحلول الذكاء الاصطناعي للمؤسسات يركز على تمكين نمو الأعمال عبر الذكاء الاصطناعي في منطقة الشرق الأوسط وأفريقيا وما بعدها، وتقديم أنظمة ذكاء اصطناعي قابلة للتوسع تحقق أداءً تشغيلياً قابلاً للقياس.',
+          websiteLabel: 'www.gsd-me.com',
+          websiteUrl: 'https://www.gsd-me.com',
+        },
+        {
+          name: 'عن شركة العاصمة للخدمات المساندة (CSS)',
+          description:
+            'شركة العاصمة للخدمات المساندة (capitaloman.com) هي مزوّد خدمات مقره سلطنة عُمان يدعم العمليات الصناعية والتجارية في جميع أنحاء السلطنة عبر توفير القوى العاملة، والمقاولات من الباطن، وتأجير المعدات الثقيلة، والخدمات الإدارية.',
+          websiteLabel: 'capitaloman.com',
+          websiteUrl: 'https://capitaloman.com',
+        },
+      ],
+      mediaInquiries: {
+        heading: 'استفسارات الإعلام والمشاريع',
+        intro: 'لتفاصيل الشراكة، أو استفسارات المشاريع، أو استشارات الذكاء الاصطناعي للمؤسسات في سلطنة عُمان:',
+        emailLabel: 'البريد الإلكتروني',
+        email: 'sales@gsd-me.com',
+        phoneLabel: 'الهاتف',
+        phone: '+20 102 631 2200',
+        websiteLabel: 'الموقع الإلكتروني',
+        websiteText: 'www.gsd-me.com',
+        websiteUrl: 'https://www.gsd-me.com',
+      },
+      sectorsLabel: 'مجالات التركيز',
+      sectors: [
+        'الذكاء الاصطناعي للمؤسسات في عُمان',
+        'العمليات الصناعية والميدانية',
+        'المقاولات وتأجير المعدات الثقيلة',
+        'التحول الرقمي الإقليمي',
+      ],
+      topics: [
+        '#GSD_Technologies',
+        '#CapitalSupportServices',
+        '#CSS_Oman',
+        '#OmanExpansion',
+        '#StrategicPartnership',
+        '#EnterpriseAI',
+        '#DigitalTransformation',
+        '#Muscat',
+      ],
+      imageAlt:
+        'إعلان الشراكة الاستراتيجية بين GSD Technologies وشركة العاصمة للخدمات المساندة (CSS) للتوسع في سلطنة عُمان',
+      imageCaption:
+        'شراكة استراتيجية بين GSD Technologies والعاصمة للخدمات المساندة (CSS) لتوسيع حلول الذكاء الاصطناعي والتنفيذ الميداني في سلطنة عُمان.',
+      demoPreselect:
+        'شراكة GSD Technologies والعاصمة للخدمات المساندة (CSS) — حلول الذكاء الاصطناعي والتنفيذ الميداني في سلطنة عُمان',
+      ctaLabel: 'اطلب استشارة ذكاء اصطناعي في سلطنة عُمان',
+      seoTitle: 'شراكة GSD Technologies مع العاصمة للخدمات المساندة (CSS) في سلطنة عُمان',
+      seoDescription:
+        'تعلن GSD Technologies عن شراكة استراتيجية مع شركة العاصمة للخدمات المساندة (CSS) لتوسيع قدرات الذكاء الاصطناعي للمؤسسات والتنفيذ الميداني في سلطنة عُمان.',
+      seoKeywords:
+        'GSD Technologies عُمان, العاصمة للخدمات المساندة, Capital Support Services, CSS Oman, الذكاء الاصطناعي في سلطنة عمان, التحول الرقمي مسقط, شراكة استراتيجية عمان',
+    },
+  },
   {
     id: 'gsd-technologies-industry-run-strategic-partnership',
     slug: 'gsd-technologies-industry-run-strategic-partnership',

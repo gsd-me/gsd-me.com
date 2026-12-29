@@ -101,7 +101,9 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
   ];
 
   const selectorGridCols =
-    filteredPosts.length === 2 ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3';
+    filteredPosts.length === 2 || filteredPosts.length === 4
+      ? 'grid-cols-1 md:grid-cols-2'
+      : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3';
 
   return (
     <>
@@ -186,7 +188,11 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                 >
                   <div
                     className={`h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-slate-200 ${
-                      post.imageFit === 'contain' ? 'bg-white' : 'bg-slate-100'
+                      post.imageFit === 'contain'
+                        ? 'bg-white'
+                        : post.imageFit === 'contain-dark'
+                          ? 'bg-[#040B29]'
+                          : 'bg-slate-100'
                     }`}
                   >
                     <img
@@ -196,7 +202,9 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                       decoding="async"
                       referrerPolicy="no-referrer"
                       className={`h-full w-full ${
-                        post.imageFit === 'contain' ? 'object-contain p-0.5' : 'object-cover'
+                        post.imageFit === 'contain' || post.imageFit === 'contain-dark'
+                          ? 'object-contain p-0.5'
+                          : 'object-cover'
                       }`}
                     />
                   </div>
@@ -286,7 +294,11 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
               >
                 <div
                   className={`relative flex flex-1 items-center justify-center overflow-hidden ${
-                    activePost.imageFit === 'contain' ? 'bg-white p-2 sm:p-3' : 'bg-[#040B29]'
+                    activePost.imageFit === 'contain'
+                      ? 'bg-white p-2 sm:p-3'
+                      : activePost.imageFit === 'contain-dark'
+                        ? 'bg-[#040B29] p-2 sm:p-3'
+                        : 'bg-[#040B29]'
                   }`}
                 >
                   <img
@@ -298,7 +310,9 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                     className={
                       activePost.imageFit === 'contain'
                         ? 'block max-h-[540px] w-full object-contain'
-                        : 'block h-full max-h-[380px] w-full object-cover lg:max-h-none'
+                        : activePost.imageFit === 'contain-dark'
+                          ? 'block max-h-[420px] w-full object-contain'
+                          : 'block h-full max-h-[380px] w-full object-cover lg:max-h-none'
                     }
                   />
                 </div>
@@ -376,6 +390,18 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                   ))}
                 </div>
               </div>
+
+              {/* Optional Executive Pull Quote */}
+              {activePost.quote && (
+                <blockquote className="rounded-xl border border-[#0B34D6]/20 border-s-4 border-s-[#0B34D6] bg-[#F8FAFC] px-6 py-5 sm:px-7">
+                  <p className="text-[15px] font-medium italic leading-relaxed text-[#040B29] sm:text-base">
+                    “{activePost.quote.text}”
+                  </p>
+                  <footer className="mt-3 text-xs font-semibold text-[#0B34D6]">
+                    — {activePost.quote.attribution}
+                  </footer>
+                </blockquote>
+              )}
 
               {/* Structured Comparison Table (Manual vs. GSD DocAI) */}
               {activePost.comparisonTable && (
@@ -581,6 +607,85 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                   </div>
                 </div>
               </div>
+
+              {/* Optional About Partner Organizations & Media Inquiries */}
+              {activePost.aboutOrganizations && activePost.aboutOrganizations.length > 0 && (
+                <div className="grid grid-cols-1 gap-4 border-t border-slate-200 pt-7 md:grid-cols-2">
+                  {activePost.aboutOrganizations.map((org) => (
+                    <div
+                      key={org.name}
+                      className="flex flex-col justify-between rounded-xl border border-slate-200 bg-[#F8FAFC] p-5"
+                    >
+                      <div>
+                        <h3 className="font-display text-base font-bold text-[#040B29]">
+                          {org.name}
+                        </h3>
+                        <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                          {org.description}
+                        </p>
+                      </div>
+                      <a
+                        href={org.websiteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#0B34D6] hover:underline"
+                      >
+                        <span dir="ltr">{org.websiteLabel}</span>
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {activePost.mediaInquiries && (
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                  <h3 className="font-display text-base font-bold text-[#040B29]">
+                    {activePost.mediaInquiries.heading}
+                  </h3>
+                  <p className="mt-1 text-sm text-slate-600">{activePost.mediaInquiries.intro}</p>
+                  <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm">
+                    <span className="text-slate-600">
+                      <strong className="font-semibold text-[#040B29]">
+                        {activePost.mediaInquiries.emailLabel}:
+                      </strong>{' '}
+                      <a
+                        dir="ltr"
+                        href={`mailto:${activePost.mediaInquiries.email}`}
+                        className="font-mono text-[#0B34D6] hover:underline"
+                      >
+                        {activePost.mediaInquiries.email}
+                      </a>
+                    </span>
+                    <span className="text-slate-600">
+                      <strong className="font-semibold text-[#040B29]">
+                        {activePost.mediaInquiries.phoneLabel}:
+                      </strong>{' '}
+                      <a
+                        dir="ltr"
+                        href={`tel:${activePost.mediaInquiries.phone.replace(/\s+/g, '')}`}
+                        className="font-mono text-[#0B34D6] hover:underline"
+                      >
+                        {activePost.mediaInquiries.phone}
+                      </a>
+                    </span>
+                    <span className="text-slate-600">
+                      <strong className="font-semibold text-[#040B29]">
+                        {activePost.mediaInquiries.websiteLabel}:
+                      </strong>{' '}
+                      <a
+                        dir="ltr"
+                        href={activePost.mediaInquiries.websiteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-[#0B34D6] hover:underline"
+                      >
+                        {activePost.mediaInquiries.websiteText}
+                      </a>
+                    </span>
+                  </div>
+                </div>
+              )}
 
               {/* Clean Unboxed Topics Footer Line */}
               <div className="border-t border-slate-200 pt-4 text-xs leading-relaxed text-slate-500">

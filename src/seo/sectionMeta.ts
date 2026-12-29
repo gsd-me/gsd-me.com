@@ -264,14 +264,14 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'news-blog',
     slug: '/news-blog',
-    title: 'News & Blog | GSD Technologies × Industry Run, GSD DocAI & Petrocore',
+    title: 'GSD Technologies Partners with Capital Support Services (CSS) in Oman',
     description:
-      'Read the latest GSD Technologies Egypt announcements including our strategic partnership with Industry Run, GSD DocAI ROI insights, and Carrot Vision × Petrocore collaboration.',
+      'GSD Technologies announces a strategic partnership with Capital Support Services (CSS) to expand enterprise AI capabilities and on-the-ground execution across Oman.',
     keywords:
-      'GSD Technologies Egypt, Industry Run, Strategic Partnership Egypt, Digital Transformation Egypt, Operational Excellence, AI document management Egypt, أرشفة المستندات بالذكاء الاصطناعي, GSD DocAI, GSD-ME AI, GSD Technologies news, Carrot Vision Egypt, Petrocore partnership, AI HSE video analytics Egypt',
-    ogImage: '/assets/aistudio/1797586181015_49586856.jpg',
+      'GSD Technologies Oman, Capital Support Services, CSS Oman, capitaloman.com, Strategic Partnership Oman, GSD Technologies Egypt, Industry Run, Digital Transformation Oman, Enterprise AI Oman, GSD DocAI, Carrot Vision Egypt, Petrocore partnership',
+    ogImage: '/assets/aistudio/Gemini_Generated_Image_61aad678a86991e1_449044d2.jpeg',
     ogImageAlt:
-      'Strategic Partnership between GSD Technologies and Industry Run in Egypt',
+      'GSD Technologies Partners with Capital Support Services (CSS) in Oman',
     changefreq: 'weekly',
     priority: '0.85',
   },

@@ -1108,10 +1108,12 @@ export default function App() {
                           e.preventDefault();
                           navigateToRoute('news-blog');
                         }}
-                        className={`flex items-center justify-center overflow-hidden border-b border-slate-200 lg:col-span-5 lg:border-b-0 lg:border-e ${
+                        className={`flex items-center justify-center overflow-hidden border-b border-slate-200 lg:col-span-6 lg:border-b-0 lg:border-e ${
                           latestNewsPost.imageFit === 'contain'
                             ? 'bg-slate-50 p-2 sm:p-3'
-                            : 'bg-[#040B29]'
+                            : latestNewsPost.imageFit === 'contain-dark'
+                              ? 'bg-[#062171]'
+                              : 'bg-[#040B29]'
                         }`}
                       >
                         <img
@@ -1121,29 +1123,37 @@ export default function App() {
                           decoding="async"
                           referrerPolicy="no-referrer"
                           className={
-                            latestNewsPost.imageFit === 'contain'
-                              ? 'block max-h-[380px] w-full object-contain'
-                              : 'block h-full max-h-[280px] w-full object-cover lg:max-h-none'
+                            latestNewsPost.imageFit === 'contain' ||
+                            latestNewsPost.imageFit === 'contain-dark'
+                              ? 'block h-full w-full object-contain'
+                              : 'block h-full max-h-[320px] w-full object-cover lg:max-h-none'
                           }
                         />
                       </a>
-                      <div className="flex flex-col justify-center p-6 sm:p-7 lg:col-span-7">
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-500">
-                          <span className="font-semibold text-[#0B34D6]">
-                            {latestNewsPost.categoryLabel}
-                          </span>
-                          <span aria-hidden="true">·</span>
-                          <span>{latestNewsPost.location}</span>
-                          <span aria-hidden="true">·</span>
-                          <span>{latestNewsPost.readTime}</span>
+                      <div className="flex flex-col justify-between p-6 sm:p-7 lg:col-span-6">
+                        <div>
+                          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-500">
+                            <span className="font-semibold text-[#0B34D6]">
+                              {latestNewsPost.categoryLabel}
+                            </span>
+                            <span aria-hidden="true">·</span>
+                            <span>{latestNewsPost.dateLabel}</span>
+                            <span aria-hidden="true">·</span>
+                            <span>{latestNewsPost.location}</span>
+                            <span aria-hidden="true">·</span>
+                            <span>{latestNewsPost.readTime}</span>
+                          </div>
+                          <h3 className="mt-3 font-display text-xl font-bold leading-snug text-[#040B29] sm:text-2xl [text-wrap:balance]">
+                            {latestNewsPost.title}
+                          </h3>
+                          <div className="mt-3 space-y-2.5 text-sm leading-relaxed text-slate-600 sm:text-[15px]">
+                            {latestNewsPost.introParagraphs.map((paragraph, idx) => (
+                              <p key={idx}>{paragraph}</p>
+                            ))}
+                          </div>
                         </div>
-                        <h3 className="mt-3 font-display text-xl font-bold leading-snug text-[#040B29] sm:text-2xl [text-wrap:balance]">
-                          {latestNewsPost.title}
-                        </h3>
-                        <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-[15px]">
-                          {latestNewsPost.excerpt}
-                        </p>
-                        <div className="mt-5 flex flex-wrap items-center gap-4">
+
+                        <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-slate-200 pt-5">
                           <a
                             href="/news-blog"
                             onClick={(e) => {
@@ -1155,12 +1165,59 @@ export default function App() {
                             <span>{t.home.latestNewsReadMore}</span>
                             <ArrowRight className={`h-4 w-4 ${arrowDirClass}`} />
                           </a>
+                          <button
+                            type="button"
+                            onClick={() => handleRequestDemo(latestNewsPost.demoPreselect)}
+                            className="inline-flex min-h-[42px] items-center gap-2 rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-[#040B29] whitespace-nowrap shrink-0 transition-colors hover:border-[#0B34D6] hover:text-[#0B34D6]"
+                          >
+                            <span>{latestNewsPost.ctaLabel}</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Key Deliverables & Highlights Band on Homepage */}
+                    {latestNewsPost.impactPoints.length > 0 && (
+                      <div className="border-t border-slate-200 bg-[#F8FAFC] p-6 sm:p-7">
+                        <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+                          <h4 className="font-display text-base font-bold text-[#040B29]">
+                            {latestNewsPost.impactHeading}
+                          </h4>
                           <span className="text-xs text-slate-500">
                             {latestNewsPost.sectors.join(' · ')}
                           </span>
                         </div>
+                        <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+                          {latestNewsPost.impactPoints.map((point) => (
+                            <div
+                              key={point.index}
+                              className="rounded-lg border border-slate-200 bg-white p-4"
+                            >
+                              <div className="font-mono text-xs font-semibold tabular-nums text-[#0B34D6]">
+                                {point.index}
+                              </div>
+                              <div className="mt-1 font-display text-sm font-bold text-[#040B29]">
+                                {point.title}
+                              </div>
+                              <p className="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm">
+                                {point.description}
+                              </p>
+                            </div>
+                          ))}
+                        </div>
+
+                        {latestNewsPost.quote && (
+                          <blockquote className="mt-4 rounded-lg border border-[#0B34D6]/20 border-s-4 border-s-[#0B34D6] bg-white px-5 py-4">
+                            <p className="text-sm italic leading-relaxed text-[#040B29]">
+                              “{latestNewsPost.quote.text}”
+                            </p>
+                            <footer className="mt-1.5 text-xs font-semibold text-[#0B34D6]">
+                              — {latestNewsPost.quote.attribution}
+                            </footer>
+                          </blockquote>
+                        )}
                       </div>
-                    </div>
+                    )}
                   </div>
                 </section>
               )}
