@@ -1191,4 +1191,14 @@ export const PARTNERS: PartnerItem[] = [
     ecosystemCta: 'Explore Industrial AI & HSE in Ecosystem',
     websiteUrl: 'https://www.industry-run.com/about.html',
   },
+  {
+    name: 'Capital Support Services (CSS)',
+    domain: 'Industrial & Corporate Support, Manpower & Contracting · Oman Partner',
+    summary:
+      'Based in Bawsher, Muscat, Capital Support Services (CSS) delivers integrated industrial, construction, and corporate support solutions across the Sultanate of Oman—spanning compliant manpower supply, subcontracting and contract management, heavy equipment rental, and strategic management services. Together with GSD Technologies, we support Oman’s industrial and enterprise projects with AI safety and digital transformation.',
+    logoSrc: '/assets/partners/capital-support-services.png',
+    ecosystemServiceId: 'carrot-vision',
+    ecosystemCta: 'Explore Industrial HSE & AI Solutions in Ecosystem',
+    websiteUrl: 'https://capitaloman.com/',
+  },
 ];
