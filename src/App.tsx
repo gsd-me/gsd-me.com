@@ -1102,34 +1102,53 @@ export default function App() {
 
                   <div className="mt-5 overflow-hidden rounded-xl border border-slate-200 bg-white">
                     <div className="grid grid-cols-1 items-stretch lg:grid-cols-12">
-                      <a
-                        href="/news-blog"
-                        onClick={(e) => {
-                          e.preventDefault();
-                          navigateToRoute('news-blog');
-                        }}
-                        className={`flex items-center justify-center overflow-hidden border-b border-slate-200 lg:col-span-6 lg:border-b-0 lg:border-e ${
-                          latestNewsPost.imageFit === 'contain'
-                            ? 'bg-slate-50 p-2 sm:p-3'
-                            : latestNewsPost.imageFit === 'contain-dark'
-                              ? 'bg-[#062171]'
-                              : 'bg-[#040B29]'
-                        }`}
-                      >
-                        <img
-                          src={latestNewsPost.imageSrc}
-                          alt={latestNewsPost.imageAlt}
-                          loading="lazy"
-                          decoding="async"
-                          referrerPolicy="no-referrer"
-                          className={
-                            latestNewsPost.imageFit === 'contain' ||
-                            latestNewsPost.imageFit === 'contain-dark'
-                              ? 'block h-full w-full object-contain'
-                              : 'block h-full max-h-[320px] w-full object-cover lg:max-h-none'
-                          }
-                        />
-                      </a>
+                      {latestNewsPost.videoSrc ? (
+                        <div className="flex flex-col justify-center overflow-hidden border-b border-slate-200 bg-[#040B29] lg:col-span-6 lg:border-b-0 lg:border-e">
+                          <video
+                            key={latestNewsPost.videoSrc}
+                            controls
+                            playsInline
+                            preload="metadata"
+                            poster={latestNewsPost.imageSrc}
+                            aria-label={latestNewsPost.imageAlt}
+                            className="block aspect-video h-full w-full bg-[#040B29] object-contain"
+                          >
+                            <source src={latestNewsPost.videoSrc} type="video/mp4" />
+                          </video>
+                          <div className="border-t border-white/10 bg-[#040B29] px-4 py-2.5 text-xs text-slate-300">
+                            {latestNewsPost.imageCaption}
+                          </div>
+                        </div>
+                      ) : (
+                        <a
+                          href="/news-blog"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            navigateToRoute('news-blog');
+                          }}
+                          className={`flex items-center justify-center overflow-hidden border-b border-slate-200 lg:col-span-6 lg:border-b-0 lg:border-e ${
+                            latestNewsPost.imageFit === 'contain'
+                              ? 'bg-slate-50 p-2 sm:p-3'
+                              : latestNewsPost.imageFit === 'contain-dark'
+                                ? 'bg-[#062171]'
+                                : 'bg-[#040B29]'
+                          }`}
+                        >
+                          <img
+                            src={latestNewsPost.imageSrc}
+                            alt={latestNewsPost.imageAlt}
+                            loading="lazy"
+                            decoding="async"
+                            referrerPolicy="no-referrer"
+                            className={
+                              latestNewsPost.imageFit === 'contain' ||
+                              latestNewsPost.imageFit === 'contain-dark'
+                                ? 'block h-full w-full object-contain'
+                                : 'block h-full max-h-[320px] w-full object-cover lg:max-h-none'
+                            }
+                          />
+                        </a>
+                      )}
                       <div className="flex flex-col justify-between p-6 sm:p-7 lg:col-span-6">
                         <div>
                           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-500">
@@ -1176,7 +1195,7 @@ export default function App() {
                       </div>
                     </div>
 
-                    {/* Key Deliverables & Highlights Band on Homepage */}
+                    {/* Key Deliverables / Milestones Band on Homepage */}
                     {latestNewsPost.impactPoints.length > 0 && (
                       <div className="border-t border-slate-200 bg-[#F8FAFC] p-6 sm:p-7">
                         <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
@@ -1187,7 +1206,13 @@ export default function App() {
                             {latestNewsPost.sectors.join(' · ')}
                           </span>
                         </div>
-                        <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+                        <div
+                          className={`mt-4 grid grid-cols-1 gap-4 ${
+                            latestNewsPost.impactPoints.length === 4
+                              ? 'sm:grid-cols-2 lg:grid-cols-4'
+                              : 'md:grid-cols-3'
+                          }`}
+                        >
                           {latestNewsPost.impactPoints.map((point) => (
                             <div
                               key={point.index}

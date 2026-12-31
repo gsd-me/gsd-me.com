@@ -113,6 +113,7 @@ export interface NewsBlogPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
+  videoSrc?: string;
   imageFit?: 'cover' | 'contain' | 'contain-dark';
   en: LocalizedNewsPost;
   ar: LocalizedNewsPost;
@@ -124,10 +125,176 @@ export interface ResolvedNewsBlogPost extends LocalizedNewsPost {
   categoryType: NewsCategoryType;
   publishedIso: string;
   imageSrc: string;
+  videoSrc?: string;
   imageFit?: 'cover' | 'contain' | 'contain-dark';
 }
 
 export const NEWS_BLOG_POSTS: NewsBlogPost[] = [
+  {
+    id: 'gsd-journey-2022-2027-cairo-to-the-gulf',
+    slug: 'gsd-journey-2022-2027-cairo-to-the-gulf',
+    categoryType: 'news',
+    publishedIso: '2026-12-31',
+    imageSrc: '/assets/news/gsd-journey-2022-2027-poster.jpg',
+    videoSrc: '/assets/aistudio/GSD_Journey_2022-2027__1__d899fab7.mp4',
+    imageFit: 'contain-dark',
+    en: {
+      categoryLabel: '2027 Vision · Gulf Expansion',
+      location: 'Cairo to the Gulf (GCC)',
+      dateLabel: 'December 31, 2026',
+      readTime: '3 min read · Video',
+      title:
+        'From an Ambitious Idea in 2022… to a Technology Partner Scaling Across the Gulf in 2027',
+      excerpt:
+        'As 2026 closes, GSD Technologies reflects on its 2022–2026 journey in Egypt—from transforming existing CCTV into AI HSE and video analytics systems to launching GSD DocAI—and launches its confident 2027 expansion from Cairo to the Arabian Gulf.',
+      introParagraphs: [
+        'At the close of 2026, we pause today to look back with pride at the journey of GSD Technologies over the past years. The path was never easy, yet our vision was crystal clear from day one: delivering Enterprise AI Solutions that generate real, measurable Return on Investment (ROI)—not unnecessary complexity.',
+        'Year after year, client trust grew—and our ambitions grew alongside it. From building proven industrial and enterprise deployments in Egypt to launching our own proprietary platforms, the next chapter for 2027 has already begun.',
+      ],
+      impactHeading: 'GSD Technologies Journey: 2022 – 2027 Milestones',
+      impactPoints: [
+        {
+          index: '2022',
+          title: 'A Clear Vision Built for Egypt’s Market',
+          description:
+            'The beginning—driven by a clear mission focused on the real operational priorities of operations, security, production, and IT leaders across the Egyptian market.',
+        },
+        {
+          index: '2023 – 2025',
+          title: 'Smart Infrastructure, HSE AI & Global Partnerships',
+          description:
+            'Transforming existing infrastructure and CCTV cameras into intelligent systems that boost operational efficiency, strengthen HSE compliance, forge strategic enterprise partnerships, and represent global leaders such as Carrot Vision and Aipix.',
+        },
+        {
+          index: '2026',
+          title: 'Maturity, Proprietary Products & Regional Reach',
+          description:
+            'A milestone year of maturity and growth—marked by launching our own proprietary products such as GSD DocAI and expanding our regional footprint.',
+        },
+        {
+          index: '2027',
+          title: 'The New Chapter: From Cairo to the Arabian Gulf',
+          description:
+            'The new chapter has already started—stepping confidently from Cairo into the GCC markets to bring our Egypt-proven expertise and AI solutions across the region, creating greater business efficiency and asset protection.',
+        },
+      ],
+      closingHeading: 'Thank You to Our Team, Partners & Clients',
+      closingParagraph:
+        'Our deepest gratitude goes to our remarkable team, our strategic partners, and our valued clients who have been part of every step on this journey. What lies ahead is even greater.',
+      closingSecondaryParagraph:
+        'Discover more about our Enterprise AI, AI Video Analytics, Industrial HSE, and GSD DocAI solutions at www.gsd-me.com.',
+      sectorsLabel: '2027 Regional Focus',
+      sectors: [
+        'Enterprise AI Solutions',
+        'AI Video Analytics & HSE',
+        'GSD DocAI',
+        'Egypt & GCC Expansion',
+      ],
+      topics: [
+        '#GSDTechnologies',
+        '#EnterpriseAI',
+        '#AIVideoAnalytics',
+        '#HSE',
+        '#DigitalTransformation',
+        '#Egypt',
+        '#GCC',
+        '#GulfExpansion',
+        '#2027Vision',
+        '#Leadership',
+        '#ROI',
+      ],
+      imageAlt:
+        'GSD Technologies 2022–2027 Journey video showing expansion from Cairo, Egypt to the Arabian Gulf',
+      imageCaption:
+        'Watch the official GSD Technologies 2022–2027 Journey film: From Cairo to the Gulf (من القاهرة إلى الخليج).',
+      demoPreselect:
+        'GSD Technologies 2027 Enterprise AI & GCC Expansion — AI Video Analytics, HSE & GSD DocAI',
+      ctaLabel: 'Explore Our 2027 Solutions',
+      seoTitle:
+        'GSD Technologies 2022–2027 Journey: Expanding Enterprise AI from Cairo to the Gulf',
+      seoDescription:
+        'Closing 2026 and entering 2027: watch GSD Technologies’ journey from an ambitious 2022 vision in Egypt to expanding Enterprise AI, HSE, and GSD DocAI across the GCC.',
+      seoKeywords:
+        'GSD Technologies 2027, Gulf Expansion, Cairo to the Gulf, Enterprise AI Egypt GCC, GSD DocAI, Carrot Vision, Aipix, AI Video Analytics ROI, HSE AI Solutions',
+    },
+    ar: {
+      categoryLabel: 'رؤية 2027 · التوسع في أسواق الخليج',
+      location: 'من القاهرة إلى الخليج العربي',
+      dateLabel: '٣١ ديسمبر ٢٠٢٦',
+      readTime: 'قراءة ٣ دقائق · فيديو',
+      title: 'من فكرة طموحة بدأت في 2022... إلى شريك تقني يستعد لغزو أسواق الخليج في 2027',
+      excerpt:
+        'في نهاية عام 2026، نستعرض بفخر رحلة GSD Technologies منذ 2022 حتى إطلاق منتجاتنا الخاصة مثل GSD DocAI والانطلاق الواثق في 2027 من القاهرة إلى أسواق الخليج العربي.',
+      introParagraphs: [
+        'في نهاية عام 2026، نقف اليوم لننظر بفخر إلى رحلة GSD Technologies خلال السنوات الماضية. لم يكن الطريق سهلاً، لكن الرؤية كانت واضحة منذ اليوم الأول: تقديم حلول ذكاء اصطناعي مؤسسية (Enterprise AI Solutions) تحقق عائداً حقيقياً وملموساً على الاستثمار (ROI)، لا مجرد تقنيات معقدة.',
+        'عاماً بعد عام، كبرت الثقة وكبرت معها طموحاتنا، لنصل اليوم إلى انطلاقة جديدة تنقل خبراتنا وحلولنا التي أثبتت كفاءتها في مصر إلى أسواق الخليج العربي.',
+      ],
+      impactHeading: 'محطات رحلة GSD Technologies من 2022 إلى 2027',
+      impactPoints: [
+        {
+          index: '2022',
+          title: 'البداية بحلم واضح ورؤية مركّزة',
+          description:
+            'البداية بحلم واضح ورؤية تركز على احتياجات مديري التشغيل والأمن والإنتاج وتكنولوجيا المعلومات في السوق المصري.',
+        },
+        {
+          index: '2023 – 2025',
+          title: 'تحويل البنية التحتية والشراكات العالمية',
+          description:
+            'تحويل البنية التحتية والكاميرات القائمة إلى أنظمة ذكية لرفع كفاءة التشغيل، وتعزيز السلامة والصحة المهنية (HSE)، وبناء شراكات استراتيجية مع كبرى الشركات والمصانع، وتمثيل حلول عالمية مثل Carrot Vision و Aipix.',
+        },
+        {
+          index: '2026',
+          title: 'عام النضج والتوسع والمنتجات الخاصة',
+          description:
+            'عام النضج والتوسع، بإطلاق منتجاتنا الخاصة مثل GSD DocAI وتوسيع حضورنا الإقليمي.',
+        },
+        {
+          index: '2027',
+          title: 'الفصل الجديد: من القاهرة إلى الخليج العربي',
+          description:
+            'الفصل الجديد قد بدأ بالفعل... ننطلق اليوم بخطى واثقة من القاهرة إلى الخليج العربي، لننقل خبراتنا وحلولنا التي أثبتت كفاءتها في مصر إلى أسواق المنطقة، ونصنع أثراً أكبر في كفاءة الأعمال وحماية الأصول.',
+        },
+      ],
+      closingHeading: 'شكراً لفريقنا وشركائنا وعملائنا',
+      closingParagraph:
+        'كل الشكر لفريق العمل الرائع، ولشركائنا وعملائنا الذين كانوا جزءاً من كل خطوة في هذه الرحلة. القادم أفضل وأكبر بإذن الله.',
+      closingSecondaryParagraph: 'اكتشف المزيد عن حلولنا عبر موقعنا الإلكتروني: www.gsd-me.com',
+      sectorsLabel: 'محاور الانطلاق في 2027',
+      sectors: [
+        'حلول الذكاء الاصطناعي للمؤسسات',
+        'تحليل الفيديو والسلامة المهنية (HSE)',
+        'منصة GSD DocAI',
+        'التوسع في مصر والخليج العربي',
+      ],
+      topics: [
+        '#GSDTechnologies',
+        '#EnterpriseAI',
+        '#AIVideoAnalytics',
+        '#HSE',
+        '#DigitalTransformation',
+        '#Egypt',
+        '#GCC',
+        '#GulfExpansion',
+        '#2027Vision',
+        '#Leadership',
+        '#ROI',
+      ],
+      imageAlt:
+        'فيديو رحلة GSD Technologies من 2022 إلى 2027 والانطلاق من القاهرة إلى الخليج العربي',
+      imageCaption:
+        'شاهد الفيديو الرسمي لرحلة GSD Technologies (2022 – 2027): من القاهرة إلى الخليج العربي.',
+      demoPreselect:
+        'رؤية GSD Technologies 2027 والتوسع في الخليج — حلول الذكاء الاصطناعي للمؤسسات والسلامة المهنية',
+      ctaLabel: 'اكتشف حلولنا لعام 2027',
+      seoTitle:
+        'رحلة GSD Technologies من 2022 إلى 2027: من القاهرة إلى أسواق الخليج العربي',
+      seoDescription:
+        'في ختام 2026 واستعداداً لعام 2027، شاهد رحلة GSD Technologies في تقديم حلول الذكاء الاصطناعي للمؤسسات (ROI) والسلامة المهنية وGSD DocAI وانطلاقتها من القاهرة إلى الخليج العربي.',
+      seoKeywords:
+        'GSD Technologies, رحلة 2022 2027, التوسع في الخليج العربي, حلول الذكاء الاصطناعي للمؤسسات, GSD DocAI, Carrot Vision, Aipix, السلامة والصحة المهنية HSE, العائد على الاستثمار ROI',
+    },
+  },
   {
     id: 'gsd-technologies-capital-support-services-oman-partnership',
     slug: 'gsd-technologies-capital-support-services-oman-partnership',
@@ -1019,6 +1186,7 @@ export function getNewsBlogPosts(lang: Language): ResolvedNewsBlogPost[] {
       categoryType: post.categoryType,
       publishedIso: post.publishedIso,
       imageSrc: post.imageSrc,
+      videoSrc: post.videoSrc,
       imageFit: post.imageFit,
       ...localized,
     };

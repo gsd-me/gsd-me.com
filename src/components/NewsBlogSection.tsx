@@ -8,6 +8,7 @@ import {
   EyeOff,
   FileText,
   Newspaper,
+  Play,
   Share2,
 } from 'lucide-react';
 import {PageHeaderBanner} from './PageHeaderBanner';
@@ -211,6 +212,12 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between gap-2 text-[11px] font-medium text-[#0B34D6]">
                       <span className="truncate">{post.categoryLabel}</span>
+                      {post.videoSrc && (
+                        <span className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] text-[#0B34D6]">
+                          <Play className="h-3 w-3 fill-current" />
+                          <span>{isRtl ? 'فيديو' : 'Video'}</span>
+                        </span>
+                      )}
                       {post.attachmentPdf && (
                         <span className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] text-slate-500">
                           <FileText className="h-3 w-3 text-[#0B34D6]" />
@@ -294,27 +301,43 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
               >
                 <div
                   className={`relative flex flex-1 items-center justify-center overflow-hidden ${
-                    activePost.imageFit === 'contain'
-                      ? 'bg-white p-2 sm:p-3'
-                      : activePost.imageFit === 'contain-dark'
-                        ? 'bg-[#040B29] p-2 sm:p-3'
-                        : 'bg-[#040B29]'
+                    activePost.videoSrc
+                      ? 'bg-[#040B29]'
+                      : activePost.imageFit === 'contain'
+                        ? 'bg-white p-2 sm:p-3'
+                        : activePost.imageFit === 'contain-dark'
+                          ? 'bg-[#040B29] p-2 sm:p-3'
+                          : 'bg-[#040B29]'
                   }`}
                 >
-                  <img
-                    src={activePost.imageSrc}
-                    alt={activePost.imageAlt}
-                    loading="eager"
-                    decoding="async"
-                    referrerPolicy="no-referrer"
-                    className={
-                      activePost.imageFit === 'contain'
-                        ? 'block max-h-[540px] w-full object-contain'
-                        : activePost.imageFit === 'contain-dark'
-                          ? 'block max-h-[420px] w-full object-contain'
-                          : 'block h-full max-h-[380px] w-full object-cover lg:max-h-none'
-                    }
-                  />
+                  {activePost.videoSrc ? (
+                    <video
+                      key={activePost.videoSrc}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      poster={activePost.imageSrc}
+                      aria-label={activePost.imageAlt}
+                      className="block aspect-video max-h-[420px] w-full bg-[#040B29] object-contain"
+                    >
+                      <source src={activePost.videoSrc} type="video/mp4" />
+                    </video>
+                  ) : (
+                    <img
+                      src={activePost.imageSrc}
+                      alt={activePost.imageAlt}
+                      loading="eager"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className={
+                        activePost.imageFit === 'contain'
+                          ? 'block max-h-[540px] w-full object-contain'
+                          : activePost.imageFit === 'contain-dark'
+                            ? 'block max-h-[420px] w-full object-contain'
+                            : 'block h-full max-h-[380px] w-full object-cover lg:max-h-none'
+                      }
+                    />
+                  )}
                 </div>
                 <figcaption className="border-t border-white/10 bg-[#040B29] px-5 py-3 text-xs leading-relaxed text-slate-300">
                   {activePost.imageCaption}
@@ -371,7 +394,13 @@ export function NewsBlogSection({onNavigateHome, onRequestDemo}: NewsBlogSection
                 <h3 className="font-display text-lg font-bold text-[#040B29] sm:text-xl">
                   {activePost.impactHeading}
                 </h3>
-                <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+                <div
+                  className={`mt-4 grid grid-cols-1 gap-4 ${
+                    activePost.impactPoints.length === 4
+                      ? 'sm:grid-cols-2 lg:grid-cols-4'
+                      : 'md:grid-cols-3'
+                  }`}
+                >
                   {activePost.impactPoints.map((point) => (
                     <div
                       key={point.index}

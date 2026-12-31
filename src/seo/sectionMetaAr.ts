@@ -118,13 +118,13 @@ export const SECTION_SEO_AR_BY_ID: Record<SectionId, SectionSeoArConfig> = {
     breadcrumbName: 'ذكاء القرار التشغيلي (مكوك)',
   },
   'news-blog': {
-    title: 'الأخبار والمدونة | شراكة GSD Technologies مع العاصمة للخدمات المساندة (CSS) في سلطنة عُمان | GSD',
+    title: 'الأخبار والمدونة | رحلة GSD Technologies (2022–2027) والتوسع في الخليج العربي | GSD',
     description:
-      'تعلن GSD Technologies عن شراكة استراتيجية مع شركة العاصمة للخدمات المساندة (CSS) لتوسيع قدرات الذكاء الاصطناعي للمؤسسات والتنفيذ الميداني في سلطنة عُمان، إلى جانب أحدث شراكاتنا ومقالات التحول الرقمي.',
+      'شاهد رحلة GSD Technologies من 2022 إلى 2027 وانطلاقتنا من القاهرة إلى أسواق الخليج العربي، إلى جانب شراكتنا في سلطنة عُمان مع العاصمة للخدمات المساندة (CSS) وIndustry Run ومقالات GSD DocAI.',
     keywords:
-      'شراكة GSD Technologies و Capital Support Services, العاصمة للخدمات المساندة عُمان, CSS Oman, الذكاء الاصطناعي في سلطنة عُمان, شراكة GSD Technologies و Industry Run, شركة GSD Technologies, جي اس دي تكنولوجيز مصر, GSD DocAI, شراكة بتروكور',
+      'رحلة GSD Technologies 2022 2027, التوسع في الخليج العربي, من القاهرة إلى الخليج, حلول الذكاء الاصطناعي للمؤسسات, GSD DocAI, شراكة Capital Support Services عُمان, شراكة Industry Run, شركة GSD Technologies, جي اس دي تكنولوجيز مصر',
     ogImageAlt:
-      'شراكة استراتيجية بين GSD Technologies وشركة العاصمة للخدمات المساندة (CSS) للتوسع في سلطنة عُمان',
+      'رحلة GSD Technologies من 2022 إلى 2027 — من القاهرة إلى الخليج العربي',
     breadcrumbName: 'الأخبار والمدونة',
   },
   'eco-carrot-vision': {

@@ -264,14 +264,14 @@ export const SECTION_SEO_LIST: SectionSeoConfig[] = [
   {
     id: 'news-blog',
     slug: '/news-blog',
-    title: 'GSD Technologies Partners with Capital Support Services (CSS) in Oman',
+    title: 'News & Blog | GSD Technologies 2022–2027 Gulf Expansion, Oman & AI Insights',
     description:
-      'GSD Technologies announces a strategic partnership with Capital Support Services (CSS) to expand enterprise AI capabilities and on-the-ground execution across Oman.',
+      'Watch GSD Technologies’ 2022–2027 journey from Cairo to the Gulf (GCC), alongside our Oman partnership with Capital Support Services (CSS), Industry Run, and GSD DocAI ROI insights.',
     keywords:
-      'GSD Technologies Oman, Capital Support Services, CSS Oman, capitaloman.com, Strategic Partnership Oman, GSD Technologies Egypt, Industry Run, Digital Transformation Oman, Enterprise AI Oman, GSD DocAI, Carrot Vision Egypt, Petrocore partnership',
-    ogImage: '/assets/aistudio/Gemini_Generated_Image_61aad678a86991e1_449044d2.jpeg',
+      'GSD Technologies 2027, Gulf Expansion, Cairo to the Gulf, Enterprise AI Egypt GCC, GSD Technologies Oman, Capital Support Services, CSS Oman, Industry Run, GSD DocAI, Carrot Vision Egypt, Aipix, Petrocore partnership',
+    ogImage: '/assets/news/gsd-journey-2022-2027-poster.jpg',
     ogImageAlt:
-      'GSD Technologies Partners with Capital Support Services (CSS) in Oman',
+      'GSD Technologies 2022–2027 Journey — Expanding Enterprise AI from Cairo to the Gulf',
     changefreq: 'weekly',
     priority: '0.85',
   },
