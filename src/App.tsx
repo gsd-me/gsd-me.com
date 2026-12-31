@@ -13,6 +13,7 @@ import {
   Loader2,
   Mail,
   MapPin,
+  Maximize2,
   Menu,
   Pause,
   Phone,
@@ -334,6 +335,18 @@ export default function App() {
     setIsHeroVideoMuted(nextMuted);
     if (video) {
       video.muted = nextMuted;
+    }
+  };
+
+  const handleHeroVideoFullscreen = () => {
+    const video = heroVideoRef.current as
+      | (HTMLVideoElement & {webkitEnterFullscreen?: () => void})
+      | null;
+    if (!video) return;
+    if (video.requestFullscreen) {
+      video.requestFullscreen().catch(() => {});
+    } else if (video.webkitEnterFullscreen) {
+      video.webkitEnterFullscreen();
     }
   };
 
@@ -864,8 +877,8 @@ export default function App() {
                       <div className="relative aspect-video w-full overflow-hidden border-b border-white/10 bg-[#040B29]">
                         <video
                           ref={heroVideoRef}
-                          src="/assets/aistudio/gemini_generated_video_2152d52b_f9540e0a.mp4"
-                          poster="/assets/gsd-logo-banner.png"
+                          src="/assets/aistudio/GSD_Company_Video_60d7e38c.mp4"
+                          poster="/assets/gsd-company-video-poster.jpg"
                           autoPlay
                           muted={isHeroVideoMuted}
                           playsInline
@@ -879,8 +892,12 @@ export default function App() {
                             setIsHeroVideoPlaying(false);
                             setHasHeroVideoEnded(true);
                           }}
-                          aria-label={t.logoAlt}
-                          className="block h-full w-full object-cover"
+                          aria-label={
+                            isRtl
+                              ? 'فيديو تعريفي عن حلول شركة GSD Technologies'
+                              : 'GSD Technologies company overview video'
+                          }
+                          className="block h-full w-full bg-[#040B29] object-contain"
                         />
                         <div className="absolute bottom-3 end-3 flex items-center gap-1.5">
                           <button
@@ -890,16 +907,16 @@ export default function App() {
                               hasHeroVideoEnded
                                 ? isRtl
                                   ? 'إعادة تشغيل الفيديو'
-                                  : 'Replay animated logo'
+                                  : 'Replay company video'
                                 : isHeroVideoPlaying
                                   ? isRtl
                                     ? 'إيقاف الفيديو مؤقتاً'
-                                    : 'Pause animated logo'
+                                    : 'Pause company video'
                                   : isRtl
                                     ? 'تشغيل الفيديو'
-                                    : 'Play animated logo'
+                                    : 'Play company video'
                             }
-                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/75 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
+                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/80 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
                           >
                             {hasHeroVideoEnded ? (
                               <RotateCcw className="h-3.5 w-3.5" />
@@ -916,18 +933,29 @@ export default function App() {
                               isHeroVideoMuted
                                 ? isRtl
                                   ? 'تشغيل الصوت'
-                                  : 'Unmute animated logo'
+                                  : 'Unmute company video'
                                 : isRtl
                                   ? 'كتم الصوت'
-                                  : 'Mute animated logo'
+                                  : 'Mute company video'
                             }
-                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/75 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
+                            className="inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-white/20 bg-[#040B29]/80 px-2.5 text-[11px] font-medium text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
                           >
                             {isHeroVideoMuted ? (
-                              <VolumeX className="h-3.5 w-3.5" />
+                              <>
+                                <VolumeX className="h-3.5 w-3.5" />
+                                <span>{isRtl ? 'تشغيل الصوت' : 'Sound'}</span>
+                              </>
                             ) : (
                               <Volume2 className="h-3.5 w-3.5" />
                             )}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={handleHeroVideoFullscreen}
+                            aria-label={isRtl ? 'عرض بملء الشاشة' : 'Watch video fullscreen'}
+                            className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-[#040B29]/80 text-white backdrop-blur-sm transition-colors hover:bg-[#0B34D6]"
+                          >
+                            <Maximize2 className="h-3.5 w-3.5" />
                           </button>
                         </div>
                       </div>
