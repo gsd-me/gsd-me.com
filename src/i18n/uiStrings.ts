@@ -283,11 +283,11 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       eyebrow: 'AI Enterprise Solutions Provider · 25+ Years MEA Experience',
       heroH1: 'AI HSE Compliance, PPE Detection & Video Analytics in Egypt & MEA',
       heroLead:
-        'Enterprise AI Video Analytics and CCTV AI Integration turning existing cameras into HSE AI Solutions for Occupational Health & Safety, PPE Detection, Industrial Safety AI, QHSE Automation, Oil & Gas Safety, Retail Video Analytics, VAAS, and Intelligent Document Processing across Egypt and Saudi Arabia.',
+        'Enterprise AI Video Analytics and CCTV AI Integration turning existing cameras into HSE AI Solutions for Occupational Health & Safety, PPE Detection, Industrial Safety AI, QHSE Automation, Oil & Gas Safety, Retail Video Analytics, VAAS, and Intelligent Document Processing across Egypt, Oman, and Saudi Arabia.',
       heroExploreEcosystem: 'Explore GSD Services Ecosystem',
       heroCardEyebrow: 'Cairo Engineering & Integration Hub',
-      heroCardTitle: 'End-to-end AI engines engineered for measurable ROI across Egypt and MEA',
-      directoryEyebrow: 'Enterprise Architecture · Egypt & Saudi Arabia',
+      heroCardTitle: 'End-to-end AI engines engineered for measurable ROI across Egypt, Oman & MEA',
+      directoryEyebrow: 'Enterprise Architecture · Egypt, Oman & Saudi Arabia',
       directoryHeading: 'Explore GSD Technologies by platform, role, or deployment proof',
       directorySubcopy:
         'Navigate directly to dedicated pages for company background, all 8 AI platforms, vertical blueprints, 6 regional case studies, and authorized partners.',
@@ -599,11 +599,11 @@ export const UI_STRINGS: Record<Language, UiStrings> = {
       heroH1:
         'حلول السلامة المهنية بالذكاء الاصطناعي (HSE) وكشف مهمات الوقاية وتحليل الفيديو في مصر والمنطقة',
       heroLead:
-        'حوّل كاميرات المراقبة الحالية (CCTV) إلى منظومة ذكية للتحقق من مهمات الوقاية الشخصية (PPE)، والإنذار المبكر للحريق والدخان، ومراقبة مناطق الأوناش العلوية، وبوابات التعرّف على اللوحات (LPR)، وحساب زوار التجزئة، وكاميرات مراقبة السائقين (DMS)، وذكاء القرار التشغيلي من مكوك عبر مصر والمملكة العربية السعودية.',
+        'حوّل كاميرات المراقبة الحالية (CCTV) إلى منظومة ذكية للتحقق من مهمات الوقاية الشخصية (PPE)، والإنذار المبكر للحريق والدخان، ومراقبة مناطق الأوناش العلوية، وبوابات التعرّف على اللوحات (LPR)، وحساب زوار التجزئة، وكاميرات مراقبة السائقين (DMS)، وذكاء القرار التشغيلي من مكوك عبر مصر وسلطنة عُمان والمملكة العربية السعودية.',
       heroExploreEcosystem: 'استكشف منظومة خدمات GSD',
       heroCardEyebrow: 'مركز الهندسة والتكامل — القاهرة',
-      heroCardTitle: 'محركات ذكاء اصطناعي متكاملة مصممة لتحقيق عائد استثماري ملموس في مصر والمنطقة',
-      directoryEyebrow: 'الهيكل المؤسسي · مصر والمملكة العربية السعودية',
+      heroCardTitle: 'محركات ذكاء اصطناعي متكاملة مصممة لتحقيق عائد استثماري ملموس في مصر وسلطنة عُمان والمنطقة',
+      directoryEyebrow: 'الهيكل المؤسسي · مصر وسلطنة عُمان والمملكة العربية السعودية',
       directoryHeading: 'تصفح حلول GSD Technologies حسب المنصة أو الدور الوظيفي أو نتائج التشغيل',
       directorySubcopy:
         'انتقل مباشرةً إلى الصفحات المتخصصة للتعريف بالشركة، وجميع المنصات الثماني للذكاء الاصطناعي، والحلول القطاعية، و6 دراسات حالة موثقة، وشركائنا المعتمدين.',
